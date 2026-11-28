@@ -22,7 +22,7 @@
     "moviedb_id": 115678,
     "popularities": {
       "moviedb": 11.9381,
-      "stremio": 0.3674966666666667,
+      "stremio": 0.39793666666666666,
       "stremio_lib": 0,
       "trakt": 11
     },
@@ -33,7 +33,7 @@
     "writer": [],
     "background": "https://image.tmdb.org/t/p/w1280/p7VgbdDN2LK41JTavzJ9x3i4ktE.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt13675832/img",
-    "popularity": 0.3674966666666667,
+    "popularity": 0.39793666666666666,
     "id": "tt13675832",
     "genres": [
       "Komedi"

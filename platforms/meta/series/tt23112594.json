@@ -3,9 +3,9 @@
     "imdb_id": "tt23112594",
     "name": "VisionQuest",
     "popularities": {
-      "trakt": 1691,
+      "trakt": 1792,
       "moviedb": 93.2762,
-      "stremio": 4.814893333333333,
+      "stremio": 3.1092066666666667,
       "stremio_lib": 0
     },
     "type": "series",
@@ -46,7 +46,7 @@
     "writer": [],
     "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt23112594/img",
-    "popularity": 4.814893333333333,
+    "popularity": 3.1092066666666667,
     "id": "tt23112594",
     "genres": [
       "Bilim Kurgu & Fantazi",
