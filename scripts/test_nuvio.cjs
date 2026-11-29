@@ -26,6 +26,7 @@ function provider(id, routes = {}, config = {}) {
 test('all generated providers parse and export the Nuvio entry point', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '../nuvio/manifest.json')));
   assert.equal(manifest.scrapers.length, 18);
+  for (const id of ['belgeselx','dizikorea']) assert.equal(manifest.scrapers.find(s=>s.id===id).enabled,true);
   for (const entry of manifest.scrapers) assert.equal(typeof provider(entry.id).api.getStreams, 'function');
 });
 
