@@ -22,6 +22,8 @@ GITHUB_REPO = "re-cox/cloudstream-dizi-repo"
 DOMAINS_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_REPO}/main/domains.json"
 
 SITES_META = [
+    {"id":"belgeselx", "siteKey":"BelgeselX", "name":"BelgeselX", "description":"Türkçe belgesel dizileri", "supportedTypes":["tv"], "searchMode":"belgeselx_cse"},
+    {"id":"dizikorea", "siteKey":"DiziKorea", "name":"DiziKorea", "description":"Türkçe altyazılı Asya dizileri ve filmleri", "supportedTypes":["tv","movie"], "searchMode":"dizikorea_api", "enabled":False},
     {
         "id": "dizipal",
         "version": "1.5.0",
@@ -179,7 +181,7 @@ def main() -> None:
                 "author": "re-cox",
                 "supportedTypes": meta["supportedTypes"],
                 "filename": filename,
-                "enabled": meta["id"] != "jetfilmizle",
+                "enabled": meta.get("enabled", meta["id"] != "jetfilmizle"),
                 "logo": f"https://www.google.com/s2/favicons?domain={domain_host}&sz=64",
                 "contentLanguage": ["tr"],
                 "formats": ["m3u8", "mp4"],
@@ -193,7 +195,7 @@ def main() -> None:
         "id": "re-cox-dizi-repo",
         "name": "re-cox TR (Nuvio JS)",
         "description": "Otomatik domain takipli Türkçe dizi ve film sağlayıcıları",
-        "version": "1.3.0",
+        "version": "1.4.0",
         "author": "re-cox",
         "repository": f"https://github.com/{GITHUB_REPO}",
         "scrapers": scrapers,

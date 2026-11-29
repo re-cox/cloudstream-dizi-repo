@@ -151,7 +151,7 @@ class TestDomainTracker(unittest.TestCase):
             "FilmMakinesi",
             "WebteIzle",
             "SelcukFlix",
-            "SetFilmIzle", "DiziBal", "JetFilmizle", "KultFilmler",
+            "SetFilmIzle", "DiziBal", "JetFilmizle", "KultFilmler", "BelgeselX", "DiziKorea",
         }
         self.assertEqual(set(data["sites"].keys()), expected)
 

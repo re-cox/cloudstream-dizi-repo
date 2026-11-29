@@ -277,6 +277,38 @@
         "mcard"
       ],
       "templateId": "kult-srcdata"
+    },
+    "BelgeselX": {
+      "currentUrl": "https://belgeselx.com",
+      "nextUrl": null,
+      "strategy": "mirror_and_redirect",
+      "mirrors": [
+        "https://belgeselx.com"
+      ],
+      "healthCheckText": "belgeselx",
+      "requiredMarkers": [
+        "/belgeseldizi/",
+        "px-card"
+      ],
+      "templateId": "belgeselx-cse",
+      "sourceType": "maintainer_config",
+      "sourceUrl": "https://belgeselx.com"
+    },
+    "DiziKorea": {
+      "currentUrl": "https://dizikorea3.com",
+      "nextUrl": null,
+      "strategy": "mirror_and_redirect",
+      "mirrors": [
+        "https://dizikorea3.com"
+      ],
+      "healthCheckText": "dizikorea",
+      "requiredMarkers": [
+        "/dizi/",
+        "poster-card"
+      ],
+      "templateId": "dizikorea-xhr",
+      "sourceType": "maintainer_config",
+      "sourceUrl": "https://dizikorea3.com"
     }
   },
   "schemaVersion": 2

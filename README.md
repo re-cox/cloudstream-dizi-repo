@@ -29,6 +29,12 @@ https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/nuvio/manife
 
 ---
 
+## 29 Kasım 2026 — yeni kaynaklar
+
+BelgeselX ve DiziKorea, CloudStream ve Nuvio JS depolarına eklendi. Toplam 18 sağlayıcı vardır; bu sayı her içeriğin oynatıldığı anlamına gelmez. DiziKorea Nuvio manifestinde isteğe bağlı/varsayılan kapalıdır; kullanmak isteyenler eklenti ayarlarından açabilir. Mevcut kişisel kataloglar ve kaynak seçimleri değiştirilmez.
+
+BelgeselX araması sitenin kullandığı Google CSE hizmetine bağlıdır. Bölüm seçiminde sezon/bölüm eşleştirilir. Alternatif OK.ru kaynağında medya verisi doğrulandı; bazı Google tabanlı bağlantılar HTTP 403 döndü. DiziKorea'da arama → doğru bölüm → FirePlayer → yayın verisi zinciri HTTP ile doğrulandı. Fiziksel TV'de bu iki yeni sağlayıcı ayrıca test edilmedi.
+
 ## Dahil Edilen Kaynaklar
 
 | Eklenti | Tür | Takip Stratejisi | Başlangıç Adresi |
@@ -49,6 +55,8 @@ https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/nuvio/manife
 
 | **DiziBal** | Dizi & Film | Kimlik kontrolü | `https://dizibal.org` |
 | **KültFilmler** | Film & Dizi | Kimlik kontrolü | `https://kultfilmler.net` |
+| **BelgeselX** | Belgesel | Kimlik + yönlendirme kontrolü | `https://belgeselx.com` |
+| **DiziKorea (isteğe bağlı)** | Asya Dizisi & Film | Kimlik + yönlendirme kontrolü | `https://dizikorea3.com` |
 | **JetFilmizle (deneysel)** | Film & Dizi | Kimlik kontrolü | `https://jetfilmizle.app` |
 
 ---

@@ -25,7 +25,7 @@ function provider(id, routes = {}, config = {}) {
 
 test('all generated providers parse and export the Nuvio entry point', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '../nuvio/manifest.json')));
-  assert.equal(manifest.scrapers.length, 16);
+  assert.equal(manifest.scrapers.length, 18);
   for (const entry of manifest.scrapers) assert.equal(typeof provider(entry.id).api.getStreams, 'function');
 });
 
@@ -275,4 +275,41 @@ test('VAST media files and an advertising redirect are never returned as content
   const redirect=new Error('Direct media');redirect.directUrl='https://ads.test/opaque.mp4';redirect.mediaType='mp4';
   const {context:d}=provider('kultfilmler',{[base+'/redirect']:redirect});
   await assert.rejects(d.extractStreamsFromPage(base,base+'/redirect'));
+});
+
+
+test('DiziKorea searches its XHR JSON endpoint and recognizes current episode paths', async () => {
+  const base='https://dizikorea3.com';let xhr;
+  const {context:c}=provider('dizikorea',(url,opts)=>{
+    if(url.startsWith(base+'/ara?')){xhr=opts.headers['X-Requested-With'];return {items:[{title:'Good Partner',url:'/dizi/good-partner'}]};}
+  });
+  const found=await c.searchSite(base,'Good Partner');
+  assert.equal(xhr,'XMLHttpRequest');assert.equal(found[0].url,base+'/dizi/good-partner');
+  assert.equal(c.episodeNumbers(base+'/dizi/good-partner/sezon-1/bolum-2').join(','),'1,2');
+});
+test('DiziKorea FirePlayer query hashes resolve via the public video API', async () => {
+  const base='https://dizikorea3.com',hash='0123456789abcdef0123456789abcdef';
+  const frame='https://player.test/player/index.php?data='+hash;
+  const {context:c}=provider('dizikorea',{[frame]:'<title>FirePlayer</title>',
+    ['https://player.test/player/index.php?do=getVideo']:{videoSources:[{file:'https://cdn.test/episode.m3u8',type:'hls'}]}});
+  const found=await c.extractStreamsFromPage(base,frame);
+  assert.ok(found.some(s=>s.url==='https://cdn.test/episode.m3u8'));
+});
+test('BelgeselX selects exact season/episode and reads only matching source endpoints', async () => {
+  const base='https://belgeselx.com',watch=base+'/belgesel/test';
+  const html=`<a href="${watch}">Bölümler</a>`;
+  const {context:c,requests}=provider('belgeselx',{[watch]:"diziGetir('111','4','','','First','0','2019','1','1'); diziGetir('222','4','','','Second','0','2019','1','2');",
+    [base+'/video/data/new3.php?id=222&sira=1']:'<script>file:"https://cdn.test/second.mp4",label:"720p"</script>'});
+  const found=await c.belgeselStreams(base,base+'/belgeseldizi/test',html,1,2);
+  assert.ok(found.some(s=>s.url==='https://cdn.test/second.mp4'));
+  assert.equal(requests.some(r=>r.url.includes('id=111')),false);
+  assert.equal((await c.belgeselStreams(base,base+'/belgeseldizi/test',html,2,1)).length,0);
+});
+test('BelgeselX reads OK.ru metadata without returning its advertising URLs', async () => {
+  const base='https://belgeselx.com',frame='https://odnoklassniki.ru/videoembed/123';
+  const options={flashvars:{metadata:{hlsManifestUrl:'https://cdn.test/master.m3u8?sig=a&expires=1',videos:[],admanMetadata:{url:'https://cdn.test/preroll.mp4'}}}};
+  const tag='<div data-options="'+JSON.stringify(options).replace(/"/g,'&quot;')+'"></div>';
+  const {context:c}=provider('belgeselx',{[frame]:tag});const found=await c.extractStreamsFromPage(base,frame);
+  assert.equal(found.length,1);assert.equal(found[0].url,'https://cdn.test/master.m3u8?sig=a&expires=1');
+  assert.match(found[0].headers['User-Agent'],/Android/);
 });

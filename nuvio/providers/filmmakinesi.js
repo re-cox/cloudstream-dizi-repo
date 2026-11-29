@@ -274,6 +274,24 @@ function matchingPages(items, titles) {
 
 async function searchSite(base, query) {
   const encoded = encodeURIComponent(query);
+  if (SITE_KEY === "DiziKorea") {
+    const data = JSON.parse(await siteText(`${base}/ara?q=${encoded}`, {headers:{"X-Requested-With":"XMLHttpRequest"}}));
+    return (data.items || []).filter(i => i.url && i.title).map(i => ({title:i.title,url:absolutize(cachedBaseUrl+'/',i.url)}));
+  }
+  if (SITE_KEY === "BelgeselX") {
+    const cx = '016376594590146270301:iwmy65ijgrm';
+    const response = await fetch(`https://cse.google.com/cse.js?cx=${cx}`);
+    const text = await response.text();
+    const token = (text.match(/"cse_token"\s*:\s*"([^"]+)"/) || [])[1];
+    const version = (text.match(/"cselibVersion"\s*:\s*"([^"]+)"/) || [])[1];
+    if (!token || !version) return [];
+    const result = await fetch(`https://cse.google.com/cse/element/v1?rsz=filtered_cse&num=20&hl=tr&source=gcsc&cselibv=${encodeURIComponent(version)}&cx=${cx}&q=${encoded}&safe=off&cse_tok=${encodeURIComponent(token)}&callback=google.search.cse.api9969&rurl=${encodeURIComponent(base+'/')}`, {headers:{Referer:base+'/'}});
+    const body = await result.text();
+    const data = JSON.parse(body.slice(body.indexOf('{'), body.lastIndexOf('}')+1));
+    return (data.results || []).filter(i => originOf(i.url) === originOf(base) && /\/belgesel(?:dizi)?\//.test(i.url))
+      .map(i => ({url:i.url.split(/[?#]/)[0].replace('/belgesel/','/belgeseldizi/'),
+        title:decodeHtml(i.titleNoFormatting || i.title || '').replace(/\s+(?:izle|İzle)\b[\s\S]*$/i,'').replace(/\s+[|–—][\s\S]*$/,'').trim()}));
+  }
   if (SITE_KEY === "DiziPal") {
     return anchors(await siteText(`${base}/arama?q=${encoded}`), cachedBaseUrl + "/");
   }
@@ -504,11 +522,38 @@ function episodeNumbers(url) {
   return null;
 }
 
+function belgeselEpisodes(html) {
+  return [...html.matchAll(/diziGetir\(([^\r\n]*?)\)/g)].flatMap(m => {
+    const args = [...m[1].matchAll(/'((?:\\.|[^'\\])*)'/g)].map(v => v[1].replace(/\\'/g,"'"));
+    if (args.length < 9 || !/^\d+$/.test(args[0])) return [];
+    return [{id:args[0],sources:args.slice(1,4),season:Number(args[7]),episode:Number(args[8])}];
+  });
+}
+async function belgeselStreams(base, detailUrl, detailHtml, season, episode) {
+  const watch = anchors(detailHtml, detailUrl).find(i => /\/belgesel\//.test(i.url));
+  const watchUrl = watch ? watch.url.split('?')[0] : detailUrl.replace('/belgeseldizi/','/belgesel/');
+  const page = await siteText(watchUrl);
+  const selected = belgeselEpisodes(page).find(e => e.season === Number(season) && e.episode === Number(episode));
+  if (!selected) return [];
+  const files = {'0':'new5','2':'new1','5':'new4','3':'new2','4':'new3'};
+  const streams = [];
+  const order = selected.sources.map((_,i)=>i).sort((a,b)=>(selected.sources[a]==='4'?0:1)-(selected.sources[b]==='4'?0:1));
+  for (const i of order) {
+    if (!selected.sources[i]) continue;
+    const url = `${base}/video/data/${files[selected.sources[i]] || 'default'}.php?id=${selected.id}&sira=${i+1}`;
+    try { streams.push(...await extractStreamsFromPage(base,url,0,new Set(),watchUrl)); } catch (_) {}
+  }
+  return streams;
+}
+
 async function extractStreamsFromPage(base, pageUrl, depth = 0, visited = new Set(), referer = base + "/") {
   if (advertisingUrl(pageUrl) || depth > 4 || visited.size >= 16 || visited.has(pageUrl)) return [];
+  if (SITE_KEY === 'BelgeselX' && originOf(pageUrl) === 'https://drive.google.com') return []; // Preview markup is not a verified full-video source.
   visited.add(pageUrl);
+  const okru = /^https?:\/\/(?:www\.)?(?:odnoklassniki\.ru|ok\.ru)\//i.test(pageUrl);
+  const mobileAgent = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36';
   let html;
-  try { html = await siteText(pageUrl, { headers: { Referer: referer } }); }
+  try { html = await siteText(pageUrl, { headers: { Referer: referer, ...(okru ? {'User-Agent':mobileAgent}: {}) } }); }
   catch (error) {
     if (error.directUrl && !advertisingUrl(error.directUrl)) return [{name:PROVIDER_NAME,title:PROVIDER_NAME,url:error.directUrl,type:error.mediaType,headers:{Referer:referer}}];
     throw error;
@@ -519,6 +564,26 @@ async function extractStreamsFromPage(base, pageUrl, depth = 0, visited = new Se
     url: decodeHtml(url), type: /\.mp4(?:[?#]|$)/i.test(url) ? "mp4" : "hls", headers: { Referer: ref, Origin: originOf(ref) } });
   // Normalize escaped JSON URLs before looking for media; retain signed query strings.
   const normalized = decodeHtml(html.replace(/\\\//g, "/").replace(/\\u0026/gi, "&"));
+  if (okru) {
+    for (const tag of html.matchAll(/<[^>]+\bdata-options\s*=[^>]+>/gi)) {
+      try {
+        const options = JSON.parse(attr(tag[0],'data-options'));
+        let meta = options.flashvars && options.flashvars.metadata;
+        if (typeof meta === 'string') meta = JSON.parse(meta);
+        if (!meta) continue;
+        if (meta.hlsManifestUrl) addStream(absolutize(pageUrl,meta.hlsManifestUrl),'HLS',pageUrl);
+        for (const video of (meta.videos || [])) if (video.url && !advertisingSource(video)) addStream(absolutize(pageUrl,video.url),video.name || 'Video',pageUrl);
+      } catch (_) {}
+    }
+    for (const stream of streams) stream.headers['User-Agent'] = mobileAgent;
+    if (streams.length) return streams;
+  }
+  if (SITE_KEY === 'BelgeselX') {
+    for (const match of html.matchAll(/\bfile\s*:\s*["']([^"']+)["']\s*,\s*label\s*:\s*["']([^"']*)["']/g)) {
+      const url = absolutize(pageUrl,match[1]);
+      if (!advertisingUrl(url)) addStream(url,match[2] || 'Belgesel',base+'/');
+    }
+  }
   for (const m of normalized.matchAll(/https?:\/\/[^"'\s<>\\]+\.(?:m3u8|mp4)(?:[?#][^"'\s<>\\]*)?/gi)) {
     addStream(m[0], "Direct", pageUrl);
   }
@@ -551,7 +616,7 @@ async function extractStreamsFromPage(base, pageUrl, depth = 0, visited = new Se
       if (streams.length) return streams;
     }
   }
-  const fireHash = (pageUrl.match(/\/video\/([a-f0-9]{32})/i) || [])[1];
+  const fireHash = (pageUrl.match(/(?:\/video\/|[?&]data=)([a-f0-9]{32})/i) || [])[1];
   if (fireHash) {
     const host = originOf(pageUrl);
     for (const endpoint of [pageUrl.split('?')[0] + '?do=getVideo', `${host}/player/index.php?data=${fireHash}&do=getVideo`]) {
@@ -604,6 +669,14 @@ async function getStreams(tmdbId, mediaType, season, episode) {
   try {
     let base = await resolveLiveDomain();
     const titles = await getTmdbTitles(tmdbId, mediaType);
+    if (SITE_KEY === 'BelgeselX') {
+      const aliases = {'58474':'Cosmos : Bir Uzay Serüveni','74313':'Mavi Gezegen 2','68595':'Planet Earth 2','32608':'Antik Uzaylılar'};
+      if (aliases[String(tmdbId)] && !titles.includes(aliases[String(tmdbId)])) titles.push(aliases[String(tmdbId)]);
+      for (const title of [...titles]) {
+        const alias = title.replace(/\bII\b/g,'2').replace(/\bIII\b/g,'3');
+        if (!titles.includes(alias)) titles.push(alias);
+      }
+    }
     const candidates = [];
     for (const title of titles) {
       try { candidates.push(...matchingPages(await searchSite(base, title), titles)); } catch (_) {}
@@ -614,7 +687,14 @@ async function getStreams(tmdbId, mediaType, season, episode) {
       try {
         let target = candidate.url;
         const detailHtml = await siteText(target);
-        if (!matchesContentMetadata(detailHtml, mediaType, titles.releaseYear)) continue;
+        if (!matchesContentMetadata(detailHtml, mediaType, SITE_KEY === "BelgeselX" ? null : titles.releaseYear)) continue;
+        if (SITE_KEY === 'BelgeselX') {
+          const results = await belgeselStreams(cachedBaseUrl,target,detailHtml,season,episode);
+          const seen = new Set();
+          const unique = results.filter(s => !seen.has(s.url) && seen.add(s.url));
+          if (unique.length) return unique;
+          continue;
+        }
         if (mediaType === "tv") {
           let html = detailHtml;
           let pages = [candidate, ...episodePages(html, target)];

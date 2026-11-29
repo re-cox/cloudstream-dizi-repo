@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-11-29T18:12:09.055Z",
+  "scope": "Live metadata/search/extraction, HLS and first segment response bytes; not device playback",
+  "results": [
+    {
+      "id": "belgeselx",
+      "mediaType": "tv",
+      "tmdbId": "58474",
+      "season": 1,
+      "episode": 1,
+      "status": "media_sample_verified",
+      "playbackVerified": false,
+      "adFilter": {
+        "rejectedUniqueUrls": 0,
+        "pagesWithAdMarkup": 0
+      },
+      "streamCount": 11,
+      "manifests": [
+        {
+          "status": 200,
+          "isHls": true,
+          "isVideo": false,
+          "title": "BelgeselX • HLS",
+          "segment": {
+            "status": 200,
+            "bytes": 16384,
+            "mediaSignature": true,
+            "contentType": "video/MP2T",
+            "signature": "474011100042f0250001c10000ff01ff",
+            "payloadReceived": true
+          }
+        },
+        {
+          "status": 200,
+          "isHls": false,
+          "isVideo": true,
+          "title": "BelgeselX • mobile"
+        },
+        {
+          "status": 200,
+          "isHls": false,
+          "isVideo": true,
+          "title": "BelgeselX • lowest"
+        }
+      ],
+      "durationMs": 7494,
+      "requests": [
+        {
+          "url": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/domains.json",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://api.themoviedb.org/3/tv/58474",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://api.themoviedb.org/3/tv/58474",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://cse.google.com/cse.js",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://cse.google.com/cse/element/v1",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://belgeselx.com/belgeseldizi/cosmos-bir-uzay-seruveni",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://belgeselx.com/belgesel/cosmos-bir-uzay-seruveni",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://belgeselx.com/video/data/new3.php",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://odnoklassniki.ru/videoembed/1521122544366",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://belgeselx.com/video/data/new5.php",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://belgeselx.com/video/data/new4.php",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://vd436.okcdn.ru/video.m3u8",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://vd436.okcdn.ru/expires/1796062327851/srcIp/159.146.115.187/pr/10/srcAg/CHROME_ANDROID/ch/-536166974/ms/178.237.23.56/type/2/sig/0f33yV8JdRg/ct/8/urls/185.226.55.96/clientType/0/id/1130570844700/video/",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://vd436.okcdn.ru/expires/1796062327851/srcIp/159.146.115.187/pr/10/srcAg/CHROME_ANDROID/ch/-536166974/ms/178.237.23.56/type/2/sig/0f33yV8JdRg/ct/8/urls/185.226.55.96/clientType/0/id/1130570844700/video/MEDIUM00000.ts",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://vd436.okcdn.ru/",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://vd436.okcdn.ru/",
+          "method": "GET",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "checkedAt": "2026-11-29T18:09:50.306Z",
+  "scope": "Live metadata/search/extraction, HLS and first segment response bytes; not device playback",
+  "results": [
+    {
+      "id": "dizikorea",
+      "mediaType": "tv",
+      "tmdbId": "243761",
+      "season": 1,
+      "episode": 1,
+      "status": "media_sample_verified",
+      "playbackVerified": false,
+      "adFilter": {
+        "rejectedUniqueUrls": 0,
+        "pagesWithAdMarkup": 0
+      },
+      "streamCount": 2,
+      "manifests": [
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "status": 200,
+          "isHls": true,
+          "isVideo": false,
+          "title": "DiziKorea • Direct",
+          "segment": {
+            "status": 200,
+            "bytes": 15983,
+            "mediaSignature": true,
+            "contentType": "video/MP2T",
+            "signature": "474000100000b00d0001c100000001ef",
+            "payloadReceived": true
+          }
+        }
+      ],
+      "durationMs": 10101,
+      "requests": [
+        {
+          "url": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/domains.json",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://api.themoviedb.org/3/tv/243761",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://api.themoviedb.org/3/tv/243761",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://dizikorea3.com/ara",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://dizikorea3.com/ara",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://dizikorea3.com/dizi/good-partner-izle-dq2",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://dizikorea3.com/dizi/good-partner-izle-dq2/sezon-1/bolum-1",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://playerdkorea.xyz/player/index.php",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://playerdkorea.xyz/player/index.php",
+          "method": "POST",
+          "status": 200
+        },
+        {
+          "url": "https://playerdkorea.xyz/player/index.php",
+          "method": "POST",
+          "status": 200
+        },
+        {
+          "url": "https://vidmoly.biz/embed-k17embyl9zzv.html",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://playerdkorea.xyz/cdn/hls/9fb8bac548339973b786775af621038e/master.m3u8",
+          "method": "GET",
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "url": "https://prx-1476-ant.vmpx.online/hls2/02/01067/k17embyl9zzv_,n,l,.urlset/master.m3u8",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://prx-1476-ant.vmpx.online/hls2/02/01067/k17embyl9zzv_n/index-v1-a1.m3u8",
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "url": "https://prx-1476-ant.vmpx.online/hls2/02/01067/k17embyl9zzv_n/seg-1-v1-a1.ts",
+          "method": "GET",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}
