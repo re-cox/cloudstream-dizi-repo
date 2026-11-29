@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install Python test dependencies
+        run: python -m pip install beautifulsoup4==4.14.2
+
       - name: Check and update active domains
         run: python scripts/update_domains.py --report health-report.json --require-healthy
 
