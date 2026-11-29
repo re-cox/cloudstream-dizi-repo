@@ -314,3 +314,10 @@ test('BelgeselX reads OK.ru metadata without returning its advertising URLs', as
   assert.equal(found.length,1);assert.equal(found[0].url,'https://cdn.test/master.m3u8?sig=a&expires=1');
   assert.match(found[0].headers['User-Agent'],/Android/);
 });
+
+test('BelgeselX PHP media endpoints are returned as video rather than HLS', async () => {
+  const base='https://belgeselx.com',page=base+'/video/data/new4.php?id=1';
+  const {context:c}=provider('belgeselx',{[page]:'<script>file:"https://belgeselx.com/video/belgeselx.php?cid=signed",label:"720p"</script>'});
+  const streams=await c.extractStreamsFromPage(base,page);
+  assert.equal(streams[0].type,'mp4');assert.ok(streams[0].url.endsWith('cid=signed'));
+});

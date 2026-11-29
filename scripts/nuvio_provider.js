@@ -450,8 +450,8 @@ async function extractStreamsFromPage(base, pageUrl, depth = 0, visited = new Se
   }
   html = withoutAdvertising(html);
   const streams = [];
-  const addStream = (url, label, ref) => !advertisingUrl(url) && streams.push({ name: PROVIDER_NAME, title: `${PROVIDER_NAME} • ${label}`,
-    url: decodeHtml(url), type: /\.mp4(?:[?#]|$)/i.test(url) ? "mp4" : "hls", headers: { Referer: ref, Origin: originOf(ref) } });
+  const addStream = (url, label, ref, mediaType) => !advertisingUrl(url) && streams.push({ name: PROVIDER_NAME, title: `${PROVIDER_NAME} • ${label}`,
+    url: decodeHtml(url), type: mediaType || (/\.mp4(?:[?#]|$)/i.test(url) ? "mp4" : "hls"), headers: { Referer: ref, Origin: originOf(ref) } });
   // Normalize escaped JSON URLs before looking for media; retain signed query strings.
   const normalized = decodeHtml(html.replace(/\\\//g, "/").replace(/\\u0026/gi, "&"));
   if (okru) {
@@ -471,7 +471,7 @@ async function extractStreamsFromPage(base, pageUrl, depth = 0, visited = new Se
   if (SITE_KEY === 'BelgeselX') {
     for (const match of html.matchAll(/\bfile\s*:\s*["']([^"']+)["']\s*,\s*label\s*:\s*["']([^"']*)["']/g)) {
       const url = absolutize(pageUrl,match[1]);
-      if (!advertisingUrl(url)) addStream(url,match[2] || 'Belgesel',base+'/');
+      if (!advertisingUrl(url)) addStream(url,match[2] || 'Belgesel',base+'/',/\.m3u8(?:[?#]|$)/i.test(url) ? 'hls' : 'mp4');
     }
   }
   for (const m of normalized.matchAll(/https?:\/\/[^"'\s<>\\]+\.(?:m3u8|mp4)(?:[?#][^"'\s<>\\]*)?/gi)) {

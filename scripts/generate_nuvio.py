@@ -22,7 +22,7 @@ GITHUB_REPO = "re-cox/cloudstream-dizi-repo"
 DOMAINS_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_REPO}/main/domains.json"
 
 SITES_META = [
-    {"id":"belgeselx", "siteKey":"BelgeselX", "name":"BelgeselX", "description":"Türkçe belgesel dizileri", "supportedTypes":["tv"], "searchMode":"belgeselx_cse"},
+    {"id":"belgeselx", "version":"1.5.1", "siteKey":"BelgeselX", "name":"BelgeselX", "description":"Türkçe belgesel dizileri", "supportedTypes":["tv"], "searchMode":"belgeselx_cse"},
     {"id":"dizikorea", "siteKey":"DiziKorea", "name":"DiziKorea", "description":"Türkçe altyazılı Asya dizileri ve filmleri", "supportedTypes":["tv","movie"], "searchMode":"dizikorea_api"},
     {
         "id": "dizipal",
@@ -195,7 +195,7 @@ def main() -> None:
         "id": "re-cox-dizi-repo",
         "name": "re-cox TR (Nuvio JS)",
         "description": "Otomatik domain takipli Türkçe dizi ve film sağlayıcıları",
-        "version": "1.4.1",
+        "version": "1.4.2",
         "author": "re-cox",
         "repository": f"https://github.com/{GITHUB_REPO}",
         "scrapers": scrapers,
