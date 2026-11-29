@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-11-28T20:16:45.986443+00:00",
+  "updatedAt": "2026-11-29T07:40:02.187902+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 8,
       "excluded": [],
       "unresolved": [
         {
-          "title": "WWE Survivor Series",
-          "reason": "ambiguous or unmatched title: WWE Survivor Series"
+          "title": "Sex/Life",
+          "reason": "ambiguous or unmatched title: Sex/Life"
+        },
+        {
+          "title": "The Body",
+          "reason": "ambiguous or unmatched title: The Body"
         }
       ],
       "status": "updated"

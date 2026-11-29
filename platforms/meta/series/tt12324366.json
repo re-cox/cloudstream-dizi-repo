@@ -28,10 +28,10 @@
       "moviedb": 117.282,
       "stremio": 3.9093999999999998,
       "stremio_lib": 0,
-      "trakt": 4621
+      "trakt": 4104
     },
     "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-    "runtime": "40 min",
+    "runtime": "41 min",
     "status": "Continuing",
     "tvdb_id": 415151,
     "director": [],
@@ -345,11 +345,12 @@
         "firstAired": "2026-11-27T20:00:00.000Z",
         "tvdb_id": 11924974,
         "rating": "0",
-        "overview": "",
+        "overview": "The new prophecy divides our heroes. The quest team of demigods and hunters head to Washington D.C. and find themselves hunted by new foes. Percy makes a perilous vow to protect a bold young demigod. Annabeth takes on the weight of the world.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/3/w780.jpg",
         "id": "tt12324366:3:3",
         "released": "2026-11-27T20:00:00.000Z",
-        "episode": 3
+        "episode": 3,
+        "description": "The new prophecy divides our heroes. The quest team of demigods and hunters head to Washington D.C. and find themselves hunted by new foes. Percy makes a perilous vow to protect a bold young demigod. Annabeth takes on the weight of the world."
       },
       {
         "name": "We Visit the Junkyard of the Gods",
@@ -358,11 +359,12 @@
         "firstAired": "2026-11-27T20:00:00.000Z",
         "tvdb_id": 11924975,
         "rating": "0",
-        "overview": "",
+        "overview": "Percy protects his questmates by leading them to the Junkyard of the Gods where they must face an unexpected security system. With the Winter Solstice approaching, some gods try to hedge their bets with the forbidden children of the Great Prophecy. The quest team suffers an unimaginable loss.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/4/w780.jpg",
         "id": "tt12324366:3:4",
         "released": "2026-11-27T20:00:00.000Z",
-        "episode": 4
+        "episode": 4,
+        "description": "Percy protects his questmates by leading them to the Junkyard of the Gods where they must face an unexpected security system. With the Winter Solstice approaching, some gods try to hedge their bets with the forbidden children of the Great Prophecy. The quest team suffers an unimaginable loss."
       },
       {
         "name": "I have a Dam Problem",

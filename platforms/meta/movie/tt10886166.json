@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "imdb_id": "tt10886166",
+    "name": "365 Gün",
+    "popularities": {
+      "trakt": 2,
+      "moviedb": 7.934,
+      "stremio": 0.2644666666666667,
+      "stremio_lib": 0
+    },
+    "type": "movie",
+    "cast": [
+      "Anna-Maria Sieklucka",
+      "Michele Morrone",
+      "Bronislaw Wroclawski"
+    ],
+    "country": "Poland",
+    "description": "Tutkusuz bir ilişki yaşayan ateşli bir yönetici, dominant bir mafya babasının eline düşer. Adam kaçırıp hapsettiği kadına, ona âşık olması için bir yıl verir.",
+    "director": [
+      "Barbara Bialowas",
+      "Tomasz Mandes"
+    ],
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "imdbRating": "3.3",
+    "poster": "https://image.tmdb.org/t/p/w500/jlJsRsfdUocJU5Za7exTIwBDK8E.jpg",
+    "released": "2020-06-07T00:00:00.000Z",
+    "runtime": "114 min",
+    "slug": "movie/365-days-10886166",
+    "writer": [
+      "Tomasz Klimala",
+      "Tomasz Mandes",
+      "Barbara Bialowas"
+    ],
+    "year": "2020",
+    "moviedb_id": 664413,
+    "trailers": [
+      {
+        "source": "J79D3hny-e8",
+        "type": "Trailer"
+      }
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt10886166/img",
+    "awards": "2 wins & 5 nominations total",
+    "dvdRelease": "2020-06-07T00:00:00.000Z",
+    "popularity": 0.2644666666666667,
+    "id": "tt10886166",
+    "genres": [
+      "Romantik",
+      "Dram",
+      "Suç"
+    ],
+    "releaseInfo": "2020",
+    "trailerStreams": [
+      {
+        "title": "365 Days",
+        "ytId": "J79D3hny-e8"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt10886166",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

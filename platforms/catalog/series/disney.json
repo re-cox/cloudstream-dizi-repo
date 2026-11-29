@@ -105,17 +105,18 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt38413198",
+      "name": "Tracker",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/kpGNC7yOcHRUN7wQ40ePre9ZybH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z5CT05RSHbR1CTDfSFDOykGjsIC.jpg",
-      "name": "Halef: Köklerin Çağrısı",
-      "description": "Doğduğu toprakların ona biçtiği kadere meydan okuyarak başarılı bir cerrah olan Serhat, sevdiği kadın Melek’le ailesinden gizlice evlenir. Ancak kısa süre sonra, Urfa’ya dönmek zorunda kalır ve yöredeki iki köklü aile arasındaki kan davası nedeniyle Yıldız’la da imam nikahı kıymaya zorlanır.\n\nBir cerrahken ağaya dönüşen Serhat’ın yalnızca gücü değil, aşkı da büyük bir sınavdan geçecektir. Melek’in konağa gelişiyle birlikte Serhat, iki kadının ailesi ve geçmişlerinden gelen sırlarla yüzleşmek zorunda kalır. Çünkü bu konakta hiç kimse masum değildir. Herkesin sakladığı bir geçmişi, gömdüğü bir sırrı vardır...",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
       "genres": [
-        "Dram"
+        "Dram",
+        "Suç"
       ],
-      "releaseInfo": "2025",
-      "imdbRating": "4.6",
+      "releaseInfo": "2024",
       "posterShape": "poster"
     }
   ]
