@@ -60,6 +60,21 @@
       "posterShape": "poster"
     },
     {
+      "name": "VisionQuest",
+      "type": "series",
+      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
+      "imdbRating": "7.8",
+      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "id": "tt23112594",
+      "genres": [
+        "Bilim Kurgu & Fantazi",
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt19759234",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/3Fe4MMlydVQ3o5eYA4AVKjLMSPb.jpg",
@@ -87,21 +102,6 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "4.9",
-      "posterShape": "poster"
-    },
-    {
-      "name": "VisionQuest",
-      "type": "series",
-      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
-      "imdbRating": "7.8",
-      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "id": "tt23112594",
-      "genres": [
-        "Bilim Kurgu & Fantazi",
-        "Dram"
-      ],
-      "releaseInfo": "2026",
       "posterShape": "poster"
     },
     {
