@@ -32,6 +32,22 @@
       "posterShape": "poster"
     },
     {
+      "description": "Patrick Jane isimli bir medyum, sirkte çalışan ve gözlem güçlerini kullanarak insanlar hakkında birtakım fikirler edinip bu fikirleri onlara medyum gibi satan biridir. Bir gün bu özelliği sebebiyle televizyona çıkar ve kendine Red John isimli bir düşman edinir. Red John Jane’in kızını ve eşini öldürünce ortada kalan ve bu ölümlerin sebebinin kendisi olduğunu düşünen Jane, en sonunda FBI’a başvurarak Red John’ın peşine düşmek ister. Her ne kadar ilk başlarda bu isteği geri çevrilse de FBI’ın çözemediği birtakım davaları çözen Jane, bu özel ekibe danışman olarak işe alınır.",
+      "imdbRating": "8.2",
+      "name": "The Mentalist",
+      "poster": "https://image.tmdb.org/t/p/w500/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "id": "tt1196946",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2008",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt2531336",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
@@ -48,6 +64,22 @@
       "posterShape": "poster"
     },
     {
+      "name": "From",
+      "type": "series",
+      "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
+      "imdbRating": "7.7",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "id": "tt9813792",
+      "genres": [
+        "Gizem",
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ],
+      "releaseInfo": "2022",
+      "posterShape": "poster"
+    },
+    {
       "name": "Seni Tanıyorum",
       "type": "series",
       "imdbRating": "",
@@ -59,6 +91,20 @@
       ],
       "releaseInfo": "2026",
       "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
+      "type": "movie",
+      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/1ehMW3tG11vfyfjMmYR580Jd6fg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "id": "tt37267166",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
       "posterShape": "poster"
     },
     {
@@ -78,20 +124,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
-      "type": "movie",
-      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/1ehMW3tG11vfyfjMmYR580Jd6fg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "id": "tt37267166",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt34691876",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/4yfVzVduVckj2D5oYqnjIQnVJn7.jpg",
@@ -104,38 +136,6 @@
       ],
       "releaseInfo": "2025",
       "imdbRating": "5.7",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Katil Makine",
-      "type": "movie",
-      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
-      "imdbRating": "6.3",
-      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
-      "id": "tt15940132",
-      "genres": [
-        "Aksiyon",
-        "Bilim-Kurgu",
-        "Gerilim"
-      ],
-      "releaseInfo": "2026",
-      "posterShape": "poster"
-    },
-    {
-      "name": "365 Gün",
-      "type": "movie",
-      "description": "Tutkusuz bir ilişki yaşayan ateşli bir yönetici, dominant bir mafya babasının eline düşer. Adam kaçırıp hapsettiği kadına, ona âşık olması için bir yıl verir.",
-      "imdbRating": "3.3",
-      "poster": "https://image.tmdb.org/t/p/w500/jlJsRsfdUocJU5Za7exTIwBDK8E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
-      "id": "tt10886166",
-      "genres": [
-        "Romantik",
-        "Dram",
-        "Suç"
-      ],
-      "releaseInfo": "2020",
       "posterShape": "poster"
     }
   ]

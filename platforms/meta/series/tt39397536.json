@@ -4,8 +4,8 @@
     "name": "Seni Tanıyorum",
     "popularities": {
       "trakt": 223,
-      "moviedb": 8.1429,
-      "stremio": 0.27142999999999995,
+      "moviedb": 7.0515,
+      "stremio": 0.23505,
       "stremio_lib": 0
     },
     "type": "series",
@@ -38,7 +38,7 @@
     "writer": [],
     "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt39397536/img",
-    "popularity": 0.27142999999999995,
+    "popularity": 0.23505,
     "id": "tt39397536",
     "genres": [
       "Dram"
