@@ -5,6 +5,7 @@
       "repository": "neoser1984/neowatch",
       "branch": "main",
       "pinnedCommit": "13b96229ed698251827568ff914ba3b6830e16c9",
+      "reviewedCommit": "f1b4c6682fb336159adb6336d3d2fe7836700f9b",
       "license": "GPL-3.0-only",
       "modules": [
         "DiziBox",

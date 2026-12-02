@@ -11,6 +11,8 @@ def main():
     config = json.loads((root / 'upstreams.json').read_text(encoding='utf-8'))
     results = []
     for source in config['sources']:
+        # Keep the original attribution pin; independently record later reviewed heads.
+        baseline = source.get('reviewedCommit', source['pinnedCommit'])
         headers = {'User-Agent': 'cloudstream-dizi-upstream-check', 'Accept': 'application/vnd.github+json'}
         if os.environ.get('GITHUB_TOKEN'):
             headers['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
@@ -18,10 +20,11 @@ def main():
         try:
             with urllib.request.urlopen(req, timeout=20) as response:
                 commit = json.load(response)['sha']
-            changed = commit != source['pinnedCommit']
+            changed = commit != baseline
             results.append({'repository': source['repository'], 'pinned': source['pinnedCommit'],
+                            'reviewed': baseline,
                             'head': commit, 'status': 'review_required' if changed else 'unchanged',
-                            'compareUrl': 'https://github.com/' + source['repository'] + '/compare/' + source['pinnedCommit'] + '...' + commit})
+                            'compareUrl': 'https://github.com/' + source['repository'] + '/compare/' + baseline + '...' + commit})
         except Exception as error:
             results.append({'repository': source['repository'], 'status': 'check_failed', 'errorType': type(error).__name__})
     report = {'checkedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'results': results}

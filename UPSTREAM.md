@@ -20,4 +20,11 @@ The DiziPal and Dizilla main provider classes were subsequently reimplemented ag
 
 Machine-readable pins are in upstreams.json. check-upstreams.yml checks every six hours and reports drift without replacing locally adapted code.
 
+On 2 December 2026, upstream changes through `f1b4c6682fb336159adb6336d3d2fe7836700f9b`
+were reviewed against the original pin. The comparison changed only InatBox,
+RecTV and NeoTeshis files; none of the imported modules changed. `reviewedCommit`
+records that review separately from `pinnedCommit`, which remains the original
+source attribution. Future checks compare against the reviewed head and still
+fail for new unreviewed commits or request errors.
+
 BelgeselX and DiziKorea were added on 29 November 2026 with the same pinned upstream commit. Local changes add shared domain resolution, ad filtering, current FirePlayer query-hash handling, and exact BelgeselX episode selection in the standalone Nuvio implementation.
