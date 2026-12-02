@@ -1,122 +1,167 @@
-# CloudStream & Nuvio Özel Dizi/Film Repo (`re-cox`)
+# re-cox · CloudStream ve Nuvio Türkçe Kaynak Deposu
 
-Değişen site adreslerini (domain) otomatik takip eden **CloudStream 3** ve **Nuvio** uyumlu Türkçe dizi/film reposu.
+Değişen site adreslerini otomatik takip eden, **CloudStream 3 / uyumlu NuvioTV istemcileri için 18 eklenti** ve **Nuvio JS için 18 sağlayıcı** içeren dizi, film ve belgesel deposu. Platform keşif katalogları ve internetten Canlı TV paketi ayrı bağlantılarla eklenir.
 
-> **26 Kasım 2026 güncellemesi:** Domain kimlik kontrolü, sağlık raporu, kalıcı Cloudstream adres önbelleği ve upstream değişiklik takibi eklendi. DiziBal ve KültFilmler yeni kaynaklar; JetFilmizle erişim sorunu nedeniyle deneysel/varsayılan kapalı. 16 CS paketi derleniyor; bu sayı çalışan site sayısı değildir. [Güncel doğrulama ve kalan sınırlar](docs/GUNCELLEME-2026-11-26.md).
+**Son dokümantasyon güncellemesi: 2 Aralık 2026.** Sağlayıcı sayısı, çalışan site veya sorunsuz oynatılan içerik sayısı değildir. Erişim; bölge, ağ, site değişiklikleri ve kullanılan istemciye göre değişebilir.
 
-## Uygulamalara Ekleme Bağlantıları
+## Kurulum
 
-### CloudStream 3
-**Ayarlar → Eklentiler (Extensions) → Depo Ekle (Add Repository):**
+### CloudStream 3 ve `.cs3` destekleyen NuvioTV
+
+Uygulamanın **Ayarlar → Eklentiler → Depo ekle** bölümüne şu bağlantıyı ekleyin; ardından istediğiniz eklentileri yükleyin:
+
 ```text
 https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/repo.json
 ```
 
-### NuvioTV (box için önerilen)
+Siteye özel çıkarıcılar ve gerektiğinde istemcinin WebView ortamı bu paketlerde kullanılır. Nuvio istemcilerinin tümü `.cs3` desteklemez; uygulamanız JS sağlayıcı deposu istiyorsa aşağıdaki manifesti kullanın. Menü adları istemci sürümüne göre değişebilir.
 
-**Ayarlar → İçerik ve Keşif → Uzantılar → Depo ekle:**
-```text
-https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/repo.json
-```
+### Nuvio JS
 
-NuvioTV `.cs3` paketlerini doğrudan destekler. Bu yol, siteye özel çözücüleri ve gerektiğinde uygulamanın WebView ortamını kullanır.
+**Ayarlar → Eklentiler / Plugins → Depo ekle** bölümüne:
 
-### Nuvio JS / diğer uyumlu istemciler
-**Ayarlar → Eklentiler / Plugins → Depo Ekle:**
 ```text
 https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/nuvio/manifest.json
 ```
 
----
+Manifest sürümü **1.4.2**. BelgeselX sağlayıcısı **1.5.1**, diğer JS sağlayıcıları **1.5.0** sürümündedir. JetFilmizle deneysel olduğu için JS manifestinde varsayılan kapalıdır. DiziKorea dahil diğer sağlayıcılar manifestte açıktır; kişisel kaynak seçiminizi istemciden yönetebilirsiniz.
 
-## 29 Kasım 2026 — yeni kaynaklar
+## Dahil edilen kaynaklar
 
-BelgeselX ve DiziKorea, CloudStream ve Nuvio JS depolarına eklendi. Toplam 18 sağlayıcı vardır; bu sayı her içeriğin oynatıldığı anlamına gelmez. DiziKorea dahil kaynaklar istemcinin eklenti ayarlarından açılıp kapatılabilir. Mevcut kişisel kataloglar ve kaynak seçimleri değiştirilmez.
+Aşağıdaki adresler 2 Aralık 2026 tarihindeki [domain kaydının](domains.json) bir görüntüsüdür; uygulamalar güncel adresi bu kayıttan alır. Adresin listede bulunması, bugün oynatma testinin geçtiği anlamına gelmez.
 
-BelgeselX araması sitenin kullandığı Google CSE hizmetine bağlıdır. Bölüm seçiminde sezon/bölüm eşleştirilir. Alternatif OK.ru kaynağında medya verisi doğrulandı; bazı Google tabanlı bağlantılar HTTP 403 döndü. DiziKorea'da arama → doğru bölüm → FirePlayer → yayın verisi zinciri HTTP ile doğrulandı. Fiziksel TV'de bu iki yeni sağlayıcı ayrıca test edilmedi.
+| Kaynak | İçerik | Kayıtlı adres |
+| :--- | :--- | :--- |
+| DiziPal | Dizi ve film | `https://dizipal2163.com` |
+| HDFilmCehennemi | Film ve dizi | `https://www.hdfilmcehennemi.nl` |
+| DiziBox | Dizi | `https://www.dizibox.live` |
+| Dizilla | Dizi | `https://dizilla.la` |
+| DiziYou | Dizi | `https://www.diziyou.love` |
+| SezonlukDizi | Dizi | `https://sezonlukdizi.cc` |
+| FilmModu | Film | `https://filmmodu.icu` |
+| DiziMom | Dizi ve film | `https://ddizimom.icu` |
+| FullHDFilmizlesene | Film | `https://www.fullhdfilmizlesene.now` |
+| FilmMakinesi | Film | `https://filmmakinesi.co` |
+| WebteIzle | Film | `https://webteizle.info` |
+| SelcukFlix | Dizi ve film | `https://selcukflix.app` |
+| SetFilmIzle | Film ve dizi | `https://www.setfilmizle.ltd` |
+| DiziBal | Dizi ve film | `https://dizibal.org` |
+| KültFilmler | Film ve dizi | `https://kultfilmler.net` |
+| BelgeselX | Belgesel | `https://belgeselx.com` |
+| DiziKorea | Asya dizileri ve film | `https://dizikorea3.com` |
+| JetFilmizle | Film ve dizi · deneysel | `https://jetfilmizle.app` |
 
-## Dahil Edilen Kaynaklar
+**InatBox ve RecTV bu deponun sağlayıcıları arasında değildir.** Ayrı kurulan Android uygulamaları ve üst kaynak depolardaki diğer eklentiler bu listeye dahil değildir.
 
-| Eklenti | Tür | Takip Stratejisi | Başlangıç Adresi |
-| :--- | :--- | :--- | :--- |
-| **DiziPal** | Dizi & Film | Duyuru + Sıralı Numara | `https://dizipal2150.com` |
-| **HDFilmCehennemi** | Film & Dizi | Yönlendirme + TLD Mirror | `https://www.hdfilmcehennemi.nl` |
-| **DiziBox** | Dizi | Yönlendirme + TLD Mirror | `https://www.dizibox.live` |
-| **Dizilla** | Dizi | Yönlendirme + TLD Mirror | `https://dizilla.now` |
-| **DiziYou** | Dizi | Yönlendirme + TLD Mirror | `https://www.diziyou.one` |
-| **SezonlukDizi** | Dizi | Yönlendirme + TLD Mirror | `https://sezonlukdizi.cc` |
-| **FilmModu** | Film | Yönlendirme + TLD Mirror | `https://filmmodu.news` |
-| **DiziMom** | Dizi & Film | Yönlendirme + TLD Mirror | `https://ddizimom.net` |
-| **FullHDFilmizlesene** | Film | Yönlendirme + TLD Mirror | `https://www.fullhdfilmizlesene.now` |
-| **FilmMakinesi** | Film | Yönlendirme + TLD Mirror | `https://filmmakinesi.to` |
-| **WebteIzle** | Film | Yönlendirme + TLD Mirror | `https://webteizle.info` |
-| **SelcukFlix** | Dizi & Film | Yönlendirme + TLD Mirror | `https://selcukflix.app` |
-| **SetFilmIzle** | Film & Dizi | Yönlendirme + TLD Mirror | `https://www.setfilmizle.ltd` |
+### BelgeselX ve DiziKorea
 
-| **DiziBal** | Dizi & Film | Kimlik kontrolü | `https://dizibal.org` |
-| **KültFilmler** | Film & Dizi | Kimlik kontrolü | `https://kultfilmler.net` |
-| **BelgeselX** | Belgesel | Kimlik + yönlendirme kontrolü | `https://belgeselx.com` |
-| **DiziKorea (isteğe bağlı)** | Asya Dizisi & Film | Kimlik + yönlendirme kontrolü | `https://dizikorea3.com` |
-| **JetFilmizle (deneysel)** | Film & Dizi | Kimlik kontrolü | `https://jetfilmizle.app` |
+29 Kasım 2026'da her iki paket türüne eklendi. BelgeselX araması sitenin Google CSE hizmetine bağlıdır; doğru sezon/bölüm seçimi ve OK.ru alternatifindeki medya verisi kontrol edildi. Bazı Google tabanlı alternatifler HTTP 403 dönebilir. DiziKorea'da arama → bölüm seçimi → FirePlayer → medya verisi zinciri doğrulandı.
 
----
+Bu kontroller HTTP düzeyindedir; bu iki sağlayıcı için fiziksel TV'de görüntü/ses testi yapılmış sayılmaz. Kayıtlar: [BelgeselX](docs/belgeselx-live-2026-11-29.json), [DiziKorea](docs/dizikorea-live-2026-11-29.json).
 
-## Otomatik Domain Takibi Nasıl Çalışır?
+## Kataloglar ve ana ekran
 
-1. **GitHub Actions Zamanlayıcısı (`.github/workflows/update-domains.yml`)**
-   - Her **4 saatte bir** `scripts/update_domains.py` scriptini çalıştırır.
-   - Yalnız tanımlı/izinli hedeflere giden yönlendirmeleri ve site şablonunu kabul eder; BTK engel sayfalarını ve domain park sayfalarını (`sedoparking`, `buy this domain` vb.) eler.
-   - Her site için en fazla 45 saniye kontrol bütçesi, dört paralel kontrol, ayrı sağlık artifact'i ve Actions özeti üretir. Hiçbir site doğrulanamazsa hata koduyla çıkar.
-   - Sayfa içi duyuruları (ör. *"Sonraki adresimiz Dizipal2151.com olacaktır"*) okuyup `nextUrl` olarak önceden kaydeder.
-   - Mevcut adres kapandığında sırayla `nextUrl` → `mirrors` (TLD alternatifleri) → sıralı numara (`+1 .. +15`) taraması yaparak `domains.json` dosyasını otomatik günceller.
-2. **Uygulama İçi Canlı Çözümleyici (CloudStream & Nuvio)**
-   - Hem CloudStream eklentileri (`common/src/main/kotlin/com/dizi/DomainResolver.kt`) hem de Nuvio JS eklentileri (`nuvio/providers/*.js`) güncel adresi doğrudan `domains.json` üzerinden çeker.
-   - CloudStream'in ortak `getDoc` / `getText` akışında ve Nuvio site isteklerinde bağlantı/engel hatası olursa alternatif adresler denenir. 404 hatası domain değişikliği sayılmaz.
-   - Ayna ve sıralı adaylar dönüşümlü denenir. Cloudstream denemeleri toplam 16 saniye ile sınırlıdır; JS tarafı da yeni denemeleri 16 saniye sonunda durdurur, tek isteğin zaman aşımı istemcinin fetch ortamına bağlıdır. Sıralı adaylar `N+1..N+3` ile sınırlıdır. Bu mekanizma eski sayfa yollarını veya siteye özel oynatıcıları kendiliğinden onarmaz. Ortak akışın dışındaki JSON/POST istekleri ayrıca ele alınmalıdır.
+Kataloglar afişleri, tanıtımları ve bölüm listesini; kaynak sağlayıcıları ise oynatma bağlantılarını sunar. Bir kaynağa yeni bölüm eklenmesi, ayrı bir kataloğun bölüm listesini otomatik tamamlamaz.
 
-## Yerel kontroller
+### İzlemeli
 
-```powershell
-python scripts/generate_nuvio.py
-python -m unittest discover -s scripts -v
-node --test scripts/test_nuvio.cjs scripts/test_live_checker.cjs
-python scripts/check_sites.py --output site-health.json
-```
-
-Nuvio kaynakları `scripts/nuvio_provider.js` şablonundan ve lisans bilgisi `scripts/vendor/` altında bulunan yerel kripto yardımcılarından üretilir. Şablonu değiştirdikten sonra üreticiyi çalıştırın. Testler eşleşme, bölüm seçimi, adres geçişi ve temel bağlantı çözümünü denetler; bütün sitelerin canlı oynatma garantisi değildir. `check_sites.py` yalnızca ana sayfalara erişimi ölçer ve domain listesini değiştirmez.
-
-CloudStream derlemesi (JDK 17+ ve Android SDK 34 gerekir):
-
-```powershell
-.\gradlew.bat make makePluginsJson :Dizilla:testDebugUnitTest
-```
-
-Canlı Nuvio HTTP denetimi (medyanın tamamını indirmez; başarısız kaynak varsa çıkış kodu 1):
-
-```powershell
-node scripts/check_nuvio_live.cjs --output site-streams.json
-```
-
-Kaynak ve çıkarıcı uyarlamaları GPL-3.0 kapsamındadır; katkı bilgisi [UPSTREAM.md](UPSTREAM.md), üçüncü taraf lisansları `scripts/vendor/` altındadır.
-
-## İzlemeli kataloğu ve hero alanı
-
-İzlemeli'yi kendi güncel manifestinden **doğrudan** kullanın; akış sağlayıcılarımızla birlikte çalışır:
+Güncellemelerini doğrudan almak için kendi manifestini kullanın:
 
 ```text
 https://izlemeli.github.io/nuvio/tr/manifest.json
 ```
 
-PC Nuvio'da **Ayarlar → Görünüm → Düzen → Ana ekran → Öne çıkan kaynakları** bölümünden en fazla iki katalog seçin. Önerilen: **Şu An Popüler — Filmler** ve **En Yüksek Puanlı Diziler — Diziler**. “Öne çıkanları göster” açık olsa bile sıfır kaynak seçiliyse hero alanı boş kalabilir. Bu iki seçim PC uygulamasında yapıldı ve arka plan görseliyle doğrulandı. Box'ta aynı ayar ayrıca kontrol edilmelidir; eşitlendiği varsayılmıyor.
+Standart Nuvio PC istemcisinde hero için **Ayarlar → Görünüm → Düzen → Ana ekran → Öne çıkan kaynakları** bölümünden katalog seçilebilir. Menü ve seçenekler sürüme göre değişir. Bu ayar özel ALEN launcher'ın hero seçimiyle aynı değildir.
 
-Kataloğun güncellemelerini almak için kopyasını yayımlamıyoruz. Kaynak eklentileri ile katalog eklentisi farklı işler yapar.
+### Netflix, Disney+ ve Exxen keşif bantları
+
+Ayrı katalog eklentisi olarak ekleyin:
+
+```text
+https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/platforms/manifest.json
+```
+
+Bant sırası:
+
+1. Netflix · Gündemdekiler
+2. Disney+ · Türkiye’de Bugünün Top 10 Dizileri
+3. Exxen · Öne Çıkanlar
+
+Türkiye sayfalarından alınan keşif verileri GitHub Actions ile **6 saatte bir** yenilenmek üzere zamanlanır. Zamanlanmış işler gecikebilir; istemci önbelleği de görünürlüğü etkiler. Yanlış bölge veya geçersiz yanıt durumunda son geçerli veriyi koruyan kontroller vardır. Bunlar resmî platform oynatma servisleri değildir; abonelik veya yayın erişimi sağlamaz. Kaynak sitenin sunduğu içeriğe göre bantlar değişebilir.
+
+### ALEN / özel box uygulaması
+
+ALEN, ayrıca geliştirilmiş NuvioTV tabanlı launcher uygulamasıdır. Bu depoyu eklemek tek başına launcher'ı kurmaz veya başka Nuvio istemcilerinin görünümünü değiştirmez.
+
+Mevcut özel ana ekran; uygulama kısayolları, hero, YouTube önerileri, Kütüphanem, Takip ettiklerim / İzlemeye devam et, platform bantları ve İzlemeli kataloglarını bir araya getirir. Hero, uygun yeni bölüm varsa takip edilen içerikten, yoksa İzlemeli'den seçilir; özel hero kaynak seçimi henüz bir ayar olarak sunulmaz.
+
+Ayrı IPTV liste/hesap entegrasyonu ve Spor ekranı henüz bu deponun yayımlanmış özellikleri arasında değildir. Uydu girişine geçiş de Canlı TV paketinin özelliği değildir; TV'ye uygun ek kontrol ve cihazda doğrulama gerektirir.
 
 ## Nuvio içinde Canlı TV
 
-TRT 1, TV8, Kanal D, ATV, NOW / FOX, Star TV, Show TV, Kanal 7, Beyaz TV, tv2, TV8,5, TV8 Int, A2 TV ve NTV için küçük canlı kanal paketi:
+Ayrı katalog eklentisi:
 
 ```text
 https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/live/manifest.json
 ```
 
-Nuvio'nun katalog eklentisi olarak eklenir. Üç kanalın HLS ve ilk video parçası HTTP kontrolünden geçti; box oynatma testi akşam yapılacak. [Kanal paketi ve kaynak bilgileri](live/README.md). HDMI 2'deki uydu alıcısından bağımsız olarak internetten oynatır.
+**14 kanal:** TRT 1, TV8, Kanal D, ATV, NOW / FOX, Star TV, Show TV, Kanal 7, Beyaz TV, tv2, TV8,5, TV8 Int, A2 TV ve NTV. FOX, NOW'un eski adı olduğu için ayrı kopya oluşturulmadı. Şaban TV dahil değildir.
+
+26 Kasım 2026'da 14 kanalın HLS listesi ve ilk medya parçası HTTP kontrolünden geçti. ATV için box'ta görüntü ve ses ayrıca kullanıcı tarafından doğrulandı; bu sonuç tüm kanalların sürekli çalıştığı anlamına gelmez. Paket internetten oynatır; HDMI girişini değiştirmez ve EPG/program rehberi sunmaz.
+
+[Kanal paketi, kaynaklar ve kontrol komutları](live/README.md) · [HTTP doğrulama kaydı](docs/live-tv-expanded-http-2026-11-26.json)
+
+## Reklam filtresi ve sınırları
+
+Ortak reklam politikası, ayrı reklam bağlantılarını ve tanınan reklam alan adlarını filtreler. Nuvio JS tarafında reklam olarak işaretlenmiş kaynaklar ve VAST/VMAP gibi reklam yanıtları da ayıklanır. **Videonun içine gömülü logo, bant veya reklam sahneleri kaldırılmaz.** Her kaynağın reklamsız olduğu garanti edilmez.
+
+Politika: [ad-policy.json](ad-policy.json). Sorun bildirirken kaynak adı, içerik adı, sezon/bölüm ve istemci sürümünü belirtin; şifre veya hesap anahtarı paylaşmayın.
+
+## Otomatik bakım
+
+- **Domain takibi — 4 saatte bir:** İzinli yönlendirmeleri, site kimliğini ve varsa sonraki adres duyurusunu denetler. Engel/park sayfalarını eler, doğrulanan adresleri `domains.json` içine yazar ve sağlık raporu üretir. Hiçbir site doğrulanamazsa iş başarısız olur; başarılı iş bütün sitelerin sağlıklı olduğunu göstermez.
+- **Platform katalogları — 6 saatte bir:** Netflix, Disney+ ve Exxen keşif bantlarını yeniler.
+- **Üst kaynak kontrolü — 6 saatte bir:** Neowatch'taki yeni commitleri inceleme için bildirir; uyarlanmış kodu otomatik değiştirmez. İncelenmiş son commit `reviewedCommit`, kodun alındığı asıl commit `pinnedCommit` alanında tutulur. Yeni incelenmemiş commit veya istek hatası kontrolü başarısız yapar.
+- **Derleme ve doğrulama:** CloudStream paketlerini üretir; sağlayıcı ve katalog kontrollerini çalıştırır.
+
+Uygulamalar güncel domain kaydını okur. Ortak istek akışındaki bağlantı/engel hatalarında alternatifler denenir; 404 tek başına domain değişikliği sayılmaz. Site yapısı, eski bölüm yolları veya oynatıcı değişiklikleri yalnızca domain takibiyle onarılmaz.
+
+[GitHub Actions çalıştırmaları](https://github.com/re-cox/cloudstream-dizi-repo/actions) · [Üst kaynak ve lisans bilgileri](UPSTREAM.md) · [26 Kasım teknik değerlendirmesi](docs/GUNCELLEME-2026-11-26.md)
+
+## Geliştirme ve yerel kontroller
+
+Python testleri için bağımlılık:
+
+```powershell
+python -m pip install beautifulsoup4==4.14.2
+```
+
+Üretim ve testler:
+
+```powershell
+python scripts/generate_nuvio.py
+python -m unittest discover -s scripts -v
+node --test scripts/test_nuvio.cjs scripts/test_live_checker.cjs
+```
+
+JS sağlayıcıları `scripts/nuvio_provider.js` şablonundan üretilir; değişikliklerden sonra üreticiyi çalıştırın. Kripto yardımcılarının lisansları `scripts/vendor/` altındadır. Otomatik testler canlı oynatma garantisi değildir.
+
+CloudStream derlemesi (JDK 17+ ve Android SDK 34):
+
+```powershell
+.\gradlew.bat make makePluginsJson :Dizilla:testDebugUnitTest
+```
+
+İsteğe bağlı canlı HTTP kontrolleri:
+
+```powershell
+python scripts/check_sites.py --output site-health.json
+node scripts/check_nuvio_live.cjs --output site-streams.json
+node scripts/check_live_tv.cjs --output live-tv-health.json
+```
+
+Bu denetimler medyanın tamamını indirmez ve fiziksel TV'de oynatmanın yerini tutmaz. `check_sites.py` yalnızca ana sayfa erişimini ölçer, domain listesini değiştirmez.
+
+## Lisans
+
+Kaynak ve çıkarıcı uyarlamaları **GPL-3.0** kapsamındadır. Asıl katkı sahipleri ve yerel uyarlamalar [UPSTREAM.md](UPSTREAM.md) içinde belirtilir; lisans metni [LICENSE](LICENSE) dosyasındadır.
