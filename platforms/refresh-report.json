@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:32:17.246186+00:00",
+  "updatedAt": "2026-12-02T02:58:57.605122+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -8,8 +8,8 @@
       "excluded": [],
       "unresolved": [
         {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
+          "title": "Trinity",
+          "reason": "ambiguous or unmatched title: Trinity"
         }
       ],
       "status": "updated"

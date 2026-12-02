@@ -198,31 +198,9 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt39333720/1/9/w780.jpg",
         "moviedb_id": 8136408
-      },
-      {
-        "id": "tt39333720:1:10",
-        "title": "Episode 10",
-        "season": 1,
-        "episode": 10,
-        "number": 10,
-        "released": "2026-11-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt39333720/1/10/w780.jpg",
-        "moviedb_id": 8164160
-      },
-      {
-        "id": "tt39333720:1:11",
-        "title": "Episode 11",
-        "season": 1,
-        "episode": 11,
-        "number": 11,
-        "released": "2026-12-06T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt39333720/1/11/w780.jpg",
-        "moviedb_id": 8196879
       }
     ],
-    "imdbRating": "5.7",
+    "imdbRating": "5.5",
     "language": "Turkish",
     "country": "Turkey",
     "slug": "series/master-omur-39333720",

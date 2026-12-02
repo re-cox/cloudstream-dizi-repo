@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "imdb_id": "tt21952924",
+    "name": "Phony",
+    "popularities": {
+      "trakt": 1533,
+      "moviedb": 15.2912,
+      "stremio": 0.5097066666666666,
+      "stremio_lib": 0
+    },
+    "type": "series",
+    "cast": [
+      "Connie Britton",
+      "Sam Nivola",
+      "Maliq Johnson"
+    ],
+    "country": "United States",
+    "description": "Lise öğrencisi Sonny Cooke, geçirdiği bir trafik kazasından sonra uyanır ve annesi Ellen'ın biraz farklı göründüğünü fark eder.",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Mystery"
+    ],
+    "imdbRating": "",
+    "released": "2026-10-20T00:00:00.000Z",
+    "slug": "series/phony-21952924",
+    "writer": [
+      "Nick Paley"
+    ],
+    "year": "2026–",
+    "runtime": "29 min",
+    "status": "Continuing",
+    "tvdb_id": 455844,
+    "moviedb_id": 275139,
+    "poster": "https://image.tmdb.org/t/p/w500/vuwpri7FVRbKuDoBe6zkd0hBS3A.jpg",
+    "trailers": [
+      {
+        "source": "y-68gT7y_sc",
+        "type": "Trailer"
+      }
+    ],
+    "director": [],
+    "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt21952924/img",
+    "popularity": 0.5097066666666666,
+    "id": "tt21952924",
+    "genres": [
+      "Komedi",
+      "Dram",
+      "Gizem"
+    ],
+    "releaseInfo": "2026",
+    "videos": [
+      {
+        "name": "Pilot",
+        "season": 1,
+        "number": 1,
+        "firstAired": "2026-10-20T08:00:00.000Z",
+        "tvdb_id": 10759366,
+        "rating": "0",
+        "overview": "Sonny Cooke, a high school student, awakes from a car accident to discover his mom, Ellen, looks slightly different.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/1/w780.jpg",
+        "id": "tt21952924:1:1",
+        "released": "2026-10-20T08:00:00.000Z",
+        "episode": 1,
+        "description": "Sonny Cooke, a high school student, awakes from a car accident to discover his mom, Ellen, looks slightly different."
+      },
+      {
+        "name": "Crosby, Stills, and Nash",
+        "season": 1,
+        "number": 2,
+        "firstAired": "2026-10-20T08:00:00.000Z",
+        "tvdb_id": 12040498,
+        "rating": "0",
+        "overview": "After hiding from his \"imposter\" mom all weekend, Sonny returns to school determined to find help. He pursues a police officer at Career Day who tells him someone broke into his house while he was in the hospital. Weldon suggests Sharla, a private investigator who believes in the paranormal.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/2/w780.jpg",
+        "id": "tt21952924:1:2",
+        "released": "2026-10-20T08:00:00.000Z",
+        "episode": 2,
+        "description": "After hiding from his \"imposter\" mom all weekend, Sonny returns to school determined to find help. He pursues a police officer at Career Day who tells him someone broke into his house while he was in the hospital. Weldon suggests Sharla, a private investigator who believes in the paranormal."
+      },
+      {
+        "name": "Reverse Cuckoo Situation",
+        "season": 1,
+        "number": 3,
+        "firstAired": "2026-10-27T08:00:00.000Z",
+        "tvdb_id": 12040499,
+        "rating": "0",
+        "overview": "Sonny is forced to stay home with Ellen, so he sets a trap to catch her in her lies. At school, rumors spread that Shovel saw a dead body, and Mallory and Chloe grow closer. Meanwhile, Sharla tails Ellen to a meeting with a menacing stranger behind a bar.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/3/w780.jpg",
+        "id": "tt21952924:1:3",
+        "released": "2026-10-27T08:00:00.000Z",
+        "episode": 3,
+        "description": "Sonny is forced to stay home with Ellen, so he sets a trap to catch her in her lies. At school, rumors spread that Shovel saw a dead body, and Mallory and Chloe grow closer. Meanwhile, Sharla tails Ellen to a meeting with a menacing stranger behind a bar."
+      },
+      {
+        "name": "Vibes Are Rancid",
+        "season": 1,
+        "number": 4,
+        "firstAired": "2026-11-03T08:00:00.000Z",
+        "tvdb_id": 12040500,
+        "rating": "0",
+        "overview": "Sonny goes to a party to find Shovel, who might have details about his “real” mom’s fate.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/4/w780.jpg",
+        "id": "tt21952924:1:4",
+        "released": "2026-11-03T08:00:00.000Z",
+        "episode": 4,
+        "description": "Sonny goes to a party to find Shovel, who might have details about his “real” mom’s fate."
+      },
+      {
+        "name": "House of Dog",
+        "season": 1,
+        "number": 5,
+        "firstAired": "2026-11-10T08:00:00.000Z",
+        "tvdb_id": 12040501,
+        "rating": "0",
+        "overview": "Sonny skips school with Mallory. Ellen investigates Sonny’s suspicious behavior.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/5/w780.jpg",
+        "id": "tt21952924:1:5",
+        "released": "2026-11-10T08:00:00.000Z",
+        "episode": 5,
+        "description": "Sonny skips school with Mallory. Ellen investigates Sonny’s suspicious behavior."
+      },
+      {
+        "name": "I'm Right Here",
+        "season": 1,
+        "number": 6,
+        "firstAired": "2026-11-17T08:00:00.000Z",
+        "tvdb_id": 12040502,
+        "rating": "0",
+        "overview": "Sonny's discovery about his mom's past leads to a potentially dangerous search for answers.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/6/w780.jpg",
+        "id": "tt21952924:1:6",
+        "released": "2026-11-17T08:00:00.000Z",
+        "episode": 6,
+        "description": "Sonny's discovery about his mom's past leads to a potentially dangerous search for answers."
+      },
+      {
+        "name": "What Comes Up?",
+        "season": 1,
+        "number": 7,
+        "firstAired": "2026-11-24T08:00:00.000Z",
+        "tvdb_id": 12040503,
+        "rating": "0",
+        "overview": "Sonny seeks out therapy and tries to return to normal while Mallory embraces her faith.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/7/w780.jpg",
+        "id": "tt21952924:1:7",
+        "released": "2026-11-24T08:00:00.000Z",
+        "episode": 7,
+        "description": "Sonny seeks out therapy and tries to return to normal while Mallory embraces her faith."
+      },
+      {
+        "name": "You've Got a Good Life",
+        "season": 1,
+        "number": 8,
+        "firstAired": "2026-12-01T08:00:00.000Z",
+        "tvdb_id": 12040504,
+        "rating": "0",
+        "overview": "New revelations raise questions for Sonny, leading him to a pivotal discovery.",
+        "thumbnail": "https://episodes.metahub.space/tt21952924/1/8/w780.jpg",
+        "id": "tt21952924:1:8",
+        "released": "2026-12-01T08:00:00.000Z",
+        "episode": 8,
+        "description": "New revelations raise questions for Sonny, leading him to a pivotal discovery."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "title": "Phony",
+        "ytId": "y-68gT7y_sc"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.disneyplus.com/tr-tr"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster"
+  }
+}
