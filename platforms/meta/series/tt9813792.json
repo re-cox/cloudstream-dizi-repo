@@ -3,9 +3,9 @@
     "imdb_id": "tt9813792",
     "name": "From",
     "popularities": {
-      "trakt": 1183,
-      "moviedb": 173.1383,
-      "stremio": 5.771276666666666,
+      "trakt": 1187,
+      "moviedb": 180.2606,
+      "stremio": 6.008686666666667,
       "stremio_lib": 0
     },
     "type": "series",
@@ -43,7 +43,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 5.771276666666666,
+    "popularity": 6.008686666666667,
     "id": "tt9813792",
     "genres": [
       "Gizem",
@@ -611,20 +611,6 @@
         "released": "2026-06-28T08:00:00.000Z",
         "episode": 10,
         "description": "Boyd’s quest to lead the residents home reaches a terrifying crossroads, and nothing will ever be the same again."
-      },
-      {
-        "name": "TBA",
-        "season": 5,
-        "number": 1,
-        "firstAired": null,
-        "tvdb_id": 12067009,
-        "rating": "0",
-        "overview": "To be announced.",
-        "thumbnail": "https://episodes.metahub.space/tt9813792/5/1/w780.jpg",
-        "id": "tt9813792:5:1",
-        "released": null,
-        "episode": 1,
-        "description": "To be announced."
       }
     ],
     "trailerStreams": [

@@ -29,6 +29,21 @@
       ]
     },
     {
+      "id": "tt44632465",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
+      "name": "Anne Yarısı",
+      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
+      "genres": [
+        "Dram",
+        "Pembe Dizi"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39333720",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
@@ -40,6 +55,50 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "5.5",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Rivals",
+      "type": "series",
+      "description": "Yıl 1986 ve İngiltere hızla gelişiyor. “Rivals” saç modellerinin abartılı, hırsların daha da abartılı olduğu acımasız televizyon dünyasına dalıyor. Anlaşmalar hem toplantı odalarında hem de yatak odalarında yapılıyor. Kimse kimin zirveye tırmanacağını bilemiyor. Jilly Cooper'ın çok satan Rutshire Chronicles romanının merakla beklenen bu uyarlamasında, herkes sadece kendini düşünürken, gerçek aşk filizlenebilecek mi?",
+      "imdbRating": "7.9",
+      "poster": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
+      "id": "tt21906238",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2024",
+      "posterShape": "poster"
+    },
+    {
+      "name": "All's Fair",
+      "type": "series",
+      "description": "Kadın boşanma avukatlarından oluşan bir ekip, kendi güçlü pratiklerini açmak için erkek egemen bir şirketten ayrılıyor. Cesur, zeki ve duygusal açıdan karmaşık olan bu avukatlar, hem mahkeme salonunda hem de kendi aralarında, yüksek riskli ayrılıklar, skandal sırlarla ve değişen ittifaklarla başa çıkıyorlar. Paranın konuştuğu ve aşkın bir savaş alanı olduğu bir dünyada, bu kadınlar sadece oyunu oynamıyor, değiştiriyorlar.",
+      "imdbRating": "3.7",
+      "poster": "https://image.tmdb.org/t/p/w500/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
+      "id": "tt30291387",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "releaseInfo": "2025",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Tracker",
+      "type": "series",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2024",
       "posterShape": "poster"
     },
     {
@@ -72,54 +131,6 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "posterShape": "poster"
-    },
-    {
-      "description": "Prue, Piper ve Phoebe kardeşlerin tavan arasında buldukları \"Gölgeler Kitabı\" adlı kitap kaderlerini değiştirir. Phoebe, kitaptaki büyülü sözleri okuyunca üç kız kardeşin atalarından miras kalan cadılık güçleri açığa çıkar.  Her birinin farklı doğaüstü yetenekleri vardır. Halliwell kardeşler şeytani varlıklara karşı savaşabilmek için kullandıkları bu yeteneklerini birleştirdiklerinde ise yenilmez sihirli bir güç yaratırlar.Bu eşi olmayan üçlünün gücüdür. Yüksek dereceli bazı iblisleri yok etmek için üçlünün gücü gerekmektedir. Tek başlarına sıradan birer cadıdır ve bu yüksek dereceli iblisleri tek başlarına yok edemezler...",
-      "imdbRating": "7.2",
-      "name": "Charmed",
-      "poster": "https://image.tmdb.org/t/p/w500/z4bPJ1BWU2EtV69NII2GVvsugQ2.jpg",
-      "type": "series",
-      "background": "https://image.tmdb.org/t/p/w1280/ueZFcwAUvkjyAB9beaiqJyg0M8H.jpg",
-      "id": "tt0158552",
-      "genres": [
-        "Komedi",
-        "Dram",
-        "Gizem",
-        "Bilim Kurgu & Fantazi"
-      ],
-      "releaseInfo": "1998",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Phony",
-      "type": "series",
-      "description": "Lise öğrencisi Sonny Cooke, geçirdiği bir trafik kazasından sonra uyanır ve annesi Ellen'ın biraz farklı göründüğünü fark eder.",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/vuwpri7FVRbKuDoBe6zkd0hBS3A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "id": "tt21952924",
-      "genres": [
-        "Komedi",
-        "Dram",
-        "Gizem"
-      ],
-      "releaseInfo": "2026",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44632465",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
-      "name": "Anne Yarısı",
-      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
-      "genres": [
-        "Dram",
-        "Pembe Dizi"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
       "posterShape": "poster"
     }
   ]

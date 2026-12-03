@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "imdb_id": "tt21906238",
+    "name": "Rivals",
+    "popularities": {
+      "trakt": 1899,
+      "moviedb": 55.7123,
+      "stremio": 1.8570766666666667,
+      "stremio_lib": 0
+    },
+    "type": "series",
+    "cast": [
+      "David Tennant",
+      "Danny Dyer",
+      "Alex Hassell"
+    ],
+    "country": "United States, United Kingdom",
+    "description": "Yıl 1986 ve İngiltere hızla gelişiyor. “Rivals” saç modellerinin abartılı, hırsların daha da abartılı olduğu acımasız televizyon dünyasına dalıyor. Anlaşmalar hem toplantı odalarında hem de yatak odalarında yapılıyor. Kimse kimin zirveye tırmanacağını bilemiyor. Jilly Cooper'ın çok satan Rutshire Chronicles romanının merakla beklenen bu uyarlamasında, herkes sadece kendini düşünürken, gerçek aşk filizlenebilecek mi?",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbRating": "7.9",
+    "released": "2024-10-18T00:00:00.000Z",
+    "slug": "series/rivals-21906238",
+    "year": "2024–",
+    "runtime": "54 min",
+    "status": "Continuing",
+    "tvdb_id": 429920,
+    "moviedb_id": 208921,
+    "poster": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+    "trailers": [
+      {
+        "source": "vnoFk7f-Oeo",
+        "type": "Trailer"
+      }
+    ],
+    "director": [],
+    "writer": [],
+    "background": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt21906238/img",
+    "awards": "Won 2 BAFTA Awards. 6 wins & 13 nominations total",
+    "popularity": 1.8570766666666667,
+    "id": "tt21906238",
+    "genres": [
+      "Dram"
+    ],
+    "releaseInfo": "2024",
+    "videos": [
+      {
+        "name": "Episode 1",
+        "season": 1,
+        "number": 1,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976697,
+        "rating": "0",
+        "overview": "Declan joins TV boss Tony, who clashes with enemy Rupert. Which one of the rivals will win?",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/1/w780.jpg",
+        "id": "tt21906238:1:1",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 1,
+        "description": "Declan joins TV boss Tony, who clashes with enemy Rupert. Which one of the rivals will win?"
+      },
+      {
+        "name": "Episode 2",
+        "season": 1,
+        "number": 2,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976698,
+        "rating": "0",
+        "overview": "Declan needs his new TV show to be a hit and Tony must attend a dinner with his rival Rupert.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/2/w780.jpg",
+        "id": "tt21906238:1:2",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 2,
+        "description": "Declan needs his new TV show to be a hit and Tony must attend a dinner with his rival Rupert."
+      },
+      {
+        "name": "Episode 3",
+        "season": 1,
+        "number": 3,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976699,
+        "rating": "0",
+        "overview": "It is festive period and Taggie is exhausted, but help comes from the unlikeliest of places.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/3/w780.jpg",
+        "id": "tt21906238:1:3",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 3,
+        "description": "It is festive period and Taggie is exhausted, but help comes from the unlikeliest of places."
+      },
+      {
+        "name": "Episode 4",
+        "season": 1,
+        "number": 4,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976700,
+        "rating": "0",
+        "overview": "Declan prepares to interview and damage Rupert, while Tony invites Freddie to an impressive shoot.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/4/w780.jpg",
+        "id": "tt21906238:1:4",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 4,
+        "description": "Declan prepares to interview and damage Rupert, while Tony invites Freddie to an impressive shoot."
+      },
+      {
+        "name": "Episode 5",
+        "season": 1,
+        "number": 5,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976701,
+        "rating": "0",
+        "overview": "A historic week at Corinium reveals an ugly truth lurking beneath the gloss of a beauty pageant.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/5/w780.jpg",
+        "id": "tt21906238:1:5",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 5,
+        "description": "A historic week at Corinium reveals an ugly truth lurking beneath the gloss of a beauty pageant."
+      },
+      {
+        "name": "Episode 6",
+        "season": 1,
+        "number": 6,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976702,
+        "rating": "0",
+        "overview": "Cameron attends TV awards in Spain and bumps into Rupert. Is this the beginning of something new?",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/6/w780.jpg",
+        "id": "tt21906238:1:6",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 6,
+        "description": "Cameron attends TV awards in Spain and bumps into Rupert. Is this the beginning of something new?"
+      },
+      {
+        "name": "Episode 7",
+        "season": 1,
+        "number": 7,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976703,
+        "rating": "0",
+        "overview": "Tony is furious when Rupert, Declan, and Freddie make moves against his company. Who can he trust?",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/7/w780.jpg",
+        "id": "tt21906238:1:7",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 7,
+        "description": "Tony is furious when Rupert, Declan, and Freddie make moves against his company. Who can he trust?"
+      },
+      {
+        "name": "Episode 8",
+        "season": 1,
+        "number": 8,
+        "firstAired": "2024-10-18T11:00:00.000Z",
+        "tvdb_id": 9976704,
+        "rating": "0",
+        "overview": "Secrets are exposed as Corinium and Venturer face off in the first round of the TV franchise battle.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/1/8/w780.jpg",
+        "id": "tt21906238:1:8",
+        "released": "2024-10-18T11:00:00.000Z",
+        "episode": 8,
+        "description": "Secrets are exposed as Corinium and Venturer face off in the first round of the TV franchise battle."
+      },
+      {
+        "name": "Episode 1",
+        "season": 2,
+        "number": 1,
+        "firstAired": "2026-05-15T11:00:00.000Z",
+        "tvdb_id": 11132882,
+        "rating": "0",
+        "overview": "Tony Baddingham is scarred, but alive, and more dangerous than ever. As Declan pitches a new documentary to the BBC and attempts to rebuild his marriage to Maud, a heartbroken Taggie pines for Rupert who vanished without a trace. At a fiercely contested Rutshire Cup polo match, our rivals are pulled back into open war and the battle lines redrawn. But who will pay the price?",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/1/w780.jpg",
+        "id": "tt21906238:2:1",
+        "released": "2026-05-15T11:00:00.000Z",
+        "episode": 1,
+        "description": "Tony Baddingham is scarred, but alive, and more dangerous than ever. As Declan pitches a new documentary to the BBC and attempts to rebuild his marriage to Maud, a heartbroken Taggie pines for Rupert who vanished without a trace. At a fiercely contested Rutshire Cup polo match, our rivals are pulled back into open war and the battle lines redrawn. But who will pay the price?"
+      },
+      {
+        "name": "Episode 2",
+        "season": 2,
+        "number": 2,
+        "firstAired": "2026-05-15T11:00:00.000Z",
+        "tvdb_id": 11132883,
+        "rating": "0",
+        "overview": "Tony Baddingham is scarred, but alive, and more dangerous than ever. As Declan pitches a new documentary to the BBC and attempts to rebuild his marriage to Maud, a heartbroken Taggie pines for Rupert who vanished without a trace. At a fiercely contested Rutshire Cup polo match, our rivals are pulled back into open war and the battle lines redrawn. But who will pay the price?",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/2/w780.jpg",
+        "id": "tt21906238:2:2",
+        "released": "2026-05-15T11:00:00.000Z",
+        "episode": 2,
+        "description": "Tony Baddingham is scarred, but alive, and more dangerous than ever. As Declan pitches a new documentary to the BBC and attempts to rebuild his marriage to Maud, a heartbroken Taggie pines for Rupert who vanished without a trace. At a fiercely contested Rutshire Cup polo match, our rivals are pulled back into open war and the battle lines redrawn. But who will pay the price?"
+      },
+      {
+        "name": "Episode 3",
+        "season": 2,
+        "number": 3,
+        "firstAired": "2026-05-15T11:00:00.000Z",
+        "tvdb_id": 11132884,
+        "rating": "0",
+        "overview": "A scandalous Corinium exposé sends shockwaves through Rutshire and Westminster and Rupert faces mounting pressure on election day over the future of his political career. Declan and Venturer reel from the fallout. As Venturer’s future is threatened, Tony exploits their growing divisions and Rupert is forced to confront the true cost of the scandal.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/3/w780.jpg",
+        "id": "tt21906238:2:3",
+        "released": "2026-05-15T11:00:00.000Z",
+        "episode": 3,
+        "description": "A scandalous Corinium exposé sends shockwaves through Rutshire and Westminster and Rupert faces mounting pressure on election day over the future of his political career. Declan and Venturer reel from the fallout. As Venturer’s future is threatened, Tony exploits their growing divisions and Rupert is forced to confront the true cost of the scandal."
+      },
+      {
+        "name": "Episode 4",
+        "season": 2,
+        "number": 4,
+        "firstAired": "2026-05-22T11:00:00.000Z",
+        "tvdb_id": 11132885,
+        "rating": "0",
+        "overview": "Maud returns to Rutshire, igniting fury from Declan as Tony draws her into Corinium. Rupert tries to find a way forward, only for old sins to resurface. Venturer land a lucky break, but as A Midsummer Night’s Dream descends into chaos, Tony seduces Maud with the promise of stardom and her spellbinding turn as Titania makes it clear that ambition comes with a greater cost than she bargained for.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/4/w780.jpg",
+        "id": "tt21906238:2:4",
+        "released": "2026-05-22T11:00:00.000Z",
+        "episode": 4,
+        "description": "Maud returns to Rutshire, igniting fury from Declan as Tony draws her into Corinium. Rupert tries to find a way forward, only for old sins to resurface. Venturer land a lucky break, but as A Midsummer Night’s Dream descends into chaos, Tony seduces Maud with the promise of stardom and her spellbinding turn as Titania makes it clear that ambition comes with a greater cost than she bargained for."
+      },
+      {
+        "name": "Episode 5",
+        "season": 2,
+        "number": 5,
+        "firstAired": "2026-05-29T11:00:00.000Z",
+        "tvdb_id": 11132886,
+        "rating": "0",
+        "overview": "In Ireland, Declan clashes with Cameron as his marriage unravels. Back home, Rupert turns disgrace into opportunity, securing a prime time slot for Venturer. While Monica withdraws, Tony doubles down on his desire for power and control while Declan and Cameron discover the true limits of a professional working relationship. As Venturer battle for the Golden Gauntlet, who will emerge victorious?",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/5/w780.jpg",
+        "id": "tt21906238:2:5",
+        "released": "2026-05-29T11:00:00.000Z",
+        "episode": 5,
+        "description": "In Ireland, Declan clashes with Cameron as his marriage unravels. Back home, Rupert turns disgrace into opportunity, securing a prime time slot for Venturer. While Monica withdraws, Tony doubles down on his desire for power and control while Declan and Cameron discover the true limits of a professional working relationship. As Venturer battle for the Golden Gauntlet, who will emerge victorious?"
+      },
+      {
+        "name": "Episode 6",
+        "season": 2,
+        "number": 6,
+        "firstAired": "2026-06-05T11:00:00.000Z",
+        "tvdb_id": 11132887,
+        "rating": "0",
+        "overview": "A storm descends on Rutshire as a sordid secret is exposed and the night takes a dark turn.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/6/w780.jpg",
+        "id": "tt21906238:2:6",
+        "released": "2026-06-05T11:00:00.000Z",
+        "episode": 6,
+        "description": "A storm descends on Rutshire as a sordid secret is exposed and the night takes a dark turn."
+      },
+      {
+        "name": "Episode 7",
+        "season": 2,
+        "number": 7,
+        "firstAired": "2026-11-11T11:00:00.000Z",
+        "tvdb_id": 11132888,
+        "rating": "0",
+        "overview": "Tragic news brings family, friends, and rivals together, exposing deep fractures across Rutshire.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/7/w780.jpg",
+        "id": "tt21906238:2:7",
+        "released": "2026-11-11T11:00:00.000Z",
+        "episode": 7,
+        "description": "Tragic news brings family, friends, and rivals together, exposing deep fractures across Rutshire."
+      },
+      {
+        "name": "Episode 8",
+        "season": 2,
+        "number": 8,
+        "firstAired": "2026-11-11T11:00:00.000Z",
+        "tvdb_id": 11132889,
+        "rating": "0",
+        "overview": "Tony tightens his grip on Maud as Declan hunts a mole. Bonfire Night ignites long buried secrets.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/8/w780.jpg",
+        "id": "tt21906238:2:8",
+        "released": "2026-11-11T11:00:00.000Z",
+        "episode": 8,
+        "description": "Tony tightens his grip on Maud as Declan hunts a mole. Bonfire Night ignites long buried secrets."
+      },
+      {
+        "name": "Episode 9",
+        "season": 2,
+        "number": 9,
+        "firstAired": "2026-11-11T11:00:00.000Z",
+        "tvdb_id": 11132890,
+        "rating": "0",
+        "overview": "Taggie makes a bold plea to Rupert as Declan and Venturer stake everything on the franchise bid.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/9/w780.jpg",
+        "id": "tt21906238:2:9",
+        "released": "2026-11-11T11:00:00.000Z",
+        "episode": 9,
+        "description": "Taggie makes a bold plea to Rupert as Declan and Venturer stake everything on the franchise bid."
+      },
+      {
+        "name": "Episode 10",
+        "season": 2,
+        "number": 10,
+        "firstAired": "2026-11-18T11:00:00.000Z",
+        "tvdb_id": 11132891,
+        "rating": "0",
+        "overview": "Secrets are exposed at the Hunt Ball, and Taggie is at a crossroads about her future.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/10/w780.jpg",
+        "id": "tt21906238:2:10",
+        "released": "2026-11-18T11:00:00.000Z",
+        "episode": 10,
+        "description": "Secrets are exposed at the Hunt Ball, and Taggie is at a crossroads about her future."
+      },
+      {
+        "name": "Episode 11",
+        "season": 2,
+        "number": 11,
+        "firstAired": "2026-11-25T11:00:00.000Z",
+        "tvdb_id": 11132892,
+        "rating": "0",
+        "overview": "Venturer and Corinium’s fates are sealed as Rupert flees and Corinium has a hell of a party.",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/11/w780.jpg",
+        "id": "tt21906238:2:11",
+        "released": "2026-11-25T11:00:00.000Z",
+        "episode": 11,
+        "description": "Venturer and Corinium’s fates are sealed as Rupert flees and Corinium has a hell of a party."
+      },
+      {
+        "name": "Episode 12",
+        "season": 2,
+        "number": 12,
+        "firstAired": "2026-12-02T11:00:00.000Z",
+        "tvdb_id": 11132893,
+        "rating": "0",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt21906238/2/12/w780.jpg",
+        "id": "tt21906238:2:12",
+        "released": "2026-12-02T11:00:00.000Z",
+        "episode": 12
+      }
+    ],
+    "trailerStreams": [
+      {
+        "title": "Rivals",
+        "ytId": "vnoFk7f-Oeo"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.disneyplus.com/tr-tr"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster"
+  }
+}

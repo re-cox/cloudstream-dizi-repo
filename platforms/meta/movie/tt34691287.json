@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "imdb_id": "tt34691287",
+    "name": "En Uzun Noel",
+    "popularities": {
+      "trakt": 303,
+      "moviedb": 4.0256
+    },
+    "type": "movie",
+    "cast": [
+      "Rob Lowe",
+      "Maddie Ziegler",
+      "Graham Phillips"
+    ],
+    "country": "United States",
+    "description": "Aşk konusunda çok büyük bir hata yapan 20'li yaşlardaki amaçsız bir kadın, ailesinin dağ evinde aynı Noel'i tekrar tekrar yaşadığı ve onu gerçekten neyin mutlu ettiğini keşfetmeden içinden çıkamayacağı bir zaman döngüsünün içine hapsolur.",
+    "director": [
+      "Tiffany Paulsen"
+    ],
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "imdbRating": "",
+    "released": null,
+    "slug": "movie/in-a-holidaze-34691287",
+    "writer": [
+      "Lauren Billings",
+      "Christina Hobbs",
+      "Tiffany Paulsen"
+    ],
+    "year": "2026",
+    "moviedb_id": 1588626,
+    "poster": "https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg",
+    "runtime": "107 min",
+    "trailers": [
+      {
+        "source": "5f1H5Rk9l4o",
+        "type": "Trailer"
+      }
+    ],
+    "logo": "https://images.metahub.space/logo/medium/tt34691287/img",
+    "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+    "id": "tt34691287",
+    "genres": [
+      "Romantik",
+      "Komedi",
+      "Fantastik"
+    ],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "In a Holidaze",
+        "ytId": "5f1H5Rk9l4o"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt34691287",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

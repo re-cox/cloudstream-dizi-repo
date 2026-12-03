@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "imdb_id": "tt30291387",
+    "name": "All's Fair",
+    "type": "series",
+    "cast": [
+      "Kim Kardashian",
+      "Naomi Watts",
+      "Niecy Nash"
+    ],
+    "country": "United States",
+    "description": "Kadın boşanma avukatlarından oluşan bir ekip, kendi güçlü pratiklerini açmak için erkek egemen bir şirketten ayrılıyor. Cesur, zeki ve duygusal açıdan karmaşık olan bu avukatlar, hem mahkeme salonunda hem de kendi aralarında, yüksek riskli ayrılıklar, skandal sırlarla ve değişen ittifaklarla başa çıkıyorlar. Paranın konuştuğu ve aşkın bir savaş alanı olduğu bir dünyada, bu kadınlar sadece oyunu oynamıyor, değiştiriyorlar.",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "imdbRating": "3.7",
+    "released": "2025-11-04T00:00:00.000Z",
+    "slug": "series/alls-fair-30291387",
+    "writer": [
+      "Jon Robin Baitz",
+      "Joe Baken",
+      "Ryan Murphy"
+    ],
+    "year": "2025–",
+    "moviedb_id": 258742,
+    "popularities": {
+      "moviedb": 24.891,
+      "stremio": 0.8297,
+      "stremio_lib": 0,
+      "trakt": 1022
+    },
+    "poster": "https://image.tmdb.org/t/p/w500/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
+    "trailers": [
+      {
+        "source": "4SVJMKNfF0w",
+        "type": "Trailer"
+      }
+    ],
+    "director": [],
+    "runtime": "46 min",
+    "status": "Continuing",
+    "tvdb_id": 452036,
+    "background": "https://image.tmdb.org/t/p/w1280/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt30291387/img",
+    "awards": "Nominated for 2 Primetime Emmys. 12 nominations total",
+    "popularity": 0.8297,
+    "id": "tt30291387",
+    "genres": [
+      "Dram",
+      "Komedi"
+    ],
+    "releaseInfo": "2025",
+    "videos": [
+      {
+        "name": "Pilot",
+        "season": 1,
+        "number": 1,
+        "firstAired": "2025-11-04T08:00:00.000Z",
+        "tvdb_id": 10624356,
+        "rating": "0",
+        "overview": "The firm's tenth anniversary brings two high-profile cases. Allura's personal life takes a dramatic turn.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/1/w780.jpg",
+        "id": "tt30291387:1:1",
+        "released": "2025-11-04T08:00:00.000Z",
+        "episode": 1,
+        "description": "The firm's tenth anniversary brings two high-profile cases. Allura's personal life takes a dramatic turn."
+      },
+      {
+        "name": "When We Were Young",
+        "season": 1,
+        "number": 2,
+        "firstAired": "2025-11-04T08:00:00.000Z",
+        "tvdb_id": 11170688,
+        "rating": "0",
+        "overview": "A legendary lawyer comes out of retirement. Liberty weighs a pivotal decision.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/2/w780.jpg",
+        "id": "tt30291387:1:2",
+        "released": "2025-11-04T08:00:00.000Z",
+        "episode": 2,
+        "description": "A legendary lawyer comes out of retirement. Liberty weighs a pivotal decision."
+      },
+      {
+        "name": "I Want Revenge",
+        "season": 1,
+        "number": 3,
+        "firstAired": "2025-11-04T08:00:00.000Z",
+        "tvdb_id": 11170689,
+        "rating": "0",
+        "overview": "At work, a toxic marriage leaves lasting scars. After hours, Allura tends to her own.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/3/w780.jpg",
+        "id": "tt30291387:1:3",
+        "released": "2025-11-04T08:00:00.000Z",
+        "episode": 3,
+        "description": "At work, a toxic marriage leaves lasting scars. After hours, Allura tends to her own."
+      },
+      {
+        "name": "Everybody Dance Now",
+        "season": 1,
+        "number": 4,
+        "firstAired": "2025-11-11T08:00:00.000Z",
+        "tvdb_id": 11170690,
+        "rating": "0",
+        "overview": "Emerald embraces her independence, until an unexpected turn forces the team to unite in pursuit of justice.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/4/w780.jpg",
+        "id": "tt30291387:1:4",
+        "released": "2025-11-11T08:00:00.000Z",
+        "episode": 4,
+        "description": "Emerald embraces her independence, until an unexpected turn forces the team to unite in pursuit of justice."
+      },
+      {
+        "name": "This Is Me Trying",
+        "season": 1,
+        "number": 5,
+        "firstAired": "2025-11-18T08:00:00.000Z",
+        "tvdb_id": 11181654,
+        "rating": "0",
+        "overview": "Carr needs help.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/5/w780.jpg",
+        "id": "tt30291387:1:5",
+        "released": "2025-11-18T08:00:00.000Z",
+        "episode": 5,
+        "description": "Carr needs help."
+      },
+      {
+        "name": "Divorce Is Like a Death",
+        "season": 1,
+        "number": 6,
+        "firstAired": "2025-11-25T08:00:00.000Z",
+        "tvdb_id": 11181655,
+        "rating": "0",
+        "overview": "The firm takes on their toughest, and most personal mediation yet.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/6/w780.jpg",
+        "id": "tt30291387:1:6",
+        "released": "2025-11-25T08:00:00.000Z",
+        "episode": 6,
+        "description": "The firm takes on their toughest, and most personal mediation yet."
+      },
+      {
+        "name": "Letting Go",
+        "season": 1,
+        "number": 7,
+        "firstAired": "2025-12-02T08:00:00.000Z",
+        "tvdb_id": 11181656,
+        "rating": "0",
+        "overview": "Dina struggles to say goodbye. Carr and Liberty's feud spills beyond the office.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/7/w780.jpg",
+        "id": "tt30291387:1:7",
+        "released": "2025-12-02T08:00:00.000Z",
+        "episode": 7,
+        "description": "Dina struggles to say goodbye. Carr and Liberty's feud spills beyond the office."
+      },
+      {
+        "name": "Oh, Jesus!",
+        "season": 1,
+        "number": 8,
+        "firstAired": "2025-12-09T08:00:00.000Z",
+        "tvdb_id": 11181657,
+        "rating": "0",
+        "overview": "The firm considers a new addition. Carr takes a partner of her own.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/8/w780.jpg",
+        "id": "tt30291387:1:8",
+        "released": "2025-12-09T08:00:00.000Z",
+        "episode": 8,
+        "description": "The firm considers a new addition. Carr takes a partner of her own."
+      },
+      {
+        "name": "Interior Law Offices",
+        "season": 1,
+        "number": 9,
+        "firstAired": "2025-12-09T08:00:00.000Z",
+        "tvdb_id": 11181658,
+        "rating": "0",
+        "overview": "Carr makes a to-do list. Liberty discovers marriage can be messier than divorce.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/1/9/w780.jpg",
+        "id": "tt30291387:1:9",
+        "released": "2025-12-09T08:00:00.000Z",
+        "episode": 9,
+        "description": "Carr makes a to-do list. Liberty discovers marriage can be messier than divorce."
+      },
+      {
+        "name": "The Scorpio Ball",
+        "season": 2,
+        "number": 1,
+        "firstAired": "2026-11-04T08:00:00.000Z",
+        "tvdb_id": 11549790,
+        "rating": "0",
+        "overview": "Allura's extravagant Scorpio Ball promises a night of glamour, but an uninvited enemy threatens to bring out everyone's stingers. Meanwhile, a high-stakes divorce case puts Emerald and Liberty to the test.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/1/w780.jpg",
+        "id": "tt30291387:2:1",
+        "released": "2026-11-04T08:00:00.000Z",
+        "episode": 1,
+        "description": "Allura's extravagant Scorpio Ball promises a night of glamour, but an uninvited enemy threatens to bring out everyone's stingers. Meanwhile, a high-stakes divorce case puts Emerald and Liberty to the test."
+      },
+      {
+        "name": "Going Down",
+        "season": 2,
+        "number": 2,
+        "firstAired": "2026-11-04T08:00:00.000Z",
+        "tvdb_id": 12023785,
+        "rating": "0",
+        "overview": "A trip to scatter Dina's husband's ashes takes a harrowing turn when the women encounter trouble at 30,000 feet. Meanwhile, Allura's new bodyguard proves to be more than just a pretty face.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/2/w780.jpg",
+        "id": "tt30291387:2:2",
+        "released": "2026-11-04T08:00:00.000Z",
+        "episode": 2,
+        "description": "A trip to scatter Dina's husband's ashes takes a harrowing turn when the women encounter trouble at 30,000 feet. Meanwhile, Allura's new bodyguard proves to be more than just a pretty face."
+      },
+      {
+        "name": "Thanksgiving (1)",
+        "season": 2,
+        "number": 3,
+        "firstAired": "2026-11-04T08:00:00.000Z",
+        "tvdb_id": 12023786,
+        "rating": "0",
+        "overview": "A Thanksgiving divorce dispute forces the ladies to trade their holiday plans for a feast at the firm. But as old wounds reopen and new secrets nearly spill, the holiday comes to a violent halt.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/3/w780.jpg",
+        "id": "tt30291387:2:3",
+        "released": "2026-11-04T08:00:00.000Z",
+        "episode": 3,
+        "description": "A Thanksgiving divorce dispute forces the ladies to trade their holiday plans for a feast at the firm. But as old wounds reopen and new secrets nearly spill, the holiday comes to a violent halt."
+      },
+      {
+        "name": "Thanksgiving (2)",
+        "season": 2,
+        "number": 4,
+        "firstAired": "2026-11-11T08:00:00.000Z",
+        "tvdb_id": 12071254,
+        "rating": "0",
+        "overview": "A shocking standoff halts the holiday cheer as tense revelations and Allura's nemesis threaten to take a hold on the firm.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/4/w780.jpg",
+        "id": "tt30291387:2:4",
+        "released": "2026-11-11T08:00:00.000Z",
+        "episode": 4,
+        "description": "A shocking standoff halts the holiday cheer as tense revelations and Allura's nemesis threaten to take a hold on the firm."
+      },
+      {
+        "name": "Liberty, Unleashed",
+        "season": 2,
+        "number": 5,
+        "firstAired": "2026-11-18T08:00:00.000Z",
+        "tvdb_id": 12071255,
+        "rating": "0",
+        "overview": "Liberty's newfound confidence sends shockwaves through the firm. Meanwhile, the ladies discover that hiring an HR director may have been their biggest mistake yet.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/5/w780.jpg",
+        "id": "tt30291387:2:5",
+        "released": "2026-11-18T08:00:00.000Z",
+        "episode": 5,
+        "description": "Liberty's newfound confidence sends shockwaves through the firm. Meanwhile, the ladies discover that hiring an HR director may have been their biggest mistake yet."
+      },
+      {
+        "name": "Queens",
+        "season": 2,
+        "number": 6,
+        "firstAired": "2026-11-25T08:00:00.000Z",
+        "tvdb_id": 12071256,
+        "rating": "0",
+        "overview": "Overwhelmed by her bosses, newly hired HR director, Reese begins to see the women of Grant, Ronson & Greene as a real drag.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/6/w780.jpg",
+        "id": "tt30291387:2:6",
+        "released": "2026-11-25T08:00:00.000Z",
+        "episode": 6,
+        "description": "Overwhelmed by her bosses, newly hired HR director, Reese begins to see the women of Grant, Ronson & Greene as a real drag."
+      },
+      {
+        "name": "Frenemies",
+        "season": 2,
+        "number": 7,
+        "firstAired": "2026-11-25T08:00:00.000Z",
+        "tvdb_id": 12071257,
+        "rating": "0",
+        "overview": "As tensions reach a breaking point, a controversial hiring decision threatens to tear the firm apart. Meanwhile, Dina gets a second chance, and an unlikely suitor catches Emerald's eye.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/7/w780.jpg",
+        "id": "tt30291387:2:7",
+        "released": "2026-11-25T08:00:00.000Z",
+        "episode": 7,
+        "description": "As tensions reach a breaking point, a controversial hiring decision threatens to tear the firm apart. Meanwhile, Dina gets a second chance, and an unlikely suitor catches Emerald's eye."
+      },
+      {
+        "name": "Carr Crash",
+        "season": 2,
+        "number": 8,
+        "firstAired": "2026-12-02T08:00:00.000Z",
+        "tvdb_id": 12071258,
+        "rating": "0",
+        "overview": "The women find themselves confronting a painful truth: some relationships may be beyond saving.",
+        "thumbnail": "https://episodes.metahub.space/tt30291387/2/8/w780.jpg",
+        "id": "tt30291387:2:8",
+        "released": "2026-12-02T08:00:00.000Z",
+        "episode": 8,
+        "description": "The women find themselves confronting a painful truth: some relationships may be beyond saving."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "title": "All's Fair",
+        "ytId": "4SVJMKNfF0w"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.disneyplus.com/tr-tr"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster"
+  }
+}

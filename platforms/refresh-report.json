@@ -1,15 +1,27 @@
 {
-  "updatedAt": "2026-12-02T02:58:57.605122+00:00",
+  "updatedAt": "2026-12-03T07:46:16.940104+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 6,
       "excluded": [],
       "unresolved": [
         {
-          "title": "Trinity",
-          "reason": "ambiguous or unmatched title: Trinity"
+          "title": "Organize İşler",
+          "reason": "ambiguous or unmatched title: Organize İşler"
+        },
+        {
+          "title": "The Mentalist",
+          "reason": "ambiguous or unmatched title: The Mentalist"
+        },
+        {
+          "title": "Lupin",
+          "reason": "ambiguous or unmatched title: Lupin"
+        },
+        {
+          "title": "Mezarlık",
+          "reason": "ambiguous or unmatched title: Mezarlık"
         }
       ],
       "status": "updated"
@@ -17,10 +29,8 @@
     "disney": {
       "source": "https://www.disneyplus.com/tr-tr",
       "sourceCount": 10,
-      "published": 8,
-      "excluded": [
-        "Perfect Crown"
-      ],
+      "published": 9,
+      "excluded": [],
       "unresolved": [
         {
           "title": "The Remarried Empress",
