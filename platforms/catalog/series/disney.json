@@ -12,7 +12,7 @@
         "Aksiyon & Macera"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "posterShape": "poster"
     },
     {
@@ -29,6 +29,35 @@
       ]
     },
     {
+      "id": "tt39333720",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
+      "name": "Ömür Usta",
+      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt19759234",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/3Fe4MMlydVQ3o5eYA4AVKjLMSPb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wQN0H5vJN42rWDRxwHa3Q45m6WZ.jpg",
+      "name": "Tozluyaka",
+      "description": "Şans bile yolunu şaşırmadan uğramazdı Tozluyaka’ya ama bodoslama daldı birbirlerini kardeş seçenlerin arasına. Umudun yolculuğu başladı bu defa. Geçtikleri her sokağa, adını söyledikleri her insana, zulme, adaletsizliğe, sevgiye aç olanlara dokunmalarını sağladı. Bu herkesin hikayesiydi. Onlar sadece içimizdeki şanslı olanlardı.",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "releaseInfo": "2022",
+      "imdbRating": "5.6",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44632465",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
@@ -41,64 +70,6 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "4.9",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39333720",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "name": "Ömür Usta",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Rivals",
-      "type": "series",
-      "description": "Yıl 1986 ve İngiltere hızla gelişiyor. “Rivals” saç modellerinin abartılı, hırsların daha da abartılı olduğu acımasız televizyon dünyasına dalıyor. Anlaşmalar hem toplantı odalarında hem de yatak odalarında yapılıyor. Kimse kimin zirveye tırmanacağını bilemiyor. Jilly Cooper'ın çok satan Rutshire Chronicles romanının merakla beklenen bu uyarlamasında, herkes sadece kendini düşünürken, gerçek aşk filizlenebilecek mi?",
-      "imdbRating": "7.9",
-      "poster": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
-      "id": "tt21906238",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2024",
-      "posterShape": "poster"
-    },
-    {
-      "name": "All's Fair",
-      "type": "series",
-      "description": "Kadın boşanma avukatlarından oluşan bir ekip, kendi güçlü pratiklerini açmak için erkek egemen bir şirketten ayrılıyor. Cesur, zeki ve duygusal açıdan karmaşık olan bu avukatlar, hem mahkeme salonunda hem de kendi aralarında, yüksek riskli ayrılıklar, skandal sırlarla ve değişen ittifaklarla başa çıkıyorlar. Paranın konuştuğu ve aşkın bir savaş alanı olduğu bir dünyada, bu kadınlar sadece oyunu oynamıyor, değiştiriyorlar.",
-      "imdbRating": "3.7",
-      "poster": "https://image.tmdb.org/t/p/w500/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
-      "id": "tt30291387",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "releaseInfo": "2025",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Tracker",
-      "type": "series",
-      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
-      "imdbRating": "7.2",
-      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "id": "tt13875494",
-      "genres": [
-        "Dram",
-        "Suç"
-      ],
-      "releaseInfo": "2024",
       "posterShape": "poster"
     },
     {
@@ -131,6 +102,36 @@
         "Dram"
       ],
       "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Tracker",
+      "type": "series",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2024",
+      "posterShape": "poster"
+    },
+    {
+      "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
+      "imdbRating": "8.2",
+      "name": "Loki",
+      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+      "id": "tt9140554",
+      "genres": [
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ],
+      "releaseInfo": "2021",
       "posterShape": "poster"
     }
   ]

@@ -1,18 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt38896081",
+      "id": "tmdb:230723",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/hhsoEvFlf8R4ivCWEsusaovmkMG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6kLHb8RIxJrKaawzp4Sm0cy4jaY.jpg",
-      "name": "Karma",
-      "description": "30’lu yaşların sonunda olan ve aynı evi paylaşan iki yakın arkadaş Erman ve Ozan’ın hayatları, dışarıdan bakıldığında düzenli ve sıradan görünür. Fakat yaşadıkları apartman ve çevresindeki insanlar yüzünden her günleri hiç ummadıkları bir kaosa dönüşür. “Karma”, sakin tavırları ve çözüm odaklı bakışlarıyla bu kaosun üstesinden gelen iki arkadaşın hikayesini anlatıyor.",
+      "name": "Nemlizade",
+      "description": "Mahalleye gelen kamera sahibi Kamil'in mahallede Onur'la karşılaşması ile Onur'un hayatında olanları çekmeye başlar ve olaylar birbirini izler",
+      "releaseInfo": "2023",
+      "poster": "https://image.tmdb.org/t/p/w500/jBYvly9QlXQvwtTAGG18a5jh7Dc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pTGCV07qZwEQQIJ9Iet2Eil6Mla.jpg",
+      "posterShape": "poster",
       "genres": [
         "Komedi"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.2",
-      "posterShape": "poster"
+      ]
     },
     {
       "id": "tt13667230",
@@ -30,17 +29,18 @@
       "posterShape": "poster"
     },
     {
-      "id": "tmdb:230723",
+      "id": "tt38896081",
       "type": "series",
-      "name": "Nemlizade",
-      "description": "Mahalleye gelen kamera sahibi Kamil'in mahallede Onur'la karşılaşması ile Onur'un hayatında olanları çekmeye başlar ve olaylar birbirini izler",
-      "releaseInfo": "2023",
-      "poster": "https://image.tmdb.org/t/p/w500/jBYvly9QlXQvwtTAGG18a5jh7Dc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pTGCV07qZwEQQIJ9Iet2Eil6Mla.jpg",
-      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/hhsoEvFlf8R4ivCWEsusaovmkMG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6kLHb8RIxJrKaawzp4Sm0cy4jaY.jpg",
+      "name": "Karma",
+      "description": "30’lu yaşların sonunda olan ve aynı evi paylaşan iki yakın arkadaş Erman ve Ozan’ın hayatları, dışarıdan bakıldığında düzenli ve sıradan görünür. Fakat yaşadıkları apartman ve çevresindeki insanlar yüzünden her günleri hiç ummadıkları bir kaosa dönüşür. “Karma”, sakin tavırları ve çözüm odaklı bakışlarıyla bu kaosun üstesinden gelen iki arkadaşın hikayesini anlatıyor.",
       "genres": [
         "Komedi"
-      ]
+      ],
+      "releaseInfo": "2025",
+      "imdbRating": "5.3",
+      "posterShape": "poster"
     },
     {
       "name": "Gibi",
