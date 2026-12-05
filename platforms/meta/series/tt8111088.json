@@ -27,8 +27,8 @@
     "status": "Ended",
     "tvdb_id": 361753,
     "popularities": {
-      "moviedb": 50.2307,
-      "stremio": 1.6743566666666667,
+      "moviedb": 50.2782,
+      "stremio": 1.67594,
       "stremio_lib": 0,
       "trakt": 305
     },
@@ -51,7 +51,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 1.6743566666666667,
+    "popularity": 1.67594,
     "id": "tt8111088",
     "genres": [
       "Bilim Kurgu & Fantazi",
