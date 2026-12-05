@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39222526",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
-      "name": "Yeraltı",
-      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
-      "genres": [
-        "Dram",
-        "Aksiyon & Macera"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "posterShape": "poster"
-    },
-    {
       "id": "tmdb:301090",
       "type": "series",
       "name": "Konuşanlar",
@@ -29,6 +14,38 @@
       ]
     },
     {
+      "id": "tt39222526",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
+      "name": "Yeraltı",
+      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
+      "genres": [
+        "Dram",
+        "Aksiyon & Macera"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Percy Jackson and The Olympians",
+      "type": "series",
+      "description": "Percy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
+      "imdbRating": "7.0",
+      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "id": "tt12324366",
+      "genres": [
+        "Aksiyon & Macera",
+        "Bilim Kurgu & Fantazi",
+        "Dram",
+        "Aile"
+      ],
+      "releaseInfo": "2023",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39333720",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
@@ -39,7 +56,7 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "5.6",
+      "imdbRating": "5.5",
       "posterShape": "poster"
     },
     {
@@ -73,23 +90,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Percy Jackson and The Olympians",
-      "type": "series",
-      "description": "Percy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
-      "imdbRating": "7.0",
-      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "id": "tt12324366",
-      "genres": [
-        "Aksiyon & Macera",
-        "Bilim Kurgu & Fantazi",
-        "Dram",
-        "Aile"
-      ],
-      "releaseInfo": "2023",
-      "posterShape": "poster"
-    },
-    {
       "name": "VisionQuest",
       "type": "series",
       "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
@@ -105,21 +105,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Tracker",
-      "type": "series",
-      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
-      "imdbRating": "7.2",
-      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "id": "tt13875494",
-      "genres": [
-        "Dram",
-        "Suç"
-      ],
-      "releaseInfo": "2024",
-      "posterShape": "poster"
-    },
-    {
       "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
       "imdbRating": "8.2",
       "name": "Loki",
@@ -132,6 +117,21 @@
         "Bilim Kurgu & Fantazi"
       ],
       "releaseInfo": "2021",
+      "posterShape": "poster"
+    },
+    {
+      "description": "İmparatorluk'un çöküşünden sonra yalnız bir Mandalorian, öksüzü Grogu'yla beraber kanunsuz galakside dikkatle yol alır.",
+      "imdbRating": "8.6",
+      "name": "The Mandalorian",
+      "poster": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+      "id": "tt8111088",
+      "genres": [
+        "Bilim Kurgu & Fantazi",
+        "Aksiyon & Macera"
+      ],
+      "releaseInfo": "2019",
       "posterShape": "poster"
     }
   ]

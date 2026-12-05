@@ -1,15 +1,31 @@
 {
-  "updatedAt": "2026-12-04T20:58:34.306653+00:00",
+  "updatedAt": "2026-12-05T07:59:44.173328+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 5,
       "excluded": [],
       "unresolved": [
         {
-          "title": "Aşk ve Gurur",
-          "reason": "ambiguous or unmatched title: Aşk ve Gurur"
+          "title": "Organize İşler",
+          "reason": "ambiguous or unmatched title: Organize İşler"
+        },
+        {
+          "title": "The Mentalist",
+          "reason": "ambiguous or unmatched title: The Mentalist"
+        },
+        {
+          "title": "Lupin",
+          "reason": "ambiguous or unmatched title: Lupin"
+        },
+        {
+          "title": "Mezarlık",
+          "reason": "ambiguous or unmatched title: Mezarlık"
+        },
+        {
+          "title": "Sex/Life",
+          "reason": "ambiguous or unmatched title: Sex/Life"
         }
       ],
       "status": "updated"

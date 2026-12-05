@@ -354,9 +354,20 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt39222526/2/8/w780.jpg",
         "moviedb_id": 8171859
+      },
+      {
+        "id": "tt39222526:2:9",
+        "title": "Episode 9",
+        "season": 2,
+        "episode": 9,
+        "number": 9,
+        "released": "2026-12-02T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39222526/2/9/w780.jpg",
+        "moviedb_id": 8193014
       }
     ],
-    "imdbRating": "7.2",
+    "imdbRating": "7.1",
     "country": "Turkey",
     "slug": "series/underground-39222526",
     "behaviorHints": {
