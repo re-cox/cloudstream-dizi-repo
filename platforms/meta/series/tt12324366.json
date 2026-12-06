@@ -28,7 +28,7 @@
       "moviedb": 90.0646,
       "stremio": 3.0021533333333332,
       "stremio_lib": 0,
-      "trakt": 5095
+      "trakt": 4221
     },
     "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
     "runtime": "41 min",
@@ -367,17 +367,18 @@
         "description": "Percy protects his questmates by leading them to the Junkyard of the Gods where they must face an unexpected security system. With the Winter Solstice approaching, some gods try to hedge their bets with the forbidden children of the Great Prophecy. The quest team suffers an unimaginable loss."
       },
       {
-        "name": "I have a Dam Problem",
+        "name": "I Have a Dam Problem",
         "season": 3,
         "number": 5,
         "firstAired": "2026-12-04T20:00:00.000Z",
         "tvdb_id": 11924976,
         "rating": "0",
-        "overview": "",
+        "overview": "In their grief, Thalia and Percy find common ground as they head west on the Colorado River. As the quest team enters into Zeus’s domain, Thalia is forced to make a dangerous promise to save her peers. Annabeth receives unlikely support from a compromised friend.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/5/w780.jpg",
         "id": "tt12324366:3:5",
         "released": "2026-12-04T20:00:00.000Z",
-        "episode": 5
+        "episode": 5,
+        "description": "In their grief, Thalia and Percy find common ground as they head west on the Colorado River. As the quest team enters into Zeus’s domain, Thalia is forced to make a dangerous promise to save her peers. Annabeth receives unlikely support from a compromised friend."
       },
       {
         "name": "I Wrestle Santa's Evil Twin",
@@ -386,11 +387,12 @@
         "firstAired": "2026-12-04T20:00:00.000Z",
         "tvdb_id": 11924977,
         "rating": "0",
-        "overview": "",
+        "overview": "The quest divides our heroes as they arrive in San Francisco.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/6/w780.jpg",
         "id": "tt12324366:3:6",
         "released": "2026-12-04T20:00:00.000Z",
-        "episode": 6
+        "episode": 6,
+        "description": "The quest divides our heroes as they arrive in San Francisco."
       },
       {
         "name": "I Put on A Few Million Extra Pounds",
