@@ -3,9 +3,9 @@
     "imdb_id": "tt37267166",
     "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
     "popularities": {
-      "trakt": 203,
+      "trakt": 164,
       "moviedb": 46.5338,
-      "stremio": 2.7846333333333333,
+      "stremio": 1.5511266666666665,
       "stremio_lib": 0
     },
     "type": "movie",
@@ -41,7 +41,7 @@
     ],
     "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt37267166/img",
-    "popularity": 2.7846333333333333,
+    "popularity": 1.5511266666666665,
     "id": "tt37267166",
     "genres": [
       "Dram"

@@ -1,17 +1,18 @@
 {
   "metas": [
     {
-      "id": "tmdb:301090",
+      "id": "tt39333720",
       "type": "series",
-      "name": "Konuşanlar",
-      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
-      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
+      "name": "Ömür Usta",
+      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
       "genres": [
-        "Komedi"
-      ]
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7",
+      "posterShape": "poster"
     },
     {
       "id": "tt39222526",
@@ -29,18 +30,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt39333720",
+      "id": "tmdb:301090",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "name": "Ömür Usta",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "name": "Konuşanlar",
+      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
+      "releaseInfo": "2025",
+      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+      "posterShape": "poster",
       "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7",
-      "posterShape": "poster"
+        "Komedi"
+      ]
     },
     {
       "name": "Percy Jackson and The Olympians",
@@ -90,6 +90,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt44632465",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
+      "name": "Anne Yarısı",
+      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
+      "genres": [
+        "Dram",
+        "Pembe Dizi"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt19759234",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/3Fe4MMlydVQ3o5eYA4AVKjLMSPb.jpg",
@@ -117,21 +132,6 @@
         "Aksiyon & Macera"
       ],
       "releaseInfo": "2019",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44632465",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
-      "name": "Anne Yarısı",
-      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
-      "genres": [
-        "Dram",
-        "Pembe Dizi"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
       "posterShape": "poster"
     }
   ]

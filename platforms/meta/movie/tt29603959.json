@@ -6,7 +6,7 @@
     "popularities": {
       "trakt": 35,
       "moviedb": 10.2199,
-      "stremio": 0.21614999999999998,
+      "stremio": 0.3406633333333334,
       "stremio_lib": 0
     },
     "cast": [
@@ -56,7 +56,7 @@
     "background": "https://image.tmdb.org/t/p/w1280/lyBH2mFFU6qrHwD5QKotL2JnEb6.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt29603959/img",
     "awards": "3 nominations total",
-    "popularity": 0.21614999999999998,
+    "popularity": 0.3406633333333334,
     "id": "tt29603959",
     "genres": [
       "Aksiyon",
