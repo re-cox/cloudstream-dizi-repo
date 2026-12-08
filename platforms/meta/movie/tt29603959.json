@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "imdb_id": "tt29603959",
+    "name": "Acıya Yer Yok",
+    "type": "movie",
+    "popularities": {
+      "trakt": 35,
+      "moviedb": 10.2199,
+      "stremio": 0.21614999999999998,
+      "stremio_lib": 0
+    },
+    "cast": [
+      "Jack Quaid",
+      "Amber Midthunder",
+      "Ray Nicholson"
+    ],
+    "country": "Canada, South Africa, United States",
+    "description": "Yumuşak huylu, içe dönük bir adam olan Nate / Nathan Caine, kendisini fiziksel acıya karşı dayanıklı kılan nadir bir genetik bozuklukla dünyaya gelmiştir. Yeni sevgilisi, hayallerindeki kız, bir banka soygunu sırasında rehin alınınca Nathan Caine’in hastalığı onu kurtaracak süper gücü haline gelir.",
+    "director": [
+      "Dan Berk",
+      "Robert Olsen"
+    ],
+    "genre": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "imdbRating": "6.5",
+    "released": "2025-03-14T00:00:00.000Z",
+    "slug": "movie/novocaine-29603959",
+    "writer": [
+      "Lars Jacobson"
+    ],
+    "year": "2025",
+    "moviedb_id": 1195506,
+    "poster": "https://image.tmdb.org/t/p/w500/i6b6vS9cbIRF1v29HnpakE3QZV4.jpg",
+    "runtime": "110 min",
+    "trailers": [
+      {
+        "source": "99BLnkAlC1M",
+        "type": "Trailer"
+      },
+      {
+        "source": "T8XqQ65RNWQ",
+        "type": "Trailer"
+      },
+      {
+        "source": "CWJN653tTQc",
+        "type": "Trailer"
+      },
+      {
+        "source": "-PyOIlJEdqA",
+        "type": "Trailer"
+      }
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/lyBH2mFFU6qrHwD5QKotL2JnEb6.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt29603959/img",
+    "awards": "3 nominations total",
+    "popularity": 0.21614999999999998,
+    "id": "tt29603959",
+    "genres": [
+      "Aksiyon",
+      "Komedi",
+      "Gerilim"
+    ],
+    "releaseInfo": "2025",
+    "trailerStreams": [
+      {
+        "title": "Novocaine",
+        "ytId": "99BLnkAlC1M"
+      },
+      {
+        "title": "Novocaine",
+        "ytId": "T8XqQ65RNWQ"
+      },
+      {
+        "title": "Novocaine",
+        "ytId": "CWJN653tTQc"
+      },
+      {
+        "title": "Novocaine",
+        "ytId": "-PyOIlJEdqA"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt29603959",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

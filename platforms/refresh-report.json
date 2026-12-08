@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-07T08:31:23.683245+00:00",
+  "updatedAt": "2026-12-08T02:16:10.007111+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "disney": {
