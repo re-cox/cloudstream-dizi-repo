@@ -28,7 +28,7 @@
       "moviedb": 93.7296,
       "stremio": 3.12432,
       "stremio_lib": 0,
-      "trakt": 2529
+      "trakt": 2186
     },
     "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
     "runtime": "41 min",
@@ -373,12 +373,12 @@
         "firstAired": "2026-12-04T20:00:00.000Z",
         "tvdb_id": 11924976,
         "rating": "0",
-        "overview": "In their grief, Thalia and Percy find common ground as they head west on the Colorado River. As the quest team enters into Zeus’s domain, Thalia is forced to make a dangerous promise to save her peers. Annabeth receives unlikely support from a compromised friend.",
+        "overview": "In their grief, Thalia and Percy find common ground as they head west on the Colorado River. As the quest team enters into Zeus's domain, Thalia is forced to make a dangerous promise to save her peers. Annabeth receives unlikely support from a compromised friend.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/5/w780.jpg",
         "id": "tt12324366:3:5",
         "released": "2026-12-04T20:00:00.000Z",
         "episode": 5,
-        "description": "In their grief, Thalia and Percy find common ground as they head west on the Colorado River. As the quest team enters into Zeus’s domain, Thalia is forced to make a dangerous promise to save her peers. Annabeth receives unlikely support from a compromised friend."
+        "description": "In their grief, Thalia and Percy find common ground as they head west on the Colorado River. As the quest team enters into Zeus's domain, Thalia is forced to make a dangerous promise to save her peers. Annabeth receives unlikely support from a compromised friend."
       },
       {
         "name": "I Wrestle Santa's Evil Twin",
@@ -395,7 +395,7 @@
         "description": "The quest divides our heroes as they arrive in San Francisco."
       },
       {
-        "name": "I Put on A Few Million Extra Pounds",
+        "name": "I Put on a Few Million Extra Pounds",
         "season": 3,
         "number": 7,
         "firstAired": "2026-12-11T20:00:00.000Z",

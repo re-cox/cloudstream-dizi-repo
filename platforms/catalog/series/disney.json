@@ -11,8 +11,21 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "5.7",
+      "imdbRating": "5.6",
       "posterShape": "poster"
+    },
+    {
+      "id": "tmdb:301090",
+      "type": "series",
+      "name": "Konuşanlar",
+      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
+      "releaseInfo": "2025",
+      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Komedi"
+      ]
     },
     {
       "id": "tt39222526",
@@ -30,17 +43,20 @@
       "posterShape": "poster"
     },
     {
-      "id": "tmdb:301090",
+      "name": "Only Murders in the Building",
       "type": "series",
-      "name": "Konuşanlar",
-      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
-      "posterShape": "poster",
+      "description": "Aynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
+      "imdbRating": "8.0",
+      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "id": "tt11691774",
       "genres": [
-        "Komedi"
-      ]
+        "Komedi",
+        "Gizem",
+        "Suç"
+      ],
+      "releaseInfo": "2021",
+      "posterShape": "poster"
     },
     {
       "name": "Percy Jackson and The Olympians",
@@ -101,22 +117,7 @@
         "Pembe Dizi"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt19759234",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/3Fe4MMlydVQ3o5eYA4AVKjLMSPb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wQN0H5vJN42rWDRxwHa3Q45m6WZ.jpg",
-      "name": "Tozluyaka",
-      "description": "Şans bile yolunu şaşırmadan uğramazdı Tozluyaka’ya ama bodoslama daldı birbirlerini kardeş seçenlerin arasına. Umudun yolculuğu başladı bu defa. Geçtikleri her sokağa, adını söyledikleri her insana, zulme, adaletsizliğe, sevgiye aç olanlara dokunmalarını sağladı. Bu herkesin hikayesiydi. Onlar sadece içimizdeki şanslı olanlardı.",
-      "genres": [
-        "Dram",
-        "Komedi"
-      ],
-      "releaseInfo": "2022",
-      "imdbRating": "5.6",
+      "imdbRating": "4.8",
       "posterShape": "poster"
     },
     {
