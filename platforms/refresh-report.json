@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-09T11:40:24.049533+00:00",
+  "updatedAt": "2026-12-10T03:19:13.282212+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 8,
+      "published": 9,
       "excluded": [],
       "unresolved": [
         {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
-        },
-        {
-          "title": "Aşk ve Gurur",
-          "reason": "ambiguous or unmatched title: Aşk ve Gurur"
+          "title": "Aşk-ı Memnu",
+          "reason": "ambiguous or unmatched title: Aşk-ı Memnu"
         }
       ],
       "status": "updated"
