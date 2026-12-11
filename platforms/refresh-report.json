@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:03:04.363851+00:00",
+  "updatedAt": "2026-12-11T15:21:49.443325+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -8,8 +8,8 @@
       "excluded": [],
       "unresolved": [
         {
-          "title": "Aşk-ı Memnu",
-          "reason": "ambiguous or unmatched title: Aşk-ı Memnu"
+          "title": "Permafrost",
+          "reason": "ambiguous or unmatched title: Permafrost"
         }
       ],
       "status": "updated"
