@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "id": "tt38781098",
+    "imdb_id": "tt38781098",
+    "type": "series",
+    "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt38781098/img",
+    "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+    "moviedb_id": 304774,
+    "name": "Sekizinci Aile",
+    "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
+    "genres": [
+      "Komedi",
+      "Dram"
+    ],
+    "releaseInfo": "2025",
+    "status": "Ended",
+    "trailers": [],
+    "cast": [
+      "Haluk Bilginer",
+      "Hazal Kaya",
+      "Mehmet Özgür"
+    ],
+    "credits_cast": [
+      {
+        "character": "",
+        "name": "Haluk Bilginer",
+        "profile_path": "/krCEBAIGmEUUcA4GpLt3RiTHKLC.jpg",
+        "id": 117640
+      },
+      {
+        "character": "",
+        "name": "Hazal Kaya",
+        "profile_path": "/gvBNGXWEyTHALxedaqRlOQgJt1S.jpg",
+        "id": 239258
+      },
+      {
+        "character": "",
+        "name": "Mehmet Özgür",
+        "profile_path": "/n4QOcXf2eXPmJ8KOZcMlUEetUA8.jpg",
+        "id": 1256421
+      },
+      {
+        "character": "",
+        "name": "Ali Atay",
+        "profile_path": "/5PX3x6onCJpO1iJdZXhbhUV7iON.jpg",
+        "id": 1457752
+      },
+      {
+        "character": "",
+        "name": "Erdem Şenocak",
+        "profile_path": "/k8bC4RlEXbKhyO5ekoeE8mcMIg2.jpg",
+        "id": 2193667
+      },
+      {
+        "character": "",
+        "name": "Melisa Döngel",
+        "profile_path": "/qzA0I0gR7DwCG0dK9pde2iTizeM.jpg",
+        "id": 2691047
+      },
+      {
+        "character": "",
+        "name": "Serkan Keskin",
+        "profile_path": "/6MD4LYPsKHpZ3riLcINpax93CNK.jpg",
+        "id": 72154
+      },
+      {
+        "character": "",
+        "name": "Çağlar Çorumlu",
+        "profile_path": "/xv15eYrkRvGvIFyvxIW4544XMAq.jpg",
+        "id": 1159710
+      },
+      {
+        "character": "",
+        "name": "Cihan Talay",
+        "profile_path": "/nVBOHi0kbZiWYo0KLReL8YSbjYq.jpg",
+        "id": 2388083
+      },
+      {
+        "character": "",
+        "name": "Alper Baytekin",
+        "profile_path": "/qLRqSd3wrMkX8zHvCYfa1MNKWim.jpg",
+        "id": 1836416
+      }
+    ],
+    "credits_crew": [
+      {
+        "department": "Directing",
+        "job": "Director",
+        "name": "Ali Atay",
+        "profile_path": "/5PX3x6onCJpO1iJdZXhbhUV7iON.jpg",
+        "id": 1457752
+      },
+      {
+        "department": "Production",
+        "job": "Producer",
+        "name": "Fırat Parlak",
+        "profile_path": "/ebGjbXwfvgt08D5viQjG6B7iIhq.jpg",
+        "id": 1962729
+      },
+      {
+        "department": "Production",
+        "job": "Producer",
+        "name": "Koray Şahin",
+        "profile_path": null,
+        "id": 2017472
+      },
+      {
+        "department": "Production",
+        "job": "Producer",
+        "name": "Ali Atay",
+        "profile_path": "/5PX3x6onCJpO1iJdZXhbhUV7iON.jpg",
+        "id": 1457752
+      }
+    ],
+    "director": [
+      "Ali Atay"
+    ],
+    "videos": [
+      {
+        "id": "tt38781098:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2025-11-19T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/1/w780.jpg",
+        "moviedb_id": 6654118
+      },
+      {
+        "id": "tt38781098:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2025-11-19T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/2/w780.jpg",
+        "moviedb_id": 6700763
+      },
+      {
+        "id": "tt38781098:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2025-11-19T00:00:02.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/3/w780.jpg",
+        "moviedb_id": 6700764
+      },
+      {
+        "id": "tt38781098:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2025-11-19T00:00:03.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/4/w780.jpg",
+        "moviedb_id": 6700765
+      },
+      {
+        "id": "tt38781098:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2025-12-24T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/5/w780.jpg",
+        "moviedb_id": 6700768
+      },
+      {
+        "id": "tt38781098:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2025-12-24T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/6/w780.jpg",
+        "moviedb_id": 6724149
+      },
+      {
+        "id": "tt38781098:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2025-12-24T00:00:02.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/7/w780.jpg",
+        "moviedb_id": 6724150
+      },
+      {
+        "id": "tt38781098:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2025-12-24T00:00:03.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt38781098/1/8/w780.jpg",
+        "moviedb_id": 6724151
+      }
+    ],
+    "imdbRating": "5.4",
+    "language": "Turkish",
+    "country": "Turkey",
+    "slug": "series/the-eighth-family-38781098",
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster",
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.disneyplus.com/tr-tr"
+      }
+    ]
+  }
+}

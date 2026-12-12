@@ -122,21 +122,6 @@
       ],
       "releaseInfo": "2026",
       "posterShape": "poster"
-    },
-    {
-      "id": "tt34691876",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/4yfVzVduVckj2D5oYqnjIQnVJn7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sVhKy9fL7a8lfmIUH2UklpzkLYQ.jpg",
-      "name": "Gupi",
-      "description": "Taşındığı yeni apartmanda maceralara atılıp komşularıyla yeni dostluklar kuran Gupi, hem neşe hem de kaos saçmayı başaran afacan bir kızdır.",
-      "genres": [
-        "Çocuklar",
-        "Animasyon"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7",
-      "posterShape": "poster"
     }
   ]
 }

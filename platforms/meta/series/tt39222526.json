@@ -365,6 +365,28 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt39222526/2/9/w780.jpg",
         "moviedb_id": 8193014
+      },
+      {
+        "id": "tt39222526:2:10",
+        "title": "Episode 10",
+        "season": 2,
+        "episode": 10,
+        "number": 10,
+        "released": "2026-12-09T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39222526/2/10/w780.jpg",
+        "moviedb_id": 8208823
+      },
+      {
+        "id": "tt39222526:2:11",
+        "title": "Episode 11",
+        "season": 2,
+        "episode": 11,
+        "number": 11,
+        "released": "2026-12-16T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39222526/2/11/w780.jpg",
+        "moviedb_id": 8239397
       }
     ],
     "imdbRating": "7.1",
