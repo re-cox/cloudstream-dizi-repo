@@ -3,9 +3,9 @@
     "imdb_id": "tt15940132",
     "name": "Katil Makine",
     "popularities": {
-      "trakt": 50,
-      "moviedb": 13.875,
-      "stremio": 0.4625,
+      "trakt": 62,
+      "moviedb": 14.3858,
+      "stremio": 0.47952666666666666,
       "stremio_lib": 0
     },
     "type": "movie",
@@ -44,7 +44,7 @@
     ],
     "background": "https://image.tmdb.org/t/p/w1280/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt15940132/img",
-    "popularity": 0.4625,
+    "popularity": 0.47952666666666666,
     "id": "tt15940132",
     "genres": [
       "Aksiyon",
