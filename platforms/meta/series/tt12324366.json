@@ -26,9 +26,9 @@
     "moviedb_id": 103540,
     "popularities": {
       "moviedb": 91.817,
-      "stremio": 3.12432,
+      "stremio": 3.0605666666666664,
       "stremio_lib": 0,
-      "trakt": 6131
+      "trakt": 4910
     },
     "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
     "runtime": "41 min",
@@ -48,7 +48,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 3.12432,
+    "popularity": 3.0605666666666664,
     "id": "tt12324366",
     "genres": [
       "Aksiyon & Macera",
@@ -401,11 +401,12 @@
         "firstAired": "2026-12-11T20:00:00.000Z",
         "tvdb_id": 11924978,
         "rating": "0",
-        "overview": "",
+        "overview": "Our heroes reach Mount Othrys knowing someone will fall under the weight of the Titan's curse.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/7/w780.jpg",
         "id": "tt12324366:3:7",
         "released": "2026-12-11T20:00:00.000Z",
-        "episode": 7
+        "episode": 7,
+        "description": "Our heroes reach Mount Othrys knowing someone will fall under the weight of the Titan's curse."
       },
       {
         "name": "The Gods Vote How to Kill Us",
@@ -414,11 +415,12 @@
         "firstAired": "2026-12-11T20:00:00.000Z",
         "tvdb_id": 11924979,
         "rating": "0",
-        "overview": "",
+        "overview": "With a newly recovered Annabeth, our heroes commandeer the Winter Solstice vote on Mt. Olympus and face off with the Council in the hopes of saving themselves. Thalia makes an irrevocable choice. Percy must outrun the gods if he hopes to save a young demigod.",
         "thumbnail": "https://episodes.metahub.space/tt12324366/3/8/w780.jpg",
         "id": "tt12324366:3:8",
         "released": "2026-12-11T20:00:00.000Z",
-        "episode": 8
+        "episode": 8,
+        "description": "With a newly recovered Annabeth, our heroes commandeer the Winter Solstice vote on Mt. Olympus and face off with the Council in the hopes of saving themselves. Thalia makes an irrevocable choice. Percy must outrun the gods if he hopes to save a young demigod."
       }
     ],
     "trailerStreams": [

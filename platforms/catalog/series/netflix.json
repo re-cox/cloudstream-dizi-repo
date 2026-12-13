@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "name": "Bir Başkadır",
+      "type": "series",
+      "imdbRating": "8.4",
+      "description": "Dizi, birbirlerinden oldukça farklı karakterde olan ve bambaşka hayatlar yaşayan bir grup insanın yollarının kesişmesiyle değişen yaşamlarını konu ediyor. Bu karakterler ya yeni bir yola yürümek ya da karmaşık bir geçmişle hesaplaşmak zorunda kalacaklardır.",
+      "poster": "https://image.tmdb.org/t/p/w500/9MzukREEyaCqW197buBrJr2LcTI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/peOoKDVMbXdBMwZd9SeOxtOfCXD.jpg",
+      "id": "tt11301642",
+      "genres": [
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2020",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38732131",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/5UCLCdz8CMTnrKrERAWUkhZhySQ.jpg",
@@ -14,21 +29,6 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "2.6",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Bir Başkadır",
-      "type": "series",
-      "imdbRating": "8.4",
-      "description": "Dizi, birbirlerinden oldukça farklı karakterde olan ve bambaşka hayatlar yaşayan bir grup insanın yollarının kesişmesiyle değişen yaşamlarını konu ediyor. Bu karakterler ya yeni bir yola yürümek ya da karmaşık bir geçmişle hesaplaşmak zorunda kalacaklardır.",
-      "poster": "https://image.tmdb.org/t/p/w500/9MzukREEyaCqW197buBrJr2LcTI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/peOoKDVMbXdBMwZd9SeOxtOfCXD.jpg",
-      "id": "tt11301642",
-      "genres": [
-        "Dram",
-        "Gizem"
-      ],
-      "releaseInfo": "2020",
       "posterShape": "poster"
     },
     {
@@ -48,22 +48,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt2531336",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
-      "name": "Lupin",
-      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
-      "posterShape": "poster"
-    },
-    {
       "name": "From",
       "type": "series",
       "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
@@ -77,6 +61,22 @@
         "Bilim Kurgu & Fantazi"
       ],
       "releaseInfo": "2022",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2531336",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "name": "Lupin",
+      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
       "posterShape": "poster"
     },
     {
@@ -107,6 +107,21 @@
       ],
       "releaseInfo": "2022",
       "imdbRating": "7.3",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34691876",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/4yfVzVduVckj2D5oYqnjIQnVJn7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sVhKy9fL7a8lfmIUH2UklpzkLYQ.jpg",
+      "name": "Gupi",
+      "description": "Taşındığı yeni apartmanda maceralara atılıp komşularıyla yeni dostluklar kuran Gupi, hem neşe hem de kaos saçmayı başaran afacan bir kızdır.",
+      "genres": [
+        "Çocuklar",
+        "Animasyon"
+      ],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7",
       "posterShape": "poster"
     },
     {
