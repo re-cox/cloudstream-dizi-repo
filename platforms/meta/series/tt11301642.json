@@ -4,8 +4,8 @@
     "name": "Bir Başkadır",
     "popularities": {
       "trakt": 5,
-      "moviedb": 9.9847,
-      "stremio": 0.33282333333333336,
+      "moviedb": 10.2041,
+      "stremio": 0.3401366666666667,
       "stremio_lib": 0
     },
     "type": "series",
@@ -33,7 +33,7 @@
     "runtime": "45 min",
     "moviedb_id": 112745,
     "awards": "2 wins & 3 nominations total",
-    "popularity": 0.33282333333333336,
+    "popularity": 0.3401366666666667,
     "id": "tt11301642",
     "genres": [
       "Dram",

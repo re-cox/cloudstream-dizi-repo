@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-13T21:55:17.749548+00:00",
+  "updatedAt": "2026-12-14T14:28:09.480329+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 8,
+      "published": 9,
       "excluded": [],
       "unresolved": [
         {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
-        },
-        {
-          "title": "Aşk ve Gurur",
-          "reason": "ambiguous or unmatched title: Aşk ve Gurur"
+          "title": "Tyson Fury vs. Anthony Joshua",
+          "reason": "ambiguous or unmatched title: Tyson Fury vs. Anthony Joshua"
         }
       ],
       "status": "updated"

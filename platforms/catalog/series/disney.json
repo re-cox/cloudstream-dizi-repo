@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:301090",
+      "type": "series",
+      "name": "Konuşanlar",
+      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
+      "releaseInfo": "2025",
+      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
       "id": "tt39222526",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
@@ -16,17 +29,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tmdb:301090",
+      "id": "tt44632465",
       "type": "series",
-      "name": "Konuşanlar",
-      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
-      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
+      "name": "Anne Yarısı",
+      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
       "genres": [
-        "Komedi"
-      ]
+        "Dram",
+        "Pembe Dizi"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "posterShape": "poster"
     },
     {
       "name": "Percy Jackson and The Olympians",
@@ -46,21 +61,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt44632465",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
-      "name": "Anne Yarısı",
-      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
-      "genres": [
-        "Dram",
-        "Pembe Dizi"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "4.7",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt39333720",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
@@ -71,7 +71,7 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "5.3",
+      "imdbRating": "5.4",
       "posterShape": "poster"
     },
     {
@@ -105,18 +105,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt38781098",
+      "id": "tt38048350",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/58QebCJChV8FWXOEucf7PWsHyVz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/njuKYfHtXdCcrHCqkPlrNTD4S5g.jpg",
+      "name": "Bize Bi'şey Olmaz",
+      "description": "Aktan ve Lal, hayatlarının beklenmedik bir döneminde, kontrol edemedikleri bir aşkla karşılaşır ve tüm zıtlıklarına rağmen birbirlerine karşı koyamazlar. Tutkulu aşkları; kırılganlıklar, bastırılmış duygular ve acılarla dolu, sarsıcı ve dönüştürücü bir iç yolculuğa dönüşür. Belki de kim olduğumuzu yalnızca aşk öğretebilir bize.",
       "genres": [
-        "Komedi",
         "Dram"
       ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
       "posterShape": "poster"
     },
     {
