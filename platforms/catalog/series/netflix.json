@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "name": "Bir Başkadır",
-      "type": "series",
-      "imdbRating": "8.4",
-      "description": "Dizi, birbirlerinden oldukça farklı karakterde olan ve bambaşka hayatlar yaşayan bir grup insanın yollarının kesişmesiyle değişen yaşamlarını konu ediyor. Bu karakterler ya yeni bir yola yürümek ya da karmaşık bir geçmişle hesaplaşmak zorunda kalacaklardır.",
-      "poster": "https://image.tmdb.org/t/p/w500/9MzukREEyaCqW197buBrJr2LcTI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/peOoKDVMbXdBMwZd9SeOxtOfCXD.jpg",
-      "id": "tt11301642",
-      "genres": [
-        "Dram",
-        "Gizem"
-      ],
-      "releaseInfo": "2020",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt38732131",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/5UCLCdz8CMTnrKrERAWUkhZhySQ.jpg",
@@ -29,6 +14,21 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "2.6",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Bir Başkadır",
+      "type": "series",
+      "imdbRating": "8.4",
+      "description": "Dizi, birbirlerinden oldukça farklı karakterde olan ve bambaşka hayatlar yaşayan bir grup insanın yollarının kesişmesiyle değişen yaşamlarını konu ediyor. Bu karakterler ya yeni bir yola yürümek ya da karmaşık bir geçmişle hesaplaşmak zorunda kalacaklardır.",
+      "poster": "https://image.tmdb.org/t/p/w500/9MzukREEyaCqW197buBrJr2LcTI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/peOoKDVMbXdBMwZd9SeOxtOfCXD.jpg",
+      "id": "tt11301642",
+      "genres": [
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2020",
       "posterShape": "poster"
     },
     {
@@ -80,20 +80,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Seni Tanıyorum",
-      "type": "series",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/tgBRNtynz81e0DE4bWo8XwTbCw9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
-      "id": "tt39397536",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt16420408",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/p22xaH2ZpxhdJa1ZFF528Yk7AWc.jpg",
@@ -110,6 +96,20 @@
       "posterShape": "poster"
     },
     {
+      "name": "Seni Tanıyorum",
+      "type": "series",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/tgBRNtynz81e0DE4bWo8XwTbCw9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
+      "id": "tt39397536",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt34691876",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/4yfVzVduVckj2D5oYqnjIQnVJn7.jpg",
@@ -121,19 +121,19 @@
         "Animasyon"
       ],
       "releaseInfo": "2025",
-      "imdbRating": "5.6",
+      "imdbRating": "5.7",
       "posterShape": "poster"
     },
     {
-      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
+      "name": "Hayatımın En Kötü Günü",
       "type": "movie",
-      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
+      "description": "Cameron Diaz'ın başrolde olduğu bu komedide kızına verdiği küçük bir sözü tutmak için mücadele eden bekâr anne Joy, hayatının en kötü ve en çılgın günlerinden birini geçiriyor.",
       "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/jWQbiarxfQwqghSVxVjoxuKLHdd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "id": "tt37267166",
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "id": "tt37593192",
       "genres": [
-        "Dram"
+        "Komedi"
       ],
       "releaseInfo": "2026",
       "posterShape": "poster"

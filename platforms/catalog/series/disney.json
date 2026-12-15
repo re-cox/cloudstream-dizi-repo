@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt39333720",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
+      "name": "Ömür Usta",
+      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "posterShape": "poster"
+    },
+    {
       "id": "tmdb:301090",
       "type": "series",
       "name": "Konuşanlar",
@@ -40,7 +54,22 @@
         "Pembe Dizi"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "4.9",
+      "imdbRating": "4.2",
+      "posterShape": "poster"
+    },
+    {
+      "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
+      "imdbRating": "8.2",
+      "name": "Loki",
+      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+      "id": "tt9140554",
+      "genres": [
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ],
+      "releaseInfo": "2021",
       "posterShape": "poster"
     },
     {
@@ -61,32 +90,18 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt39333720",
+      "id": "tt38781098",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "name": "Ömür Usta",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+      "name": "Sekizinci Aile",
+      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
       "genres": [
+        "Komedi",
         "Dram"
       ],
-      "releaseInfo": "2026",
+      "releaseInfo": "2025",
       "imdbRating": "5.4",
-      "posterShape": "poster"
-    },
-    {
-      "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
-      "imdbRating": "8.2",
-      "name": "Loki",
-      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
-      "type": "series",
-      "background": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
-      "id": "tt9140554",
-      "genres": [
-        "Dram",
-        "Bilim Kurgu & Fantazi"
-      ],
-      "releaseInfo": "2021",
       "posterShape": "poster"
     },
     {
@@ -116,36 +131,6 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "6.5",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Only Murders in the Building",
-      "type": "series",
-      "description": "Aynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
-      "imdbRating": "8.0",
-      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "id": "tt11691774",
-      "genres": [
-        "Komedi",
-        "Gizem",
-        "Suç"
-      ],
-      "releaseInfo": "2021",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38411336",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/kpGNC7yOcHRUN7wQ40ePre9ZybH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z5CT05RSHbR1CTDfSFDOykGjsIC.jpg",
-      "name": "Halef: Köklerin Çağrısı",
-      "description": "Doğduğu toprakların ona biçtiği kadere meydan okuyarak başarılı bir cerrah olan Serhat, sevdiği kadın Melek’le ailesinden gizlice evlenir. Ancak kısa süre sonra, Urfa’ya dönmek zorunda kalır ve yöredeki iki köklü aile arasındaki kan davası nedeniyle Yıldız’la da imam nikahı kıymaya zorlanır.\n\nBir cerrahken ağaya dönüşen Serhat’ın yalnızca gücü değil, aşkı da büyük bir sınavdan geçecektir. Melek’in konağa gelişiyle birlikte Serhat, iki kadının ailesi ve geçmişlerinden gelen sırlarla yüzleşmek zorunda kalır. Çünkü bu konakta hiç kimse masum değildir. Herkesin sakladığı bir geçmişi, gömdüğü bir sırrı vardır...",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "4.6",
       "posterShape": "poster"
     }
   ]
