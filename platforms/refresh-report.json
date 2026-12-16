@@ -1,15 +1,19 @@
 {
-  "updatedAt": "2026-12-15T14:08:28.704529+00:00",
+  "updatedAt": "2026-12-16T08:41:05.934516+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 8,
       "excluded": [],
       "unresolved": [
         {
           "title": "Tyson Fury vs. Anthony Joshua",
           "reason": "ambiguous or unmatched title: Tyson Fury vs. Anthony Joshua"
+        },
+        {
+          "title": "WWE Raw: John Cena Classic",
+          "reason": "ambiguous or unmatched title: WWE Raw: John Cena Classic"
         }
       ],
       "status": "updated"
@@ -21,8 +25,8 @@
       "excluded": [],
       "unresolved": [
         {
-          "title": "The Remarried Empress",
-          "reason": "ambiguous or unmatched title: The Remarried Empress"
+          "title": "VisionQuest",
+          "reason": "ambiguous or unmatched title: VisionQuest"
         }
       ],
       "status": "updated"

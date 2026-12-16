@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:301090",
+      "type": "series",
+      "name": "Konuşanlar",
+      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
+      "releaseInfo": "2025",
+      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
       "id": "tt39333720",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
@@ -15,19 +28,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tmdb:301090",
-      "type": "series",
-      "name": "Konuşanlar",
-      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Komedi"
-      ]
-    },
-    {
       "id": "tt39222526",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
@@ -40,6 +40,22 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "7.1",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Only Murders in the Building",
+      "type": "series",
+      "description": "Aynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
+      "imdbRating": "8.0",
+      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "id": "tt11691774",
+      "genres": [
+        "Komedi",
+        "Gizem",
+        "Suç"
+      ],
+      "releaseInfo": "2021",
       "posterShape": "poster"
     },
     {
@@ -102,21 +118,6 @@
       ],
       "releaseInfo": "2025",
       "imdbRating": "5.4",
-      "posterShape": "poster"
-    },
-    {
-      "name": "VisionQuest",
-      "type": "series",
-      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
-      "imdbRating": "7.8",
-      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "id": "tt23112594",
-      "genres": [
-        "Bilim Kurgu & Fantazi",
-        "Dram"
-      ],
-      "releaseInfo": "2026",
       "posterShape": "poster"
     },
     {

@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "imdb_id": "tt28288478",
+    "name": "Kafes",
+    "popularities": {
+      "trakt": 6,
+      "moviedb": 7.6578,
+      "stremio": 0.25526,
+      "stremio_lib": 0
+    },
+    "type": "series",
+    "cast": [
+      "Bosh",
+      "Franck Gastambide",
+      "Antoine Simony"
+    ],
+    "country": "France",
+    "description": "Profesyonellik hayalleri kuran genç bir dövüşçü, kendini göstermekte zorlanmaktadır. Ama kaderin bir cilvesiyle büyük bir fırsat ve acımasız bir rekabetle karşı karşıya kalır.",
+    "genre": [
+      "Biography",
+      "Drama",
+      "Sport"
+    ],
+    "imdbRating": "6.5",
+    "released": "2024-11-08T00:00:00.000Z",
+    "slug": "series/the-cage-28288478",
+    "writer": [
+      "Sylvain Caron",
+      "Franck Gastambide"
+    ],
+    "year": "2024–",
+    "moviedb_id": 230003,
+    "poster": "https://image.tmdb.org/t/p/w500/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg",
+    "trailers": [
+      {
+        "source": "Q4gz6Kwpotw",
+        "type": "Trailer"
+      }
+    ],
+    "runtime": "51 min",
+    "status": "Continuing",
+    "tvdb_id": 436900,
+    "director": [],
+    "background": "https://image.tmdb.org/t/p/w1280/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt28288478/img",
+    "awards": "1 nomination total",
+    "popularity": 0.25526,
+    "id": "tt28288478",
+    "genres": [
+      "Aksiyon & Macera",
+      "Dram"
+    ],
+    "releaseInfo": "2024",
+    "videos": [
+      {
+        "name": "Episode 1",
+        "season": 1,
+        "number": 1,
+        "firstAired": "2024-11-08T04:00:00.000Z",
+        "tvdb_id": 9886263,
+        "rating": "0",
+        "overview": "Just as he is about to give up on his dreams, a young MMA amateur makes unexpected waves when an enraged pro fighter bursts into his gym.",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/1/1/w780.jpg",
+        "id": "tt28288478:1:1",
+        "released": "2024-11-08T04:00:00.000Z",
+        "episode": 1,
+        "description": "Just as he is about to give up on his dreams, a young MMA amateur makes unexpected waves when an enraged pro fighter bursts into his gym."
+      },
+      {
+        "name": "Episode 2",
+        "season": 1,
+        "number": 2,
+        "firstAired": "2024-11-08T04:00:00.000Z",
+        "tvdb_id": 9886265,
+        "rating": "0",
+        "overview": "As Taylor trains in Canada, Ibrahim comes under increasing pressure to accept his call out. Taylor's mother and her partner make a loaded request.",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/1/2/w780.jpg",
+        "id": "tt28288478:1:2",
+        "released": "2024-11-08T04:00:00.000Z",
+        "episode": 2,
+        "description": "As Taylor trains in Canada, Ibrahim comes under increasing pressure to accept his call out. Taylor's mother and her partner make a loaded request."
+      },
+      {
+        "name": "Episode 3",
+        "season": 1,
+        "number": 3,
+        "firstAired": "2024-11-08T04:00:00.000Z",
+        "tvdb_id": 9886267,
+        "rating": "0",
+        "overview": "In desperate need of money, Taylor signs up for an intense KSW tournament in Poland, facing much heavier opponents and putting his career on the line.",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/1/3/w780.jpg",
+        "id": "tt28288478:1:3",
+        "released": "2024-11-08T04:00:00.000Z",
+        "episode": 3,
+        "description": "In desperate need of money, Taylor signs up for an intense KSW tournament in Poland, facing much heavier opponents and putting his career on the line."
+      },
+      {
+        "name": "Episode 4",
+        "season": 1,
+        "number": 4,
+        "firstAired": "2024-11-08T04:00:00.000Z",
+        "tvdb_id": 9886269,
+        "rating": "0",
+        "overview": "Ignoring the warning signs, Taylor prepares for the ultimate rematch against a pumped-up Ibrahim, while Niko rides high on his friend's newfound fame.",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/1/4/w780.jpg",
+        "id": "tt28288478:1:4",
+        "released": "2024-11-08T04:00:00.000Z",
+        "episode": 4,
+        "description": "Ignoring the warning signs, Taylor prepares for the ultimate rematch against a pumped-up Ibrahim, while Niko rides high on his friend's newfound fame."
+      },
+      {
+        "name": "Episode 5",
+        "season": 1,
+        "number": 5,
+        "firstAired": "2024-11-08T04:00:00.000Z",
+        "tvdb_id": 9886271,
+        "rating": "0",
+        "overview": "Desperate to avenge Boss, Taylor heads to Mexico to train but struggles to get back into the cage — until a fighting legend steps in to help.",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/1/5/w780.jpg",
+        "id": "tt28288478:1:5",
+        "released": "2024-11-08T04:00:00.000Z",
+        "episode": 5,
+        "description": "Desperate to avenge Boss, Taylor heads to Mexico to train but struggles to get back into the cage — until a fighting legend steps in to help."
+      }
+    ],
+    "trailerStreams": [
+      {
+        "title": "The Cage",
+        "ytId": "Q4gz6Kwpotw"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster"
+  }
+}
