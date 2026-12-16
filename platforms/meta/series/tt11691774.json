@@ -3,7 +3,7 @@
     "imdb_id": "tt11691774",
     "name": "Only Murders in the Building",
     "popularities": {
-      "trakt": 5718,
+      "trakt": 5259,
       "moviedb": 135.3954,
       "stremio": 4.51318,
       "stremio_lib": 0
@@ -1052,7 +1052,7 @@
         "description": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed – London – the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building…"
       },
       {
-        "name": "The Girl with the Curls",
+        "name": "The Girls with the Curls",
         "season": 6,
         "number": 2,
         "firstAired": "2026-12-08T08:00:00.000Z",
@@ -1072,11 +1072,12 @@
         "firstAired": "2026-12-15T08:00:00.000Z",
         "tvdb_id": 12000407,
         "rating": "0",
-        "overview": "",
+        "overview": "The trio trace a mysterious gift to the infamous House of Haxton. As they descend into London's distinctive world of fashion, they encounter a legendary British designer and a fresh trail of clues that suggest two murder cases may be more connected than they first believed.",
         "thumbnail": "https://episodes.metahub.space/tt11691774/6/3/w780.jpg",
         "id": "tt11691774:6:3",
         "released": "2026-12-15T08:00:00.000Z",
-        "episode": 3
+        "episode": 3,
+        "description": "The trio trace a mysterious gift to the infamous House of Haxton. As they descend into London's distinctive world of fashion, they encounter a legendary British designer and a fresh trail of clues that suggest two murder cases may be more connected than they first believed."
       },
       {
         "name": "Doubles",
@@ -1085,11 +1086,12 @@
         "firstAired": "2026-12-15T08:00:00.000Z",
         "tvdb_id": 12000408,
         "rating": "0",
-        "overview": "",
+        "overview": "With Gemma's trial underway, Charles, Oliver, and Mabel race to uncover evidence that could free her. Their investigation draws them closer to an elite tennis star, where unlikely partnerships, public personas, and carefully choreographed relationships make it harder than ever to separate truth from performance on the grass courts.",
         "thumbnail": "https://episodes.metahub.space/tt11691774/6/4/w780.jpg",
         "id": "tt11691774:6:4",
         "released": "2026-12-15T08:00:00.000Z",
-        "episode": 4
+        "episode": 4,
+        "description": "With Gemma's trial underway, Charles, Oliver, and Mabel race to uncover evidence that could free her. Their investigation draws them closer to an elite tennis star, where unlikely partnerships, public personas, and carefully choreographed relationships make it harder than ever to separate truth from performance on the grass courts."
       },
       {
         "name": "Forced Perspective",

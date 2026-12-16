@@ -30,18 +30,18 @@
     ],
     "year": "2024–",
     "moviedb_id": 230003,
-    "poster": "https://image.tmdb.org/t/p/w500/cKFlaOY8d7CGyldyfM5UL8r4LJg.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/71T2gSrWDgvxSRN7jMOzeLfG9LX.jpg",
     "trailers": [
       {
         "source": "Q4gz6Kwpotw",
         "type": "Trailer"
       }
     ],
-    "runtime": "51 min",
+    "runtime": "53 min",
     "status": "Continuing",
     "tvdb_id": 436900,
     "director": [],
-    "background": "https://image.tmdb.org/t/p/w1280/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt28288478/img",
     "awards": "1 nomination total",
     "popularity": 0.25526,
@@ -121,6 +121,71 @@
         "released": "2024-11-08T04:00:00.000Z",
         "episode": 5,
         "description": "Desperate to avenge Boss, Taylor heads to Mexico to train but struggles to get back into the cage — until a fighting legend steps in to help."
+      },
+      {
+        "name": "Episode 1",
+        "season": 2,
+        "number": 1,
+        "firstAired": "2026-12-16T04:00:00.000Z",
+        "tvdb_id": 12136804,
+        "rating": "0",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/2/1/w780.jpg",
+        "id": "tt28288478:2:1",
+        "released": "2026-12-16T04:00:00.000Z",
+        "episode": 1
+      },
+      {
+        "name": "Episode 2",
+        "season": 2,
+        "number": 2,
+        "firstAired": "2026-12-16T04:00:00.000Z",
+        "tvdb_id": 12136805,
+        "rating": "0",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/2/2/w780.jpg",
+        "id": "tt28288478:2:2",
+        "released": "2026-12-16T04:00:00.000Z",
+        "episode": 2
+      },
+      {
+        "name": "Episode 3",
+        "season": 2,
+        "number": 3,
+        "firstAired": "2026-12-16T04:00:00.000Z",
+        "tvdb_id": 12136806,
+        "rating": "0",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/2/3/w780.jpg",
+        "id": "tt28288478:2:3",
+        "released": "2026-12-16T04:00:00.000Z",
+        "episode": 3
+      },
+      {
+        "name": "Episode 4",
+        "season": 2,
+        "number": 4,
+        "firstAired": "2026-12-16T04:00:00.000Z",
+        "tvdb_id": 12136807,
+        "rating": "0",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/2/4/w780.jpg",
+        "id": "tt28288478:2:4",
+        "released": "2026-12-16T04:00:00.000Z",
+        "episode": 4
+      },
+      {
+        "name": "Episode 5",
+        "season": 2,
+        "number": 5,
+        "firstAired": "2026-12-16T04:00:00.000Z",
+        "tvdb_id": 12136808,
+        "rating": "0",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28288478/2/5/w780.jpg",
+        "id": "tt28288478:2:5",
+        "released": "2026-12-16T04:00:00.000Z",
+        "episode": 5
       }
     ],
     "trailerStreams": [

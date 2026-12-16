@@ -217,9 +217,20 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt44632465/1/12/w780.jpg",
         "moviedb_id": 8235557
+      },
+      {
+        "id": "tt44632465:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2026-12-22T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt44632465/1/13/w780.jpg",
+        "moviedb_id": 8270672
       }
     ],
-    "imdbRating": "4.2",
+    "imdbRating": "4.3",
     "language": "Turkish",
     "country": "Turkey",
     "slug": "series/like-a-second-mother-44632465",
