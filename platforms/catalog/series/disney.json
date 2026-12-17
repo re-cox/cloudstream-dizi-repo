@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt44632465",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
+      "name": "Anne Yarısı",
+      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
+      "genres": [
+        "Dram",
+        "Pembe Dizi"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "4.3",
+      "posterShape": "poster"
+    },
+    {
       "id": "tmdb:301090",
       "type": "series",
       "name": "Konuşanlar",
@@ -12,20 +27,6 @@
       "genres": [
         "Komedi"
       ]
-    },
-    {
-      "id": "tt39333720",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "name": "Ömür Usta",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "5.3",
-      "posterShape": "poster"
     },
     {
       "id": "tt39222526",
@@ -40,6 +41,50 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "7.1",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39333720",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
+      "name": "Ömür Usta",
+      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7",
+      "posterShape": "poster"
+    },
+    {
+      "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
+      "imdbRating": "8.2",
+      "name": "Loki",
+      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+      "id": "tt9140554",
+      "genres": [
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ],
+      "releaseInfo": "2021",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Tracker",
+      "type": "series",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2024",
       "posterShape": "poster"
     },
     {
@@ -59,33 +104,18 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt44632465",
+      "id": "tt38781098",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
-      "name": "Anne Yarısı",
-      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
+      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+      "name": "Sekizinci Aile",
+      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
       "genres": [
-        "Dram",
-        "Pembe Dizi"
+        "Komedi",
+        "Dram"
       ],
-      "releaseInfo": "2026",
-      "imdbRating": "4.3",
-      "posterShape": "poster"
-    },
-    {
-      "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
-      "imdbRating": "8.2",
-      "name": "Loki",
-      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
-      "type": "series",
-      "background": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
-      "id": "tt9140554",
-      "genres": [
-        "Dram",
-        "Bilim Kurgu & Fantazi"
-      ],
-      "releaseInfo": "2021",
+      "releaseInfo": "2025",
+      "imdbRating": "5.5",
       "posterShape": "poster"
     },
     {
@@ -103,35 +133,6 @@
         "Aile"
       ],
       "releaseInfo": "2023",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38781098",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
-      "genres": [
-        "Komedi",
-        "Dram"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38048350",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/58QebCJChV8FWXOEucf7PWsHyVz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/njuKYfHtXdCcrHCqkPlrNTD4S5g.jpg",
-      "name": "Bize Bi'şey Olmaz",
-      "description": "Aktan ve Lal, hayatlarının beklenmedik bir döneminde, kontrol edemedikleri bir aşkla karşılaşır ve tüm zıtlıklarına rağmen birbirlerine karşı koyamazlar. Tutkulu aşkları; kırılganlıklar, bastırılmış duygular ve acılarla dolu, sarsıcı ve dönüştürücü bir iç yolculuğa dönüşür. Belki de kim olduğumuzu yalnızca aşk öğretebilir bize.",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
       "posterShape": "poster"
     }
   ]

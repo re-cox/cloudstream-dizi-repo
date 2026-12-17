@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "name": "Kafes",
+      "type": "series",
+      "description": "Profesyonellik hayalleri kuran genç bir dövüşçü, kendini göstermekte zorlanmaktadır. Ama kaderin bir cilvesiyle büyük bir fırsat ve acımasız bir rekabetle karşı karşıya kalır.",
+      "imdbRating": "6.5",
+      "poster": "https://image.tmdb.org/t/p/w500/71T2gSrWDgvxSRN7jMOzeLfG9LX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
+      "id": "tt28288478",
+      "genres": [
+        "Aksiyon & Macera",
+        "Dram"
+      ],
+      "releaseInfo": "2024",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38732131",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/5UCLCdz8CMTnrKrERAWUkhZhySQ.jpg",
@@ -32,21 +47,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Kafes",
-      "type": "series",
-      "description": "Profesyonellik hayalleri kuran genç bir dövüşçü, kendini göstermekte zorlanmaktadır. Ama kaderin bir cilvesiyle büyük bir fırsat ve acımasız bir rekabetle karşı karşıya kalır.",
-      "imdbRating": "6.5",
-      "poster": "https://image.tmdb.org/t/p/w500/71T2gSrWDgvxSRN7jMOzeLfG9LX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-      "id": "tt28288478",
-      "genres": [
-        "Aksiyon & Macera",
-        "Dram"
-      ],
-      "releaseInfo": "2024",
-      "posterShape": "poster"
-    },
-    {
       "description": "Patrick Jane isimli bir medyum, sirkte çalışan ve gözlem güçlerini kullanarak insanlar hakkında birtakım fikirler edinip bu fikirleri onlara medyum gibi satan biridir. Bir gün bu özelliği sebebiyle televizyona çıkar ve kendine Red John isimli bir düşman edinir. Red John Jane’in kızını ve eşini öldürünce ortada kalan ve bu ölümlerin sebebinin kendisi olduğunu düşünen Jane, en sonunda FBI’a başvurarak Red John’ın peşine düşmek ister. Her ne kadar ilk başlarda bu isteği geri çevrilse de FBI’ın çözemediği birtakım davaları çözen Jane, bu özel ekibe danışman olarak işe alınır.",
       "imdbRating": "8.2",
       "name": "The Mentalist",
@@ -63,22 +63,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt2531336",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
-      "name": "Lupin",
-      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
-      "posterShape": "poster"
-    },
-    {
       "name": "From",
       "type": "series",
       "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
@@ -92,6 +76,22 @@
         "Bilim Kurgu & Fantazi"
       ],
       "releaseInfo": "2022",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2531336",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "name": "Lupin",
+      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
       "posterShape": "poster"
     },
     {

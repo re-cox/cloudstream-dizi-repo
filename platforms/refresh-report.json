@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:12:41.592849+00:00",
+  "updatedAt": "2026-12-17T06:05:00.077314+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -8,12 +8,12 @@
       "excluded": [],
       "unresolved": [
         {
-          "title": "Tyson Fury vs. Anthony Joshua",
-          "reason": "ambiguous or unmatched title: Tyson Fury vs. Anthony Joshua"
+          "title": "Sword Art Online",
+          "reason": "ambiguous or unmatched title: Sword Art Online"
         },
         {
-          "title": "WWE Raw: John Cena Classic",
-          "reason": "ambiguous or unmatched title: WWE Raw: John Cena Classic"
+          "title": "Tyson Fury vs. Anthony Joshua",
+          "reason": "ambiguous or unmatched title: Tyson Fury vs. Anthony Joshua"
         }
       ],
       "status": "updated"

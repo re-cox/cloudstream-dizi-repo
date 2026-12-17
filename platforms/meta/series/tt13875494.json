@@ -24,10 +24,10 @@
     "year": "2024–",
     "moviedb_id": 211288,
     "popularities": {
-      "moviedb": 89.7535,
-      "stremio": 2.9917833333333332,
+      "moviedb": 215.3049,
+      "stremio": 7.17683,
       "stremio_lib": 0,
-      "trakt": 1634
+      "trakt": 848
     },
     "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
     "trailers": [
@@ -43,7 +43,7 @@
     "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt13875494/img",
     "awards": "4 wins & 7 nominations total",
-    "popularity": 2.9917833333333332,
+    "popularity": 7.17683,
     "id": "tt13875494",
     "genres": [
       "Dram",
@@ -954,11 +954,12 @@
         "firstAired": "2027-01-18T05:00:00.000Z",
         "tvdb_id": 12072304,
         "rating": "0",
-        "overview": "",
+        "overview": "When Randy suddenly disappears, Colter enlists Billie’s help to search for his friend. Also, Colter and Jenna continue to explore their relationship.",
         "thumbnail": "https://episodes.metahub.space/tt13875494/4/10/w780.jpg",
         "id": "tt13875494:4:10",
         "released": "2027-01-18T05:00:00.000Z",
-        "episode": 10
+        "episode": 10,
+        "description": "When Randy suddenly disappears, Colter enlists Billie’s help to search for his friend. Also, Colter and Jenna continue to explore their relationship."
       }
     ],
     "trailerStreams": [
