@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "id": "tt39973316",
+    "imdb_id": "tt39973316",
+    "type": "series",
+    "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt39973316/img",
+    "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+    "moviedb_id": 320759,
+    "name": "Sonra Gözler Görür",
+    "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
+    "genres": [
+      "Dram",
+      "Suç"
+    ],
+    "releaseInfo": "2026",
+    "status": "Continuing",
+    "trailers": [],
+    "cast": [
+      "Şevval Sam",
+      "Okan Yalabık",
+      "Fırat Çelik"
+    ],
+    "credits_cast": [
+      {
+        "character": "Ezgi Sezgin",
+        "name": "Şevval Sam",
+        "profile_path": "/vIvqB62VSsDCOKEPcWX1tPdQzrE.jpg",
+        "id": 238632
+      },
+      {
+        "character": "Orhan is the commissioner in charge of the investigation.",
+        "name": "Okan Yalabık",
+        "profile_path": "/xWbbpbln5lL2nlaPKDzGrxWe10E.jpg",
+        "id": 121426
+      },
+      {
+        "character": "Cüneyt is Ezgi's childhood friend.",
+        "name": "Fırat Çelik",
+        "profile_path": "/kJIQ4qHplXO11bt804poR0xiush.jpg",
+        "id": 588715
+      },
+      {
+        "character": "",
+        "name": "Cem Yiğit Üzümoğlu",
+        "profile_path": "/4H7RLNCxOwphJI6VnEjYk737kVB.jpg",
+        "id": 1829151
+      },
+      {
+        "character": "",
+        "name": "Mert Fırat",
+        "profile_path": "/kjQdD8sgyjrxlkdNFirScxx2AEb.jpg",
+        "id": 238939
+      },
+      {
+        "character": "",
+        "name": "Uğur Aslan",
+        "profile_path": "/kcTO3E60pdG2ofCkfPkI809IebE.jpg",
+        "id": 1963917
+      },
+      {
+        "character": "",
+        "name": "Serkan Keskin",
+        "profile_path": "/6MD4LYPsKHpZ3riLcINpax93CNK.jpg",
+        "id": 72154
+      },
+      {
+        "character": "",
+        "name": "Başak Daşman",
+        "profile_path": "/mWru4nFlliSWyS4o2bm8uDWu6Sp.jpg",
+        "id": 1212597
+      },
+      {
+        "character": "Yavuz",
+        "name": "Baran Andıç",
+        "profile_path": "/xpXbDm8uE1nK5MWRQTAfqM1A9ip.jpg",
+        "id": 4376384
+      }
+    ],
+    "credits_crew": [],
+    "director": [],
+    "videos": [
+      {
+        "id": "tt39973316:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2026-12-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/1/w780.jpg",
+        "moviedb_id": 7190424
+      },
+      {
+        "id": "tt39973316:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2026-12-17T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/2/w780.jpg",
+        "moviedb_id": 8218415
+      },
+      {
+        "id": "tt39973316:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2026-12-17T00:00:02.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/3/w780.jpg",
+        "moviedb_id": 8218417
+      },
+      {
+        "id": "tt39973316:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2026-12-17T00:00:03.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/4/w780.jpg",
+        "moviedb_id": 8218418
+      },
+      {
+        "id": "tt39973316:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2026-12-17T00:00:04.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/5/w780.jpg",
+        "moviedb_id": 8218419
+      },
+      {
+        "id": "tt39973316:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2026-12-17T00:00:05.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/6/w780.jpg",
+        "moviedb_id": 8218420
+      },
+      {
+        "id": "tt39973316:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2026-12-17T00:00:06.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/7/w780.jpg",
+        "moviedb_id": 8218421
+      },
+      {
+        "id": "tt39973316:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2026-12-17T00:00:07.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39973316/1/8/w780.jpg",
+        "moviedb_id": 8218423
+      }
+    ],
+    "country": "Turkey",
+    "slug": "series/hide-and-see-39973316",
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster",
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ]
+  }
+}

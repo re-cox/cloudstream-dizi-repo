@@ -25,10 +25,10 @@
     "year": "2023–",
     "moviedb_id": 103540,
     "popularities": {
-      "moviedb": 91.817,
+      "moviedb": 81.5063,
       "stremio": 3.0605666666666664,
       "stremio_lib": 0,
-      "trakt": 1983
+      "trakt": 1961
     },
     "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
     "runtime": "41 min",

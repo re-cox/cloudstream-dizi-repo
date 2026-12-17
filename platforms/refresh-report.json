@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-17T06:05:00.077314+00:00",
+  "updatedAt": "2026-12-17T13:24:36.254084+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 8,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "Sword Art Online",
-          "reason": "ambiguous or unmatched title: Sword Art Online"
-        },
-        {
-          "title": "Tyson Fury vs. Anthony Joshua",
-          "reason": "ambiguous or unmatched title: Tyson Fury vs. Anthony Joshua"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "disney": {

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "imdb_id": "tt38884617",
+    "name": "Tatlı Bir Şeyler",
+    "popularities": {
+      "trakt": 189,
+      "moviedb": 2.915
+    },
+    "type": "movie",
+    "cast": [
+      "Kai N. Ture",
+      "Steven Rho",
+      "Taraji P. Henson"
+    ],
+    "country": "United States",
+    "description": "Hayalindeki pastaneyi açmak için her şeyi göze alan Şikagolu bir kadın, bu cesur adımın karşılığını beklenmedik bir karşılaşmayla alır. Lenore Lindsey'nin yaşamından esinlendi.",
+    "director": [
+      "Tasha Smith"
+    ],
+    "genre": [
+      "Drama"
+    ],
+    "imdbRating": "",
+    "released": null,
+    "slug": "movie/tis-so-sweet-38884617",
+    "writer": [
+      "Randy Brown",
+      "Lenore Lindsey"
+    ],
+    "year": "2026",
+    "moviedb_id": 1559982,
+    "poster": "https://image.tmdb.org/t/p/w500/wmnAumKktoW0GFrM1P0ZEWF0OXZ.jpg",
+    "trailers": [
+      {
+        "source": "tLdpJLVaVRQ",
+        "type": "Trailer"
+      }
+    ],
+    "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+    "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+    "id": "tt38884617",
+    "genres": [
+      "Dram"
+    ],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "'Tis So Sweet",
+        "ytId": "tLdpJLVaVRQ"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38884617",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

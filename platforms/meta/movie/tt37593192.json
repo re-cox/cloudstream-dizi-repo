@@ -3,8 +3,8 @@
     "imdb_id": "tt37593192",
     "name": "Hayatımın En Kötü Günü",
     "popularities": {
-      "trakt": 1133,
-      "moviedb": 8.4007,
+      "trakt": 705,
+      "moviedb": 191.029,
       "stremio": 0.28002333333333335,
       "stremio_lib": 0
     },
@@ -30,8 +30,8 @@
     ],
     "year": "2026",
     "moviedb_id": 1515392,
-    "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-    "runtime": "100 min",
+    "poster": "https://image.tmdb.org/t/p/w500/1dZ6tVBmhobjGL9DcDQvnbN0Nyq.jpg",
+    "runtime": "103 min",
     "trailers": [
       {
         "source": "zHSYXDLH4io",
@@ -40,7 +40,7 @@
     ],
     "popularity": 0.28002333333333335,
     "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-    "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
     "id": "tt37593192",
     "genres": [
       "Komedi"
