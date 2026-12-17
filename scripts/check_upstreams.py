@@ -6,8 +6,8 @@ import urllib.request
 from pathlib import Path
 
 
-def main():
-    root = Path(__file__).resolve().parents[1]
+def main(root=None):
+    root = Path(root) if root is not None else Path(__file__).resolve().parents[1]
     config = json.loads((root / 'upstreams.json').read_text(encoding='utf-8'))
     results = []
     for source in config['sources']:
@@ -31,10 +31,16 @@ def main():
     (root / 'upstream-report.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     summary = '\n'.join('- ' + r['repository'] + ': ' + r['status'] + (' — [compare](' + r['compareUrl'] + ')' if 'compareUrl' in r else '') for r in results)
     print(summary)
+    for result in results:
+        if result['status'] == 'review_required':
+            print('::warning title=Upstream review required::' + result['repository'] +
+                  ' has unreviewed commits. See the report and job summary; local providers were not changed.')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as file:
             file.write('## Upstream source changes\n' + summary + '\n')
-    return 1 if any(r['status'] != 'unchanged' for r in results) else 0
+    # New upstream commits are an actionable review notice, not a broken run.
+    # Keep network/API failures red instead of hiding an unsuccessful check.
+    return 1 if any(r['status'] == 'check_failed' for r in results) else 0
 
 
 if __name__ == '__main__':

@@ -25,6 +25,12 @@ were reviewed against the original pin. The comparison changed only InatBox,
 RecTV and NeoTeshis files; none of the imported modules changed. `reviewedCommit`
 records that review separately from `pinnedCommit`, which remains the original
 source attribution. Future checks compare against the reviewed head and still
-fail for new unreviewed commits or request errors.
+report new unreviewed commits without altering the attribution pin.
+
+Since 17 December 2026, new commits produce an Actions warning, JSON report and
+job summary rather than a failed run. Network/API failures still fail the check.
+The changes through `efd31bdba4aeb730db8abeb0d4a9d86a32cd466a` include Dizilla,
+HDFilmCehennemi and SelcukFlix updates; they remain pending adaptation/validation.
+`reviewedCommit` has not been advanced and no provider update is claimed here.
 
 BelgeselX and DiziKorea were added on 29 November 2026 with the same pinned upstream commit. Local changes add shared domain resolution, ad filtering, current FirePlayer query-hash handling, and exact BelgeselX episode selection in the standalone Nuvio implementation.
