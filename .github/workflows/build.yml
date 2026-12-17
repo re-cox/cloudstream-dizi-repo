@@ -36,7 +36,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Build plugins and generate plugins.json
-        run: gradle make makePluginsJson :Dizilla:testDebugUnitTest
+        run: gradle make makePluginsJson :Dizilla:testDebugUnitTest --max-workers=2
 
       - name: Collect build artifacts
         run: |

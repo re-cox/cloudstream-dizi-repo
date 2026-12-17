@@ -6,6 +6,8 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
 buildscript {
     repositories {
         google()
+        // Google's Maven Central cache reduces direct Central traffic on shared CI runners.
+        maven("https://maven-central.storage-download.googleapis.com/maven2/")
         mavenCentral()
         maven("https://jitpack.io")
     }
@@ -20,6 +22,7 @@ buildscript {
 allprojects {
     repositories {
         google()
+        maven("https://maven-central.storage-download.googleapis.com/maven2/")
         mavenCentral()
         maven("https://jitpack.io")
     }
