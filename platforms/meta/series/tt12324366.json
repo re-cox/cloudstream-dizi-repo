@@ -26,9 +26,9 @@
     "moviedb_id": 103540,
     "popularities": {
       "moviedb": 81.5063,
-      "stremio": 3.0605666666666664,
+      "stremio": 2.7168766666666664,
       "stremio_lib": 0,
-      "trakt": 1961
+      "trakt": 1819
     },
     "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
     "runtime": "41 min",
@@ -48,7 +48,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 3.0605666666666664,
+    "popularity": 2.7168766666666664,
     "id": "tt12324366",
     "genres": [
       "Aksiyon & Macera",

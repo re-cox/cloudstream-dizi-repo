@@ -3,9 +3,9 @@
     "imdb_id": "tt11691774",
     "name": "Only Murders in the Building",
     "popularities": {
-      "trakt": 4352,
+      "trakt": 3967,
       "moviedb": 209.881,
-      "stremio": 4.51318,
+      "stremio": 6.996033333333333,
       "stremio_lib": 0
     },
     "type": "series",
@@ -48,7 +48,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 4.51318,
+    "popularity": 6.996033333333333,
     "id": "tt11691774",
     "genres": [
       "Komedi",

@@ -5,7 +5,7 @@
     "popularities": {
       "trakt": 6,
       "moviedb": 27.486,
-      "stremio": 0.25526,
+      "stremio": 0.9162,
       "stremio_lib": 0
     },
     "type": "series",
@@ -44,7 +44,7 @@
     "background": "https://image.tmdb.org/t/p/w1280/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt28288478/img",
     "awards": "1 nomination total",
-    "popularity": 0.25526,
+    "popularity": 0.9162,
     "id": "tt28288478",
     "genres": [
       "Aksiyon & Macera",

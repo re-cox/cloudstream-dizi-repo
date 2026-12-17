@@ -25,9 +25,9 @@
     "moviedb_id": 211288,
     "popularities": {
       "moviedb": 117.4171,
-      "stremio": 7.17683,
+      "stremio": 3.9139033333333333,
       "stremio_lib": 0,
-      "trakt": 854
+      "trakt": 805
     },
     "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
     "trailers": [
@@ -43,7 +43,7 @@
     "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt13875494/img",
     "awards": "4 wins & 7 nominations total",
-    "popularity": 7.17683,
+    "popularity": 3.9139033333333333,
     "id": "tt13875494",
     "genres": [
       "Dram",
