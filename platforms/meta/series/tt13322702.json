@@ -1,0 +1,412 @@
+{
+  "meta": {
+    "id": "tt13322702",
+    "imdb_id": "tt13322702",
+    "type": "series",
+    "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt13322702/img",
+    "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
+    "moviedb_id": 115464,
+    "name": "Son Yaz",
+    "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
+    "genres": [
+      "Dram",
+      "Suç"
+    ],
+    "releaseInfo": "2021",
+    "status": "Ended",
+    "runtime": "120 min",
+    "trailers": [],
+    "cast": [
+      "Ali Atay",
+      "Alperen Duymaz",
+      "Yaprak Medine"
+    ],
+    "credits_cast": [
+      {
+        "character": "Savcı Selim Kara",
+        "name": "Ali Atay",
+        "profile_path": "/5PX3x6onCJpO1iJdZXhbhUV7iON.jpg",
+        "id": 1457752
+      },
+      {
+        "character": "Akgün Gökalp Taşkın",
+        "name": "Alperen Duymaz",
+        "profile_path": "/ipjCVnBGIA7vPOmo5kKP8P71Lzf.jpg",
+        "id": 1584432
+      },
+      {
+        "character": "Cemre Sancaktar",
+        "name": "Yaprak Medine",
+        "profile_path": "/gAJTIWADWfzAJGkmsvbPknGoJMd.jpg",
+        "id": 2755807
+      },
+      {
+        "character": "Av. Yağmur Kara",
+        "name": "Hafsanur Sancaktutan",
+        "profile_path": "/mRHbICuYd0rg3lpgrTIWgYP0a38.jpg",
+        "id": 2406828
+      },
+      {
+        "character": "Sare Akay",
+        "name": "Birce Akalay",
+        "profile_path": "/nCT33wbP9uRyS8m5nBLfmmz0CI4.jpg",
+        "id": 107905
+      },
+      {
+        "character": "Selçuk Taşkın",
+        "name": "Arif Pişkin",
+        "profile_path": "/wN7TD03IsMbYDvfDkZsw6URvjmB.jpg",
+        "id": 1888414
+      },
+      {
+        "character": "Kıymet Sancaktar",
+        "name": "Zuhal Gencer",
+        "profile_path": "/6SXuFBDbLEXI9JVTCQxlmmyXcbg.jpg",
+        "id": 150267
+      },
+      {
+        "character": "Soner Sancaktar",
+        "name": "Halil Babür",
+        "profile_path": "/izehDyWo6MGniPFeOx2gBTMI38k.jpg",
+        "id": 1258835
+      },
+      {
+        "character": "Naz Yaman Sancaktar",
+        "name": "Yasemin Yazıcı",
+        "profile_path": "/xe6wdeqpwYR03oskkI3aAG6X8ip.jpg",
+        "id": 3486296
+      },
+      {
+        "character": "Emel Yıldız Yaman",
+        "name": "Sezer Avcı",
+        "profile_path": "/9Y46IdDzvd4Rqeqae5vEL1fhqxg.jpg",
+        "id": 2133233
+      }
+    ],
+    "credits_crew": [
+      {
+        "department": "Production",
+        "job": "Producer",
+        "name": "Saner Ayar",
+        "profile_path": null,
+        "id": 3046738
+      },
+      {
+        "department": "Directing",
+        "job": "Director",
+        "name": "Burak Arlıel",
+        "profile_path": null,
+        "id": 1935657
+      }
+    ],
+    "director": [
+      "Burak Arlıel"
+    ],
+    "videos": [
+      {
+        "id": "tt13322702:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2021-01-01T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/1/w780.jpg",
+        "moviedb_id": 2596691
+      },
+      {
+        "id": "tt13322702:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2021-01-08T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/2/w780.jpg",
+        "moviedb_id": 2620970
+      },
+      {
+        "id": "tt13322702:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2021-01-15T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/3/w780.jpg",
+        "moviedb_id": 2640957
+      },
+      {
+        "id": "tt13322702:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2021-01-22T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/4/w780.jpg",
+        "moviedb_id": 2671486
+      },
+      {
+        "id": "tt13322702:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2021-01-29T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/5/w780.jpg",
+        "moviedb_id": 2696799
+      },
+      {
+        "id": "tt13322702:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2021-02-05T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/6/w780.jpg",
+        "moviedb_id": 2709096
+      },
+      {
+        "id": "tt13322702:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2021-02-12T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/7/w780.jpg",
+        "moviedb_id": 2725449
+      },
+      {
+        "id": "tt13322702:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2021-02-19T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/8/w780.jpg",
+        "moviedb_id": 2741432
+      },
+      {
+        "id": "tt13322702:1:9",
+        "title": "Episode 9",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2021-02-26T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/9/w780.jpg",
+        "moviedb_id": 2760597
+      },
+      {
+        "id": "tt13322702:1:10",
+        "title": "Episode 10",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2021-03-05T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/10/w780.jpg",
+        "moviedb_id": 2775223
+      },
+      {
+        "id": "tt13322702:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2021-03-12T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/11/w780.jpg",
+        "moviedb_id": 2793168
+      },
+      {
+        "id": "tt13322702:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2021-03-19T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/12/w780.jpg",
+        "moviedb_id": 2808127
+      },
+      {
+        "id": "tt13322702:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2021-03-26T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/13/w780.jpg",
+        "moviedb_id": 2830199
+      },
+      {
+        "id": "tt13322702:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14,
+        "number": 14,
+        "released": "2021-04-02T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/14/w780.jpg",
+        "moviedb_id": 2846902
+      },
+      {
+        "id": "tt13322702:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2021-04-09T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/15/w780.jpg",
+        "moviedb_id": 2862207
+      },
+      {
+        "id": "tt13322702:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16,
+        "number": 16,
+        "released": "2021-04-16T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/16/w780.jpg",
+        "moviedb_id": 2886199
+      },
+      {
+        "id": "tt13322702:1:17",
+        "title": "Episode 17",
+        "season": 1,
+        "episode": 17,
+        "number": 17,
+        "released": "2021-04-23T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/17/w780.jpg",
+        "moviedb_id": 2934182
+      },
+      {
+        "id": "tt13322702:1:18",
+        "title": "Episode 18",
+        "season": 1,
+        "episode": 18,
+        "number": 18,
+        "released": "2021-05-14T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/18/w780.jpg",
+        "moviedb_id": 2934183
+      },
+      {
+        "id": "tt13322702:1:19",
+        "title": "Episode 19",
+        "season": 1,
+        "episode": 19,
+        "number": 19,
+        "released": "2021-05-21T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/19/w780.jpg",
+        "moviedb_id": 2999944
+      },
+      {
+        "id": "tt13322702:1:20",
+        "title": "Episode 20",
+        "season": 1,
+        "episode": 20,
+        "number": 20,
+        "released": "2021-05-28T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/20/w780.jpg",
+        "moviedb_id": 3010048
+      },
+      {
+        "id": "tt13322702:1:21",
+        "title": "Episode 21",
+        "season": 1,
+        "episode": 21,
+        "number": 21,
+        "released": "2021-06-04T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/1/21/w780.jpg",
+        "moviedb_id": 3010049
+      },
+      {
+        "id": "tt13322702:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "number": 1,
+        "released": "2021-09-15T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/2/1/w780.jpg",
+        "moviedb_id": 4404480
+      },
+      {
+        "id": "tt13322702:2:2",
+        "title": "Episode 2",
+        "season": 2,
+        "episode": 2,
+        "number": 2,
+        "released": "2021-09-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/2/2/w780.jpg",
+        "moviedb_id": 4404482
+      },
+      {
+        "id": "tt13322702:2:3",
+        "title": "Episode 3",
+        "season": 2,
+        "episode": 3,
+        "number": 3,
+        "released": "2021-10-02T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/2/3/w780.jpg",
+        "moviedb_id": 4404483
+      },
+      {
+        "id": "tt13322702:2:4",
+        "title": "Episode 4",
+        "season": 2,
+        "episode": 4,
+        "number": 4,
+        "released": "2021-10-09T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/2/4/w780.jpg",
+        "moviedb_id": 4404485
+      },
+      {
+        "id": "tt13322702:2:5",
+        "title": "Episode 5",
+        "season": 2,
+        "episode": 5,
+        "number": 5,
+        "released": "2021-10-16T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt13322702/2/5/w780.jpg",
+        "moviedb_id": 4404486
+      }
+    ],
+    "imdbRating": "8.0",
+    "language": "Turkish",
+    "country": "Turkey",
+    "awards": "7 nominations",
+    "slug": "series/last-summer-13322702",
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster",
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.disneyplus.com/tr-tr"
+      }
+    ]
+  }
+}

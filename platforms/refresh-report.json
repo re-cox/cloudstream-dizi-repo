@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-17T22:13:59.742487+00:00",
+  "updatedAt": "2026-12-18T05:35:42.118440+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 8,
+      "published": 9,
       "excluded": [],
       "unresolved": [
         {
           "title": "Sword Art Online",
           "reason": "ambiguous or unmatched title: Sword Art Online"
-        },
-        {
-          "title": "Tyson Fury vs. Anthony Joshua",
-          "reason": "ambiguous or unmatched title: Tyson Fury vs. Anthony Joshua"
         }
       ],
       "status": "updated"
@@ -21,14 +17,9 @@
     "disney": {
       "source": "https://www.disneyplus.com/tr-tr",
       "sourceCount": 10,
-      "published": 9,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "VisionQuest",
-          "reason": "ambiguous or unmatched title: VisionQuest"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "exxen": {

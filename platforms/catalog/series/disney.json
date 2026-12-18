@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt39222526",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
+      "name": "Yeraltı",
+      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
+      "genres": [
+        "Dram",
+        "Aksiyon & Macera"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44632465",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
@@ -29,18 +44,18 @@
       ]
     },
     {
-      "id": "tt39222526",
+      "id": "tt13322702",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
-      "name": "Yeraltı",
-      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
+      "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
+      "name": "Son Yaz",
+      "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
       "genres": [
         "Dram",
-        "Aksiyon & Macera"
+        "Suç"
       ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
       "posterShape": "poster"
     },
     {
@@ -73,18 +88,32 @@
       "posterShape": "poster"
     },
     {
-      "name": "Tracker",
+      "name": "VisionQuest",
       "type": "series",
-      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
-      "imdbRating": "7.2",
-      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "id": "tt13875494",
+      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
+      "imdbRating": "7.8",
+      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "id": "tt23112594",
       "genres": [
-        "Dram",
-        "Suç"
+        "Bilim Kurgu & Fantazi",
+        "Dram"
       ],
-      "releaseInfo": "2024",
+      "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38048350",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/58QebCJChV8FWXOEucf7PWsHyVz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/njuKYfHtXdCcrHCqkPlrNTD4S5g.jpg",
+      "name": "Bize Bi'şey Olmaz",
+      "description": "Aktan ve Lal, hayatlarının beklenmedik bir döneminde, kontrol edemedikleri bir aşkla karşılaşır ve tüm zıtlıklarına rağmen birbirlerine karşı koyamazlar. Tutkulu aşkları; kırılganlıklar, bastırılmış duygular ve acılarla dolu, sarsıcı ve dönüştürücü bir iç yolculuğa dönüşür. Belki de kim olduğumuzu yalnızca aşk öğretebilir bize.",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
       "posterShape": "poster"
     },
     {
@@ -116,23 +145,6 @@
       ],
       "releaseInfo": "2025",
       "imdbRating": "5.5",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Percy Jackson and The Olympians",
-      "type": "series",
-      "description": "Percy Jackson tehlikeli bir maceraya atılır. Zeus'un İlk Şimşeğini geri getirmek ve topyekûn bir savaşı engellemek için Amerika'yı boydan boya kat etmesi, bu esnada da peşindeki canavarlardan kurtulması ve kurnazlığıyla tanrıları alt etmesi gerekmektedir. Görev arkadaşları Annabeth ve Kıvırcık'ın da yardımıyla Percy'nin yolculuğu onu, aradığı cevaplara yaklaştıracaktır: Kendini yabancı hissettiği bir dünyaya nasıl uyum sağlayacağına ve aslen kim olduğunun cevabını bulmaya.",
-      "imdbRating": "7.0",
-      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "id": "tt12324366",
-      "genres": [
-        "Aksiyon & Macera",
-        "Bilim Kurgu & Fantazi",
-        "Dram",
-        "Aile"
-      ],
-      "releaseInfo": "2023",
       "posterShape": "poster"
     }
   ]
