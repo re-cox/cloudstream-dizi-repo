@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T05:14:00Z",
+  "updatedAt": "2026-12-19T04:32:45Z",
   "sites": {
     "DiziPal": {
-      "currentUrl": "https://dizipal2167.com",
-      "nextUrl": "https://dizipal2168.com",
+      "currentUrl": "https://dizipal2168.com",
+      "nextUrl": "https://dizipal2169.com",
       "strategy": "sequential_and_announcement",
       "prefix": "https://dizipal",
       "suffix": ".com",
-      "currentNumber": 2167,
+      "currentNumber": 2168,
       "maxProbe": 15,
       "announcementRegex": "Sonraki\\s+adresimiz\\s+(?:https?://)?([a-zA-Z0-9.-]+\\.[a-zA-Z]{2,})",
       "healthCheckText": "dizipal",
@@ -17,9 +17,9 @@
       ],
       "templateId": "public-html-arama",
       "sourceType": "verified_probe",
-      "sourceUrl": "https://dizipal2167.com",
-      "previousUrl": "https://dizipal2166.com",
-      "verifiedAt": "2026-12-17T05:13:35Z"
+      "sourceUrl": "https://dizipal2168.com",
+      "previousUrl": "https://dizipal2167.com",
+      "verifiedAt": "2026-12-19T04:32:20Z"
     },
     "HDFilmCehennemi": {
       "currentUrl": "https://www.hdfilmcehennemi.nl",
