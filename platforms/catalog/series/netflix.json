@@ -32,22 +32,6 @@
       "posterShape": "poster"
     },
     {
-      "description": "Patrick Jane isimli bir medyum, sirkte çalışan ve gözlem güçlerini kullanarak insanlar hakkında birtakım fikirler edinip bu fikirleri onlara medyum gibi satan biridir. Bir gün bu özelliği sebebiyle televizyona çıkar ve kendine Red John isimli bir düşman edinir. Red John Jane’in kızını ve eşini öldürünce ortada kalan ve bu ölümlerin sebebinin kendisi olduğunu düşünen Jane, en sonunda FBI’a başvurarak Red John’ın peşine düşmek ister. Her ne kadar ilk başlarda bu isteği geri çevrilse de FBI’ın çözemediği birtakım davaları çözen Jane, bu özel ekibe danışman olarak işe alınır.",
-      "imdbRating": "8.2",
-      "name": "The Mentalist",
-      "poster": "https://image.tmdb.org/t/p/w500/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
-      "type": "series",
-      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
-      "id": "tt1196946",
-      "genres": [
-        "Suç",
-        "Dram",
-        "Gizem"
-      ],
-      "releaseInfo": "2008",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt39973316",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
@@ -60,22 +44,6 @@
         "Suç"
       ],
       "releaseInfo": "2026",
-      "posterShape": "poster"
-    },
-    {
-      "name": "From",
-      "type": "series",
-      "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
-      "imdbRating": "7.7",
-      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "id": "tt9813792",
-      "genres": [
-        "Gizem",
-        "Dram",
-        "Bilim Kurgu & Fantazi"
-      ],
-      "releaseInfo": "2022",
       "posterShape": "poster"
     },
     {
@@ -92,23 +60,6 @@
       ],
       "releaseInfo": "2021",
       "imdbRating": "7.5",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Ray Gunn",
-      "type": "movie",
-      "description": "Retro fütüristik şehir Metropia'da özel dedektif Raymond Gunn, kendini uzaylılar, cinayet ve Venus Nova adlı bir multimedya yıldızıyla ilgili bir vakanın içinde bulur.",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
-      "id": "tt18270542",
-      "genres": [
-        "Animasyon",
-        "Bilim-Kurgu",
-        "Suç",
-        "Gizem"
-      ],
-      "releaseInfo": "2026",
       "posterShape": "poster"
     },
     {
@@ -142,18 +93,33 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt34691876",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/4yfVzVduVckj2D5oYqnjIQnVJn7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sVhKy9fL7a8lfmIUH2UklpzkLYQ.jpg",
-      "name": "Gupi",
-      "description": "Taşındığı yeni apartmanda maceralara atılıp komşularıyla yeni dostluklar kuran Gupi, hem neşe hem de kaos saçmayı başaran afacan bir kızdır.",
+      "name": "Hayatımın En Kötü Günü",
+      "type": "movie",
+      "description": "Cameron Diaz'ın başrolde olduğu bu komedide kızına verdiği küçük bir sözü tutmak için mücadele eden bekâr anne Joy, hayatının en kötü ve en çılgın günlerinden birini geçiriyor.",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/1dZ6tVBmhobjGL9DcDQvnbN0Nyq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "id": "tt37593192",
       "genres": [
-        "Çocuklar",
-        "Animasyon"
+        "Komedi"
       ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.6",
+      "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Başkaları Adına",
+      "type": "movie",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/4g77pG5VsQzcWW660Q9ayFwUNCf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "id": "tt38973703",
+      "genres": [
+        "Gizem",
+        "Gerilim",
+        "Suç"
+      ],
+      "releaseInfo": "2026",
+      "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
       "posterShape": "poster"
     }
   ]

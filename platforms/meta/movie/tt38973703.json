@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "imdb_id": "tt38973703",
+    "name": "Başkaları Adına",
+    "popularities": {
+      "trakt": 916,
+      "moviedb": 160.3378,
+      "stremio": 5.344593333333333,
+      "stremio_lib": 0
+    },
+    "type": "movie",
+    "cast": [
+      "Josep Maria Alejandre",
+      "Mario Casas",
+      "Eduard Fernández"
+    ],
+    "country": "Spain",
+    "director": [
+      "Oriol Paulo"
+    ],
+    "genre": [
+      "Thriller"
+    ],
+    "imdbRating": "",
+    "released": null,
+    "slug": "movie/en-nombre-de-otro-38973703",
+    "year": "2026",
+    "moviedb_id": 1623160,
+    "poster": "https://image.tmdb.org/t/p/w500/4g77pG5VsQzcWW660Q9ayFwUNCf.jpg",
+    "runtime": "126 min",
+    "trailers": [
+      {
+        "source": "drVqSxPSa6w",
+        "type": "Trailer"
+      }
+    ],
+    "writer": [],
+    "popularity": 5.344593333333333,
+    "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+    "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "id": "tt38973703",
+    "genres": [
+      "Gizem",
+      "Gerilim",
+      "Suç"
+    ],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "En nombre de otro",
+        "ytId": "drVqSxPSa6w"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38973703",
+      "hasScheduledVideos": false
+    },
+    "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
+    "posterShape": "poster"
+  }
+}
