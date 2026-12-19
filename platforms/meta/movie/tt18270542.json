@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "imdb_id": "tt18270542",
+    "name": "Ray Gunn",
+    "type": "movie",
+    "country": "United States, Spain",
+    "description": "Retro fütüristik şehir Metropia'da özel dedektif Raymond Gunn, kendini uzaylılar, cinayet ve Venus Nova adlı bir multimedya yıldızıyla ilgili bir vakanın içinde bulur.",
+    "director": [
+      "Brad Bird"
+    ],
+    "genre": [
+      "Animation",
+      "Family",
+      "Sci-Fi"
+    ],
+    "imdbRating": "",
+    "released": null,
+    "slug": "movie/ray-gunn-18270542",
+    "writer": [
+      "Brad Bird",
+      "Matthew Robbins"
+    ],
+    "year": "2026",
+    "moviedb_id": 940009,
+    "popularities": {
+      "moviedb": 19.2637,
+      "stremio": 0.6421233333333334,
+      "stremio_lib": 0,
+      "trakt": 536
+    },
+    "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "runtime": "120 min",
+    "trailers": [
+      {
+        "source": "oAmCTknTA6I",
+        "type": "Trailer"
+      },
+      {
+        "source": "VL-xjzQFWsY",
+        "type": "Trailer"
+      }
+    ],
+    "cast": [],
+    "popularity": 0.6421233333333334,
+    "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+    "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "id": "tt18270542",
+    "genres": [
+      "Animasyon",
+      "Bilim-Kurgu",
+      "Suç",
+      "Gizem"
+    ],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "Ray Gunn",
+        "ytId": "oAmCTknTA6I"
+      },
+      {
+        "title": "Ray Gunn",
+        "ytId": "VL-xjzQFWsY"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt18270542",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

@@ -1,37 +1,12 @@
 {
-  "updatedAt": "2026-12-18T22:09:08.053501+00:00",
+  "updatedAt": "2026-12-19T05:26:13.555292+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 4,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "Organize İşler",
-          "reason": "ambiguous or unmatched title: Organize İşler"
-        },
-        {
-          "title": "The Mentalist",
-          "reason": "ambiguous or unmatched title: The Mentalist"
-        },
-        {
-          "title": "Sword Art Online",
-          "reason": "ambiguous or unmatched title: Sword Art Online"
-        },
-        {
-          "title": "Lupin",
-          "reason": "ambiguous or unmatched title: Lupin"
-        },
-        {
-          "title": "Mezarlık",
-          "reason": "ambiguous or unmatched title: Mezarlık"
-        },
-        {
-          "title": "K.O. Köstebek Operasyonu: Kanlı Ağaç",
-          "reason": "ambiguous or unmatched title: K.O. Köstebek Operasyonu: Kanlı Ağaç"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "disney": {
