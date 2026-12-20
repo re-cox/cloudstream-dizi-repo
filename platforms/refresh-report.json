@@ -1,12 +1,28 @@
 {
-  "updatedAt": "2026-12-20T05:16:13.646914+00:00",
+  "updatedAt": "2026-12-20T12:34:48.568655+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 5,
       "excluded": [],
       "unresolved": [
+        {
+          "title": "Organize İşler",
+          "reason": "ambiguous or unmatched title: Organize İşler"
+        },
+        {
+          "title": "The Mentalist",
+          "reason": "ambiguous or unmatched title: The Mentalist"
+        },
+        {
+          "title": "Lupin",
+          "reason": "ambiguous or unmatched title: Lupin"
+        },
+        {
+          "title": "Mezarlık",
+          "reason": "ambiguous or unmatched title: Mezarlık"
+        },
         {
           "title": "Gupi",
           "reason": "ambiguous or unmatched title: Gupi"
