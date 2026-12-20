@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-19T21:27:53.355892+00:00",
+  "updatedAt": "2026-12-20T05:16:13.646914+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 8,
+      "published": 9,
       "excluded": [],
       "unresolved": [
         {
           "title": "Gupi",
           "reason": "ambiguous or unmatched title: Gupi"
-        },
-        {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
         }
       ],
       "status": "updated"
@@ -21,9 +17,14 @@
     "disney": {
       "source": "https://www.disneyplus.com/tr-tr",
       "sourceCount": 10,
-      "published": 10,
+      "published": 9,
       "excluded": [],
-      "unresolved": [],
+      "unresolved": [
+        {
+          "title": "The Remarried Empress",
+          "reason": "ambiguous or unmatched title: The Remarried Empress"
+        }
+      ],
       "status": "updated"
     },
     "exxen": {
