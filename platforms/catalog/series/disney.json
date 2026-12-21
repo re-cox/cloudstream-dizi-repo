@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:301090",
+      "type": "series",
+      "name": "Konuşanlar",
+      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
+      "releaseInfo": "2025",
+      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Komedi"
+      ]
+    },
+    {
       "id": "tt39222526",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
@@ -14,19 +27,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.1",
       "posterShape": "poster"
-    },
-    {
-      "id": "tmdb:301090",
-      "type": "series",
-      "name": "Konuşanlar",
-      "description": "‘Konuşanlar’, komedyen Hasan Can Kaya’nın eşsiz mizahı ve kıvrak zekasıyla sıradan insanların en komik, sıra dışı ve absürt hikayelerini sahneye taşıyor. Samimiyetin ve filtresiz mizahın tavan yaptığı, kahkahanın dinmediği bu talk show itiraflar ve farklı sürprizlerle dolu. Hasan Can Kaya, en cesur 'konuşanları' seçiyor, spontane şakaları ve sorularıyla kahkaha tufanının fitilini ateşliyor.",
-      "releaseInfo": "2025",
-      "poster": "https://image.tmdb.org/t/p/w500/uHnTjj3OYiJ50Kn9P1Cb3Wd2RqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/exyrUEUANQAMgZQgL8UvBoTYDm0.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Komedi"
-      ]
     },
     {
       "id": "tt44632465",
@@ -54,7 +54,7 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "5.5",
+      "imdbRating": "5.6",
       "posterShape": "poster"
     },
     {
@@ -73,18 +73,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt38781098",
+      "id": "tt14898744",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
+      "poster": "https://image.tmdb.org/t/p/w500/4frB3BP0HKWa0F7a9eZcVXj0ysF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aUof1D1CJyMWCC5p6CQEcU4Sj3J.jpg",
+      "name": "Mahkum",
+      "description": "Fırat Bulut, İstanbul Adliyesi'nde görevli bir cumhuriyet savcısıdır. Başarılı bir savcı olan Fırat, eşi Zeynep ve beş yaşındaki kızı Nazlı'yla mutlu bir hayat yaşar. Ancak bir gün uyandığında son dört ayda olanları hiçbir şekilde hatırlamadan kendisini cezaevinde bulur. En son anısı, kızının doğum gününü kutladığı gecedir. Şok ve dehşet içinde, karısını ve kızını öldürmekle suçlandığını fark eder. İkinci duruşması yaklaşmaktadır ve müebbet cezasına çarptırılmıştır. Karısını ve kızını gerçekten öldürmüş müdür? Cumhuriyet savcısı Fırat Bulut’un hapsedilmesinden önce araştırdığı en son dava, ülkenin en önce gelen ailelerinden olan Yesarilerin halefleri olan ikiz kardeşlerden, Barış Yesari'nin davasıdır. Barış Yesari'nin evinde bir genç kız öldürülmüştür. Hafızası geçici olarak mı yoksa sonsuza dek mi kaybolmuştur teşhis konulamayan Fırat Bulut, masumiyetini kanıtlamak için hem hatırlamak, hem hayatta kalmak hem de cezaevinden kaçmak zorundadır.",
       "genres": [
-        "Komedi",
+        "Aile",
+        "Suç",
         "Dram"
       ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
       "posterShape": "poster"
     },
     {
@@ -98,21 +99,7 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38411336",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/kpGNC7yOcHRUN7wQ40ePre9ZybH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z5CT05RSHbR1CTDfSFDOykGjsIC.jpg",
-      "name": "Halef: Köklerin Çağrısı",
-      "description": "Doğduğu toprakların ona biçtiği kadere meydan okuyarak başarılı bir cerrah olan Serhat, sevdiği kadın Melek’le ailesinden gizlice evlenir. Ancak kısa süre sonra, Urfa’ya dönmek zorunda kalır ve yöredeki iki köklü aile arasındaki kan davası nedeniyle Yıldız’la da imam nikahı kıymaya zorlanır.\n\nBir cerrahken ağaya dönüşen Serhat’ın yalnızca gücü değil, aşkı da büyük bir sınavdan geçecektir. Melek’in konağa gelişiyle birlikte Serhat, iki kadının ailesi ve geçmişlerinden gelen sırlarla yüzleşmek zorunda kalır. Çünkü bu konakta hiç kimse masum değildir. Herkesin sakladığı bir geçmişi, gömdüğü bir sırrı vardır...",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "4.6",
+      "imdbRating": "6.4",
       "posterShape": "poster"
     },
     {
@@ -128,6 +115,21 @@
         "Dram"
       ],
       "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38781098",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+      "name": "Sekizinci Aile",
+      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
       "posterShape": "poster"
     }
   ]

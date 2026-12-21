@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "id": "tt14898744",
+    "imdb_id": "tt14898744",
+    "type": "series",
+    "poster": "https://image.tmdb.org/t/p/w500/4frB3BP0HKWa0F7a9eZcVXj0ysF.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt14898744/img",
+    "background": "https://image.tmdb.org/t/p/w1280/aUof1D1CJyMWCC5p6CQEcU4Sj3J.jpg",
+    "moviedb_id": 153515,
+    "name": "Mahkum",
+    "description": "Fırat Bulut, İstanbul Adliyesi'nde görevli bir cumhuriyet savcısıdır. Başarılı bir savcı olan Fırat, eşi Zeynep ve beş yaşındaki kızı Nazlı'yla mutlu bir hayat yaşar. Ancak bir gün uyandığında son dört ayda olanları hiçbir şekilde hatırlamadan kendisini cezaevinde bulur. En son anısı, kızının doğum gününü kutladığı gecedir. Şok ve dehşet içinde, karısını ve kızını öldürmekle suçlandığını fark eder. İkinci duruşması yaklaşmaktadır ve müebbet cezasına çarptırılmıştır. Karısını ve kızını gerçekten öldürmüş müdür? Cumhuriyet savcısı Fırat Bulut’un hapsedilmesinden önce araştırdığı en son dava, ülkenin en önce gelen ailelerinden olan Yesarilerin halefleri olan ikiz kardeşlerden, Barış Yesari'nin davasıdır. Barış Yesari'nin evinde bir genç kız öldürülmüştür. Hafızası geçici olarak mı yoksa sonsuza dek mi kaybolmuştur teşhis konulamayan Fırat Bulut, masumiyetini kanıtlamak için hem hatırlamak, hem hayatta kalmak hem de cezaevinden kaçmak zorundadır.",
+    "genres": [
+      "Aile",
+      "Suç",
+      "Dram"
+    ],
+    "releaseInfo": "2021",
+    "status": "Ended",
+    "runtime": "95 min",
+    "trailers": [],
+    "cast": [
+      "Onur Tuna",
+      "İsmail Hacıoğlu",
+      "Seray Kaya"
+    ],
+    "credits_cast": [
+      {
+        "character": "Savcı Fırat Bulut",
+        "name": "Onur Tuna",
+        "profile_path": "/kSxQUj9iampPna4XyuFfDvDEFcx.jpg",
+        "id": 1481978
+      },
+      {
+        "character": "Barış Yesari",
+        "name": "İsmail Hacıoğlu",
+        "profile_path": "/zb0hpfpPjHgZo1pM3Jtm9m6jOql.jpg",
+        "id": 106621
+      },
+      {
+        "character": "Cemre Uysal/Yesari",
+        "name": "Seray Kaya",
+        "profile_path": "/vonxi1y7pUDcbeOantOqYrBSizx.jpg",
+        "id": 1987247
+      },
+      {
+        "character": "Hacı Alagöz",
+        "name": "Hakan Karsak",
+        "profile_path": "/wrSXBFmN2vBqzWtaP74wR0Z1Djq.jpg",
+        "id": 1191988
+      },
+      {
+        "character": "Büge Yesari",
+        "name": "Melike İpek Yalova",
+        "profile_path": "/zGKk8G0t85YRfJ2ZVJYZlaOvzxK.jpg",
+        "id": 2004901
+      },
+      {
+        "character": "Paşa Yıldız",
+        "name": "Tugay Mercan",
+        "profile_path": "/gxahNV38LyUWtAHJuJmL5YZ6ZCn.jpg",
+        "id": 1256423
+      },
+      {
+        "character": "Sasha Doğan",
+        "name": "Hayal Köseoğlu",
+        "profile_path": "/6u07z4vdDb8WNlwRfD0G8y2UKpG.jpg",
+        "id": 1948855
+      },
+      {
+        "character": "Kamber Şen",
+        "name": "Muharrem Türkseven",
+        "profile_path": "/eJoLQCr7Oa5doGEBL5FXxdpRCFD.jpg",
+        "id": 3116226
+      },
+      {
+        "character": "Zeynep Bulut",
+        "name": "Alara Bozbey",
+        "profile_path": "/Z8oX4RrC5Lxpqg3YkQzDzryp8z.jpg",
+        "id": 2030951
+      },
+      {
+        "character": "Bekir",
+        "name": "Furkan Kalabalık",
+        "profile_path": "/qggf5mbaSE5737jgVyBWqxLxS1u.jpg",
+        "id": 2190121
+      }
+    ],
+    "credits_crew": [
+      {
+        "department": "Directing",
+        "job": "Director",
+        "name": "Volkan Kocatürk",
+        "profile_path": null,
+        "id": 2008746
+      }
+    ],
+    "director": [
+      "Volkan Kocatürk"
+    ],
+    "videos": [
+      {
+        "id": "tt14898744:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2021-12-14T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/1/w780.jpg",
+        "moviedb_id": 3394294
+      },
+      {
+        "id": "tt14898744:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2021-12-16T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/2/w780.jpg",
+        "moviedb_id": 3504341
+      },
+      {
+        "id": "tt14898744:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2021-12-23T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/3/w780.jpg",
+        "moviedb_id": 3504343
+      },
+      {
+        "id": "tt14898744:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2021-12-30T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/4/w780.jpg",
+        "moviedb_id": 3504344
+      },
+      {
+        "id": "tt14898744:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2022-01-13T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/5/w780.jpg",
+        "moviedb_id": 3504346
+      },
+      {
+        "id": "tt14898744:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2022-01-20T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/6/w780.jpg",
+        "moviedb_id": 3504348
+      },
+      {
+        "id": "tt14898744:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2022-01-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/7/w780.jpg",
+        "moviedb_id": 3504350
+      },
+      {
+        "id": "tt14898744:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2022-02-03T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/8/w780.jpg",
+        "moviedb_id": 3504352
+      },
+      {
+        "id": "tt14898744:1:9",
+        "title": "Episode 9",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2022-02-10T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/9/w780.jpg",
+        "moviedb_id": 3504354
+      },
+      {
+        "id": "tt14898744:1:10",
+        "title": "Episode 10",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2022-02-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/10/w780.jpg",
+        "moviedb_id": 3514008
+      },
+      {
+        "id": "tt14898744:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2022-02-24T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/11/w780.jpg",
+        "moviedb_id": 3525957
+      },
+      {
+        "id": "tt14898744:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2022-03-03T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/12/w780.jpg",
+        "moviedb_id": 3664227
+      },
+      {
+        "id": "tt14898744:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2022-03-10T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/13/w780.jpg",
+        "moviedb_id": 3664228
+      },
+      {
+        "id": "tt14898744:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14,
+        "number": 14,
+        "released": "2022-03-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/14/w780.jpg",
+        "moviedb_id": 3664229
+      },
+      {
+        "id": "tt14898744:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2022-03-24T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/15/w780.jpg",
+        "moviedb_id": 3664230
+      },
+      {
+        "id": "tt14898744:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16,
+        "number": 16,
+        "released": "2022-04-07T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/16/w780.jpg",
+        "moviedb_id": 3664231
+      },
+      {
+        "id": "tt14898744:1:17",
+        "title": "Episode 17",
+        "season": 1,
+        "episode": 17,
+        "number": 17,
+        "released": "2022-04-14T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/17/w780.jpg",
+        "moviedb_id": 3664232
+      },
+      {
+        "id": "tt14898744:1:18",
+        "title": "Episode 18",
+        "season": 1,
+        "episode": 18,
+        "number": 18,
+        "released": "2022-04-21T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/18/w780.jpg",
+        "moviedb_id": 3834529
+      },
+      {
+        "id": "tt14898744:1:19",
+        "title": "Episode 19",
+        "season": 1,
+        "episode": 19,
+        "number": 19,
+        "released": "2022-04-28T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/19/w780.jpg",
+        "moviedb_id": 3834530
+      },
+      {
+        "id": "tt14898744:1:20",
+        "title": "Episode 20",
+        "season": 1,
+        "episode": 20,
+        "number": 20,
+        "released": "2022-05-05T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/20/w780.jpg",
+        "moviedb_id": 3834531
+      },
+      {
+        "id": "tt14898744:1:21",
+        "title": "Episode 21",
+        "season": 1,
+        "episode": 21,
+        "number": 21,
+        "released": "2022-05-12T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/21/w780.jpg",
+        "moviedb_id": 3834532
+      },
+      {
+        "id": "tt14898744:1:22",
+        "title": "Episode 22",
+        "season": 1,
+        "episode": 22,
+        "number": 22,
+        "released": "2022-05-19T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/22/w780.jpg",
+        "moviedb_id": 3834533
+      },
+      {
+        "id": "tt14898744:1:23",
+        "title": "Episode 23",
+        "season": 1,
+        "episode": 23,
+        "number": 23,
+        "released": "2022-05-26T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/23/w780.jpg",
+        "moviedb_id": 3834534
+      },
+      {
+        "id": "tt14898744:1:24",
+        "title": "Episode 24",
+        "season": 1,
+        "episode": 24,
+        "number": 24,
+        "released": "2022-06-02T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/1/24/w780.jpg",
+        "moviedb_id": 3834535
+      },
+      {
+        "id": "tt14898744:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "number": 1,
+        "released": "2022-09-15T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/1/w780.jpg",
+        "moviedb_id": 3964794
+      },
+      {
+        "id": "tt14898744:2:2",
+        "title": "Episode 2",
+        "season": 2,
+        "episode": 2,
+        "number": 2,
+        "released": "2022-09-22T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/2/w780.jpg",
+        "moviedb_id": 3964788
+      },
+      {
+        "id": "tt14898744:2:3",
+        "title": "Episode 3",
+        "season": 2,
+        "episode": 3,
+        "number": 3,
+        "released": "2022-09-29T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/3/w780.jpg",
+        "moviedb_id": 3991532
+      },
+      {
+        "id": "tt14898744:2:4",
+        "title": "Episode 4",
+        "season": 2,
+        "episode": 4,
+        "number": 4,
+        "released": "2022-10-06T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/4/w780.jpg",
+        "moviedb_id": 3991533
+      },
+      {
+        "id": "tt14898744:2:5",
+        "title": "Episode 5",
+        "season": 2,
+        "episode": 5,
+        "number": 5,
+        "released": "2022-10-13T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/5/w780.jpg",
+        "moviedb_id": 3991534
+      },
+      {
+        "id": "tt14898744:2:6",
+        "title": "Episode 6",
+        "season": 2,
+        "episode": 6,
+        "number": 6,
+        "released": "2022-10-20T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/6/w780.jpg",
+        "moviedb_id": 3991535
+      },
+      {
+        "id": "tt14898744:2:7",
+        "title": "Episode 7",
+        "season": 2,
+        "episode": 7,
+        "number": 7,
+        "released": "2022-10-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt14898744/2/7/w780.jpg",
+        "moviedb_id": 3991536
+      }
+    ],
+    "imdbRating": "7.4",
+    "language": "Turkish",
+    "country": "Turkey",
+    "awards": "3 nominations",
+    "slug": "series/mahkum-14898744",
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster",
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.disneyplus.com/tr-tr"
+      }
+    ]
+  }
+}
