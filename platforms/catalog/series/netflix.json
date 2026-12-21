@@ -31,6 +31,22 @@
       "posterShape": "poster"
     },
     {
+      "name": "From",
+      "type": "series",
+      "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
+      "imdbRating": "7.7",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "id": "tt9813792",
+      "genres": [
+        "Gizem",
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ],
+      "releaseInfo": "2022",
+      "posterShape": "poster"
+    },
+    {
       "name": "Seni Tanıyorum",
       "type": "series",
       "imdbRating": "",
