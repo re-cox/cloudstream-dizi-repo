@@ -3,9 +3,9 @@
     "imdb_id": "tt9813792",
     "name": "From",
     "popularities": {
-      "trakt": 1459,
+      "trakt": 1392,
       "moviedb": 153.5745,
-      "stremio": 5.63113,
+      "stremio": 5.11915,
       "stremio_lib": 0
     },
     "type": "series",
@@ -43,7 +43,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 5.63113,
+    "popularity": 5.11915,
     "id": "tt9813792",
     "genres": [
       "Gizem",

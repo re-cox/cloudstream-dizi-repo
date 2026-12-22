@@ -73,18 +73,18 @@
     ],
     "credits_crew": [
       {
-        "department": "Directing",
-        "job": "Director",
-        "name": "Murat Öztürk",
-        "profile_path": null,
-        "id": 2286852
-      },
-      {
         "department": "Production",
         "job": "Producer",
         "name": "Fatih Aksoy",
         "profile_path": "/bcgKRkfFUt00CTVG6wOSNmyMcC6.jpg",
         "id": 1256317
+      },
+      {
+        "department": "Directing",
+        "job": "Director",
+        "name": "Murat Öztürk",
+        "profile_path": null,
+        "id": 2286852
       }
     ],
     "director": [

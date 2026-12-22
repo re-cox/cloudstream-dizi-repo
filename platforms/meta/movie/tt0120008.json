@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "awards": "1 nomination total",
+    "cast": [
+      "Chow Yun-Fat",
+      "Mira Sorvino",
+      "Michael Rooker"
+    ],
+    "country": "United States",
+    "description": "Kiralık bir suikastçı olan John Lee, Çin Mahallesi'nin suç patronu Terence Wei tarafından polis memuru Stan Zedkov’un küçük oğlunu öldürmekle görevlendirilir. Lee, çocuğu nişan alır, ancak vicdanı buna izin vermez ve çocuğun hayatını bağışlar. Wei'nin Çin'deki ailesinden intikam alacağından korkan Lee, ülkeyi terk edebilmek için sahte pasaport yapması için uzman kalpazan Meg Coburn’dan yardım alır. Ancak kısa süre sonra peşine bir grup yedek suikastçı takılır.",
+    "director": [
+      "Antoine Fuqua"
+    ],
+    "dvdRelease": "2012-01-01T00:00:00.000Z",
+    "genre": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "imdbRating": "6.1",
+    "imdb_id": "tt0120008",
+    "moviedb_id": 11702,
+    "name": "Katiller",
+    "popularity": 0.13853333333333331,
+    "poster": "https://image.tmdb.org/t/p/w500/6q96xjyGTQllKAKgmwyBsk5JSe5.jpg",
+    "released": "1998-02-06T00:00:00.000Z",
+    "runtime": "87 min",
+    "trailers": [
+      {
+        "source": "_tZWcpRRgHs",
+        "type": "Trailer"
+      }
+    ],
+    "type": "movie",
+    "writer": [
+      "Ken Sanzel"
+    ],
+    "year": "1998",
+    "background": "https://image.tmdb.org/t/p/w1280/pFLputdnUK2mHLj5EtwoRk0N8vg.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt0120008/img",
+    "popularities": {
+      "moviedb": 4.156,
+      "stremio": 0.13853333333333331,
+      "trakt": 2,
+      "stremio_lib": 0
+    },
+    "slug": "movie/the-replacement-killers-0120008",
+    "id": "tt0120008",
+    "genres": [
+      "Aksiyon",
+      "Suç",
+      "Gerilim"
+    ],
+    "releaseInfo": "1998",
+    "trailerStreams": [
+      {
+        "title": "The Replacement Killers",
+        "ytId": "_tZWcpRRgHs"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt0120008",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

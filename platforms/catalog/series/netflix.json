@@ -63,6 +63,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt2531336",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "name": "Lupin",
+      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "posterShape": "poster"
+    },
+    {
       "name": "From",
       "type": "series",
       "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
@@ -79,19 +95,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt2531336",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
-      "name": "Lupin",
-      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
+      "description": "Kiralık bir suikastçı olan John Lee, Çin Mahallesi'nin suç patronu Terence Wei tarafından polis memuru Stan Zedkov’un küçük oğlunu öldürmekle görevlendirilir. Lee, çocuğu nişan alır, ancak vicdanı buna izin vermez ve çocuğun hayatını bağışlar. Wei'nin Çin'deki ailesinden intikam alacağından korkan Lee, ülkeyi terk edebilmek için sahte pasaport yapması için uzman kalpazan Meg Coburn’dan yardım alır. Ancak kısa süre sonra peşine bir grup yedek suikastçı takılır.",
+      "imdbRating": "6.1",
+      "name": "Katiller",
+      "poster": "https://image.tmdb.org/t/p/w500/6q96xjyGTQllKAKgmwyBsk5JSe5.jpg",
+      "type": "movie",
+      "background": "https://image.tmdb.org/t/p/w1280/pFLputdnUK2mHLj5EtwoRk0N8vg.jpg",
+      "id": "tt0120008",
       "genres": [
+        "Aksiyon",
         "Suç",
-        "Dram",
-        "Gizem"
+        "Gerilim"
       ],
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
+      "releaseInfo": "1998",
       "posterShape": "poster"
     },
     {
@@ -111,6 +127,21 @@
       "posterShape": "poster"
     },
     {
+      "name": "Emily in Paris",
+      "type": "series",
+      "description": "Yeni tutkular. Yeni modalar. Peki, ya yeni bir Emily? Cesur bir pazarlama dehası olan bu Amerikalı, Paris'te hayallerinin işine girince hayatta ve aşkta yeni ufuklar edinir.",
+      "imdbRating": "6.8",
+      "poster": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "id": "tt8962124",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ],
+      "releaseInfo": "2020",
+      "posterShape": "poster"
+    },
+    {
       "name": "Başkaları Adına",
       "type": "movie",
       "imdbRating": "",
@@ -124,20 +155,6 @@
       ],
       "releaseInfo": "2026",
       "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Seni Tanıyorum",
-      "type": "series",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/tgBRNtynz81e0DE4bWo8XwTbCw9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
-      "id": "tt39397536",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
       "posterShape": "poster"
     }
   ]

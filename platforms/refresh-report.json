@@ -1,17 +1,12 @@
 {
-  "updatedAt": "2026-12-22T14:19:04.087549+00:00",
+  "updatedAt": "2026-12-22T23:17:05.050651+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 9,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "Gupi",
-          "reason": "ambiguous or unmatched title: Gupi"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "disney": {
