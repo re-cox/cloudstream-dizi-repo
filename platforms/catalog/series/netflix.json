@@ -32,6 +32,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt39973316",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "name": "Sonra Gözler Görür",
+      "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
+      "genres": [
+        "Dram",
+        "Gizem",
+        "Suç"
+      ],
+      "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
       "description": "Patrick Jane isimli bir medyum, sirkte çalışan ve gözlem güçlerini kullanarak insanlar hakkında birtakım fikirler edinip bu fikirleri onlara medyum gibi satan biridir. Bir gün bu özelliği sebebiyle televizyona çıkar ve kendine Red John isimli bir düşman edinir. Red John Jane’in kızını ve eşini öldürünce ortada kalan ve bu ölümlerin sebebinin kendisi olduğunu düşünen Jane, en sonunda FBI’a başvurarak Red John’ın peşine düşmek ister. Her ne kadar ilk başlarda bu isteği geri çevrilse de FBI’ın çözemediği birtakım davaları çözen Jane, bu özel ekibe danışman olarak işe alınır.",
       "imdbRating": "8.2",
       "name": "The Mentalist",
@@ -45,21 +60,6 @@
         "Gizem"
       ],
       "releaseInfo": "2008",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39973316",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
-      "name": "Sonra Gözler Görür",
-      "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
-      "genres": [
-        "Dram",
-        "Gizem",
-        "Suç"
-      ],
-      "releaseInfo": "2026",
       "posterShape": "poster"
     },
     {
@@ -111,20 +111,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Seni Tanıyorum",
-      "type": "series",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/tgBRNtynz81e0DE4bWo8XwTbCw9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
-      "id": "tt39397536",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
-      "posterShape": "poster"
-    },
-    {
       "name": "Başkaları Adına",
       "type": "movie",
       "imdbRating": "",
@@ -138,6 +124,20 @@
       ],
       "releaseInfo": "2026",
       "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Seni Tanıyorum",
+      "type": "series",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/tgBRNtynz81e0DE4bWo8XwTbCw9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
+      "id": "tt39397536",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
       "posterShape": "poster"
     }
   ]
