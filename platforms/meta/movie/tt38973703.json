@@ -3,8 +3,8 @@
     "imdb_id": "tt38973703",
     "name": "Başkaları Adına",
     "popularities": {
-      "trakt": 1134,
-      "moviedb": 160.3378,
+      "trakt": 691,
+      "moviedb": 195.2865,
       "stremio": 5.344593333333333,
       "stremio_lib": 0
     },
@@ -35,9 +35,9 @@
       }
     ],
     "writer": [],
-    "popularity": 5.344593333333333,
-    "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
     "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+    "popularity": 5.344593333333333,
     "id": "tt38973703",
     "genres": [
       "Gizem",
