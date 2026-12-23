@@ -3,7 +3,7 @@
     "imdb_id": "tt11691774",
     "name": "Only Murders in the Building",
     "popularities": {
-      "trakt": 5676,
+      "trakt": 5926,
       "moviedb": 215.6741,
       "stremio": 7.189136666666667,
       "stremio_lib": 0
@@ -1100,11 +1100,12 @@
         "firstAired": "2026-12-22T08:00:00.000Z",
         "tvdb_id": 12000409,
         "rating": "0",
-        "overview": "",
+        "overview": "A notorious paparazzo offers the trio a tantalizing lead on Cinda's murder - but only at a steep price; forced to think outside the box, Charles, Oliver and Mabel dive into the murkiness of tabloid journalism, where every photograph tells a story depending on the angle it's taken from.",
         "thumbnail": "https://episodes.metahub.space/tt11691774/6/5/w780.jpg",
         "id": "tt11691774:6:5",
         "released": "2026-12-22T08:00:00.000Z",
-        "episode": 5
+        "episode": 5,
+        "description": "A notorious paparazzo offers the trio a tantalizing lead on Cinda's murder - but only at a steep price; forced to think outside the box, Charles, Oliver and Mabel dive into the murkiness of tabloid journalism, where every photograph tells a story depending on the angle it's taken from."
       },
       {
         "name": "London Bridges",

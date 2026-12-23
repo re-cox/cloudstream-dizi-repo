@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-23T06:14:07.825825+00:00",
+  "updatedAt": "2026-12-23T14:02:57.085367+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 10,
+      "published": 5,
       "excluded": [],
-      "unresolved": [],
+      "unresolved": [
+        {
+          "title": "Organize İşler",
+          "reason": "ambiguous or unmatched title: Organize İşler"
+        },
+        {
+          "title": "Lupin",
+          "reason": "ambiguous or unmatched title: Lupin"
+        },
+        {
+          "title": "Mezarlık",
+          "reason": "ambiguous or unmatched title: Mezarlık"
+        },
+        {
+          "title": "Sex/Life",
+          "reason": "ambiguous or unmatched title: Sex/Life"
+        },
+        {
+          "title": "Gupi",
+          "reason": "ambiguous or unmatched title: Gupi"
+        }
+      ],
       "status": "updated"
     },
     "disney": {
