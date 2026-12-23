@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "imdb_id": "tt36408401",
+    "name": "CLIFF BOOTH'UN BAŞINA GELEN DİĞER TALİHSİZLİKLER",
+    "popularities": {
+      "trakt": 357,
+      "moviedb": 26.518,
+      "stremio": 0.8839333333333333,
+      "stremio_lib": 0
+    },
+    "type": "movie",
+    "cast": [
+      "Brad Pitt",
+      "Timothy Olyphant",
+      "Elizabeth Debicki"
+    ],
+    "country": "United States",
+    "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
+    "director": [
+      "David Fincher"
+    ],
+    "genre": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "imdbRating": "",
+    "released": "2026-12-23T00:00:00.000Z",
+    "slug": "movie/the-further-mis-adventures-of-cliff-booth-36408401",
+    "writer": [
+      "Quentin Tarantino"
+    ],
+    "year": "2026",
+    "moviedb_id": 1457866,
+    "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "runtime": "141 min",
+    "trailers": [
+      {
+        "source": "fJH-wfSXnWg",
+        "type": "Trailer"
+      },
+      {
+        "source": "RjEZaUBbUvU",
+        "type": "Trailer"
+      }
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+    "popularity": 0.8839333333333333,
+    "id": "tt36408401",
+    "genres": [
+      "Gerilim",
+      "Komedi",
+      "Dram"
+    ],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "ytId": "fJH-wfSXnWg"
+      },
+      {
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "ytId": "RjEZaUBbUvU"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36408401",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

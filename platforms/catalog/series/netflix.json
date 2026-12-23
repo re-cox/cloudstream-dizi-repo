@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt38732131",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/5UCLCdz8CMTnrKrERAWUkhZhySQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMvfkMMITQXIMm44epyRaGwMaNw.jpg",
+      "name": "Organize İşler",
+      "description": "Ucunda hazine olan gizemli harita gün yüzüne çıkınca, bu “mesleği” geride bırakmaya niyetli organize suç duayeni, son bir vurguna imza atmaya karar verir.",
+      "genres": [
+        "Komedi",
+        "Suç",
+        "Aksiyon & Macera"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "2.6",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Sonra Gözler Görür",
+      "type": "series",
+      "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "id": "tt39973316",
+      "genres": [
+        "Dram",
+        "Gizem",
+        "Suç"
+      ],
+      "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
       "name": "Bir Başkadır",
       "type": "series",
       "imdbRating": "8.4",
@@ -16,21 +48,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt39973316",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
-      "name": "Sonra Gözler Görür",
-      "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
-      "genres": [
-        "Dram",
-        "Gizem",
-        "Suç"
-      ],
-      "releaseInfo": "2026",
-      "posterShape": "poster"
-    },
-    {
       "name": "Emily in Paris",
       "type": "series",
       "description": "Yeni tutkular. Yeni modalar. Peki, ya yeni bir Emily? Cesur bir pazarlama dehası olan bu Amerikalı, Paris'te hayallerinin işine girince hayatta ve aşkta yeni ufuklar edinir.",
@@ -43,6 +60,54 @@
         "Komedi"
       ],
       "releaseInfo": "2020",
+      "posterShape": "poster"
+    },
+    {
+      "name": "CLIFF BOOTH'UN BAŞINA GELEN DİĞER TALİHSİZLİKLER",
+      "type": "movie",
+      "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "id": "tt36408401",
+      "genres": [
+        "Gerilim",
+        "Komedi",
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2531336",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "name": "Lupin",
+      "description": "Arsen Lüpen'in maceralarından esinlenen kibar hırsız Assane Diop, düşmanlarını alt edip sevdiklerini korumak için zekâsını ve cazibesini kullanır.",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16420408",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/p22xaH2ZpxhdJa1ZFF528Yk7AWc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g9Qn9LBk9fKKgxHtPFqkKnglsm8.jpg",
+      "name": "Mezarlık",
+      "description": "Kadın cinayetlerini araştırmak için emniyet bünyesinde yeni kurulan birimin başına Önem başkomiser getirilir ve ekip katillerle amansız bir mücadeleye başlar.",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
       "posterShape": "poster"
     },
     {
