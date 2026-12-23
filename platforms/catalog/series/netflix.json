@@ -34,17 +34,17 @@
     {
       "id": "tt39973316",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
       "name": "Sonra Gözler Görür",
       "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "posterShape": "poster",
       "genres": [
         "Dram",
         "Gizem",
         "Suç"
-      ],
-      "releaseInfo": "2026",
-      "posterShape": "poster"
+      ]
     },
     {
       "description": "Patrick Jane isimli bir medyum, sirkte çalışan ve gözlem güçlerini kullanarak insanlar hakkında birtakım fikirler edinip bu fikirleri onlara medyum gibi satan biridir. Bir gün bu özelliği sebebiyle televizyona çıkar ve kendine Red John isimli bir düşman edinir. Red John Jane’in kızını ve eşini öldürünce ortada kalan ve bu ölümlerin sebebinin kendisi olduğunu düşünen Jane, en sonunda FBI’a başvurarak Red John’ın peşine düşmek ister. Her ne kadar ilk başlarda bu isteği geri çevrilse de FBI’ın çözemediği birtakım davaları çözen Jane, bu özel ekibe danışman olarak işe alınır.",

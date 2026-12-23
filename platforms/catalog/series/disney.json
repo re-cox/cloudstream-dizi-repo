@@ -43,6 +43,22 @@
       "posterShape": "poster"
     },
     {
+      "name": "Only Murders in the Building",
+      "type": "series",
+      "description": "Aynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
+      "imdbRating": "8.0",
+      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "id": "tt11691774",
+      "genres": [
+        "Komedi",
+        "Gizem",
+        "Suç"
+      ],
+      "releaseInfo": "2021",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44632465",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg",
@@ -73,18 +89,18 @@
       "posterShape": "poster"
     },
     {
-      "name": "VisionQuest",
+      "id": "tt38781098",
       "type": "series",
-      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
-      "imdbRating": "7.8",
-      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "id": "tt23112594",
+      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+      "name": "Sekizinci Aile",
+      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
       "genres": [
-        "Bilim Kurgu & Fantazi",
+        "Komedi",
         "Dram"
       ],
-      "releaseInfo": "2026",
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
       "posterShape": "poster"
     },
     {
@@ -98,36 +114,22 @@
         "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.4",
+      "imdbRating": "6.5",
       "posterShape": "poster"
     },
     {
-      "id": "tt19394340",
+      "name": "VisionQuest",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/iCFFcUSqI4VHMoa50K25X2UEXxV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2hvO88JYi28Jr0vL0ZlsCmZu4rk.jpg",
-      "name": "İyilik",
-      "description": "Neslihan’ın dışardan bakıldığında muhteşem, gıpta edilen bir hayatı vardır. Neslihan da bu ilüzyona inanmış, kusursuz bir yaşam sürdüğünü zannederken hayatta en güvendiği insanın, kocasının onu uzun zamandır aldattığını öğrenir. Üstelik de kardeşi yerine koyduğu Damla’yla. Üstüne bastığı bütün taşlar yerinden oynar ve Neslihan doğruyu yanlışı, iyiyi kötüyü yeniden sorgulamak, yeniden anlamlandırmak zorunda kalır ki yeniden ayağa kalkıp, kendi için, ailesi için, çocukları için mücadele edebilsin…",
+      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
+      "imdbRating": "7.8",
+      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "id": "tt23112594",
       "genres": [
+        "Bilim Kurgu & Fantazi",
         "Dram"
       ],
-      "releaseInfo": "2022",
-      "imdbRating": "5.4",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38781098",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
-      "genres": [
-        "Komedi",
-        "Dram"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
+      "releaseInfo": "2026",
       "posterShape": "poster"
     }
   ]
