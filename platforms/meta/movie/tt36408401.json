@@ -3,7 +3,7 @@
     "imdb_id": "tt36408401",
     "name": "CLIFF BOOTH'UN BAŞINA GELEN DİĞER TALİHSİZLİKLER",
     "popularities": {
-      "trakt": 1211,
+      "trakt": 1795,
       "moviedb": 26.518,
       "stremio": 0.8839333333333333,
       "stremio_lib": 0
@@ -11,8 +11,8 @@
     "type": "movie",
     "cast": [
       "Brad Pitt",
-      "Timothy Olyphant",
-      "Elizabeth Debicki"
+      "Elizabeth Debicki",
+      "Scott Caan"
     ],
     "country": "United States",
     "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
@@ -24,7 +24,7 @@
       "Comedy",
       "Crime"
     ],
-    "imdbRating": "",
+    "imdbRating": "7.7",
     "released": "2026-12-23T00:00:00.000Z",
     "slug": "movie/the-further-mis-adventures-of-cliff-booth-36408401",
     "writer": [
@@ -46,6 +46,7 @@
     ],
     "background": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+    "awards": "2 wins & 5 nominations total",
     "popularity": 0.8839333333333333,
     "id": "tt36408401",
     "genres": [
