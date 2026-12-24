@@ -24,10 +24,10 @@
     "year": "2024–",
     "moviedb_id": 211288,
     "popularities": {
-      "moviedb": 117.4171,
-      "stremio": 3.9139033333333333,
+      "moviedb": 62.8597,
+      "stremio": 2.0953233333333334,
       "stremio_lib": 0,
-      "trakt": 805
+      "trakt": 670
     },
     "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
     "trailers": [
@@ -43,7 +43,7 @@
     "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
     "logo": "https://images.metahub.space/logo/medium/tt13875494/img",
     "awards": "4 wins & 7 nominations total",
-    "popularity": 3.9139033333333333,
+    "popularity": 2.0953233333333334,
     "id": "tt13875494",
     "genres": [
       "Dram",
@@ -960,6 +960,20 @@
         "released": "2027-01-18T05:00:00.000Z",
         "episode": 10,
         "description": "When Randy suddenly disappears, Colter enlists Billie’s help to search for his friend. Also, Colter and Jenna continue to explore their relationship."
+      },
+      {
+        "name": "Cleaning Up",
+        "season": 4,
+        "number": 11,
+        "firstAired": "2027-01-25T05:00:00.000Z",
+        "tvdb_id": 12140625,
+        "rating": "0",
+        "overview": "When Keaton asks Colter to help find a friend’s missing daughter in Los Angeles, their search pulls them into a dark Hollywood cover-up.",
+        "thumbnail": "https://episodes.metahub.space/tt13875494/4/11/w780.jpg",
+        "id": "tt13875494:4:11",
+        "released": "2027-01-25T05:00:00.000Z",
+        "episode": 11,
+        "description": "When Keaton asks Colter to help find a friend’s missing daughter in Los Angeles, their search pulls them into a dark Hollywood cover-up."
       }
     ],
     "trailerStreams": [

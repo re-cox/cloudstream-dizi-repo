@@ -1,17 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt39333720",
+      "id": "tt44632465",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "name": "Ömür Usta",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "poster": "https://image.tmdb.org/t/p/w500/1SHWYNleOARQ6zidglUowfMPDu9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
+      "name": "Anne Yarısı",
+      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
       "genres": [
-        "Dram"
+        "Dram",
+        "Pembe Dizi"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "5.4",
+      "imdbRating": "4.3",
       "posterShape": "poster"
     },
     {
@@ -43,6 +44,35 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt39333720",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
+      "name": "Ömür Usta",
+      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
+      "genres": [
+        "Dram"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Tracker",
+      "type": "series",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2024",
+      "posterShape": "poster"
+    },
+    {
       "name": "Only Murders in the Building",
       "type": "series",
       "description": "Aynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
@@ -59,21 +89,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt44632465",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/1SHWYNleOARQ6zidglUowfMPDu9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
-      "name": "Anne Yarısı",
-      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
-      "genres": [
-        "Dram",
-        "Pembe Dizi"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "4.3",
-      "posterShape": "poster"
-    },
-    {
       "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
       "imdbRating": "8.2",
       "name": "Loki",
@@ -86,21 +101,6 @@
         "Bilim Kurgu & Fantazi"
       ],
       "releaseInfo": "2021",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38781098",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
-      "genres": [
-        "Komedi",
-        "Dram"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.5",
       "posterShape": "poster"
     },
     {

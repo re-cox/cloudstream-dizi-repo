@@ -63,6 +63,22 @@
       "posterShape": "poster"
     },
     {
+      "description": "Patrick Jane isimli bir medyum, sirkte çalışan ve gözlem güçlerini kullanarak insanlar hakkında birtakım fikirler edinip bu fikirleri onlara medyum gibi satan biridir. Bir gün bu özelliği sebebiyle televizyona çıkar ve kendine Red John isimli bir düşman edinir. Red John Jane’in kızını ve eşini öldürünce ortada kalan ve bu ölümlerin sebebinin kendisi olduğunu düşünen Jane, en sonunda FBI’a başvurarak Red John’ın peşine düşmek ister. Her ne kadar ilk başlarda bu isteği geri çevrilse de FBI’ın çözemediği birtakım davaları çözen Jane, bu özel ekibe danışman olarak işe alınır.",
+      "imdbRating": "8.2",
+      "name": "The Mentalist",
+      "poster": "https://image.tmdb.org/t/p/w500/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "id": "tt1196946",
+      "genres": [
+        "Suç",
+        "Dram",
+        "Gizem"
+      ],
+      "releaseInfo": "2008",
+      "posterShape": "poster"
+    },
+    {
       "name": "CLIFF BOOTH'UN BAŞINA GELEN DİĞER TALİHSİZLİKLER",
       "type": "movie",
       "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
@@ -95,6 +111,22 @@
       "posterShape": "poster"
     },
     {
+      "name": "From",
+      "type": "series",
+      "description": "Amerika Birleşik Devletleri'nin ortasındaki kabus gibi bir şehir, içine giren herkesi tuzağa düşürür. Kasaba sakinleri, normallik duygusunu sürdürmek ve bir çıkış yolu aramak için savaşırken, güneş battığında ortaya çıkan korkunç yaratıklar da dahil olmak üzere, çevredeki ormandan gelen tehditlere karşı da hayatta kalmak için çabalar.",
+      "imdbRating": "7.7",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "id": "tt9813792",
+      "genres": [
+        "Gizem",
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ],
+      "releaseInfo": "2022",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt16420408",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/p22xaH2ZpxhdJa1ZFF528Yk7AWc.jpg",
@@ -124,20 +156,6 @@
       ],
       "releaseInfo": "2026",
       "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
-      "posterShape": "poster"
-    },
-    {
-      "name": "Seni Tanıyorum",
-      "type": "series",
-      "imdbRating": "",
-      "poster": "https://image.tmdb.org/t/p/w500/tgBRNtynz81e0DE4bWo8XwTbCw9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/RUkgsqD4YbEKKq77eFgJjeH89n.jpg",
-      "id": "tt39397536",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "description": "Doğum yaptıktan sonra ara verdiği ressamlığa dönmek isteyen Funda aradığı bakıcıyı sonunda bulur. Bakıcı Nazlı’nın gizemi ve tekinsizliği, Funda ve eşi İlker’in hayatlarını sonsuza kadar değiştirecektir.",
       "posterShape": "poster"
     }
   ]

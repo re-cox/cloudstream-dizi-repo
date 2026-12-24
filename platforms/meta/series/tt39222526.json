@@ -381,6 +381,17 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt39222526/2/11/w780.jpg",
         "moviedb_id": 8239397
+      },
+      {
+        "id": "tt39222526:2:12",
+        "title": "Episode 12",
+        "season": 2,
+        "episode": 12,
+        "number": 12,
+        "released": "2026-12-23T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39222526/2/12/w780.jpg",
+        "moviedb_id": 8277268
       }
     ],
     "imdbRating": "7.1",
