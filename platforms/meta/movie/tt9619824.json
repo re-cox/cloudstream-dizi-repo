@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "imdb_id": "tt9619824",
+    "country": "United States",
+    "description": "Eğer \"ölümün\" planlarını bozarsanız işler çok karmaşık bir hâl alabilir. Sürekli tekrar eden şiddetli bir kâbusla boğuşan üniversite öğrencisi Stefanie, bu döngüyü kırıp aile fertlerini, onları bekleyen korkunç ölümden kurtarabilecek tek kişinin izini sürmek için eve döner.",
+    "director": [
+      "Zach Lipovsky",
+      "Adam B. Stein"
+    ],
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "imdbRating": "6.7",
+    "name": "Son Durak: Kan Bağı",
+    "released": "2025-05-16T00:00:00.000Z",
+    "slug": "movie/final-destination-bloodlines-9619824",
+    "type": "movie",
+    "writer": [
+      "Guy Busick",
+      "Lori Evans Taylor",
+      "Jon Watts"
+    ],
+    "year": "2025",
+    "moviedb_id": 574475,
+    "popularities": {
+      "moviedb": 14.575,
+      "stremio": 0.4858333333333333,
+      "stremio_lib": 0,
+      "trakt": 50
+    },
+    "cast": [
+      "Kaitlyn Santa Juana",
+      "Teo Briones",
+      "Rya Kihlstedt"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/1ZLfwCHm3AefZmBmQsIm2ElU5LP.jpg",
+    "background": "https://image.tmdb.org/t/p/w1280/uIpJPDNFoeX0TVml9smPrs9KUVx.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt9619824/img",
+    "runtime": "110 min",
+    "trailers": [
+      {
+        "source": "xitSoRbHJ50",
+        "type": "Trailer"
+      },
+      {
+        "source": "UWMzKXsY9A4",
+        "type": "Trailer"
+      },
+      {
+        "source": "KnWzz0n60pE",
+        "type": "Trailer"
+      }
+    ],
+    "awards": "4 wins & 15 nominations total",
+    "popularity": 0.4858333333333333,
+    "id": "tt9619824",
+    "genres": [
+      "Korku",
+      "Gizem"
+    ],
+    "releaseInfo": "2025",
+    "trailerStreams": [
+      {
+        "title": "Final Destination: Bloodlines",
+        "ytId": "xitSoRbHJ50"
+      },
+      {
+        "title": "Final Destination: Bloodlines",
+        "ytId": "UWMzKXsY9A4"
+      },
+      {
+        "title": "Final Destination: Bloodlines",
+        "ytId": "KnWzz0n60pE"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt9619824",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

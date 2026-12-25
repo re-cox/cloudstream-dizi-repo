@@ -15,7 +15,6 @@
     ],
     "releaseInfo": "2026",
     "status": "Continuing",
-    "runtime": "140 min",
     "trailers": [],
     "cast": [
       "Esra Dermancıoğlu",
@@ -229,17 +228,6 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt44632465/1/13/w780.jpg",
         "moviedb_id": 8270672
-      },
-      {
-        "id": "tt44632465:1:14",
-        "title": "Episode 14",
-        "season": 1,
-        "episode": 14,
-        "number": 14,
-        "released": "2026-12-29T00:00:00.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt44632465/1/14/w780.jpg",
-        "moviedb_id": 8316527
       }
     ],
     "imdbRating": "4.3",

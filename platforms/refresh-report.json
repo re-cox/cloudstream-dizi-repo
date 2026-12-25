@@ -1,42 +1,20 @@
 {
-  "updatedAt": "2026-12-24T18:54:54.946997+00:00",
+  "updatedAt": "2026-12-25T06:23:45.350556+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 6,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "Organize İşler",
-          "reason": "ambiguous or unmatched title: Organize İşler"
-        },
-        {
-          "title": "Lupin",
-          "reason": "ambiguous or unmatched title: Lupin"
-        },
-        {
-          "title": "Mezarlık",
-          "reason": "ambiguous or unmatched title: Mezarlık"
-        },
-        {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "disney": {
       "source": "https://www.disneyplus.com/tr-tr",
       "sourceCount": 10,
-      "published": 9,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "The Remarried Empress",
-          "reason": "ambiguous or unmatched title: The Remarried Empress"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "exxen": {
