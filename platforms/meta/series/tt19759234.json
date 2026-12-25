@@ -85,6 +85,13 @@
     ],
     "credits_crew": [
       {
+        "department": "Directing",
+        "job": "Director",
+        "name": "Semih Bagci",
+        "profile_path": null,
+        "id": 1937418
+      },
+      {
         "department": "Production",
         "job": "Producer",
         "name": "Fatih Aksoy",
@@ -97,13 +104,6 @@
         "name": "Mehmet Yiğit Alp",
         "profile_path": null,
         "id": 1577605
-      },
-      {
-        "department": "Directing",
-        "job": "Director",
-        "name": "Semih Bagci",
-        "profile_path": null,
-        "id": 1937418
       }
     ],
     "director": [
