@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-25T18:48:34.865634+00:00",
+  "updatedAt": "2026-12-26T06:10:46.111552+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 10,
+      "published": 8,
       "excluded": [],
-      "unresolved": [],
+      "unresolved": [
+        {
+          "title": "Ev Ajanı 2",
+          "reason": "ambiguous or unmatched title: Ev Ajanı 2"
+        },
+        {
+          "title": "Sex/Life",
+          "reason": "ambiguous or unmatched title: Sex/Life"
+        }
+      ],
       "status": "updated"
     },
     "disney": {

@@ -189,7 +189,9 @@
         "moviedb_id": 7091102
       }
     ],
-    "imdbRating": "6.5",
+    "imdbRating": "6.4",
+    "language": "Turkish",
+    "country": "Turkey",
     "slug": "series/we-ll-be-fine-38048350",
     "behaviorHints": {
       "defaultVideoId": null,
