@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:10:46.111552+00:00",
+  "updatedAt": "2026-12-26T13:24:35.266262+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -8,12 +8,12 @@
       "excluded": [],
       "unresolved": [
         {
-          "title": "Ev Ajanı 2",
-          "reason": "ambiguous or unmatched title: Ev Ajanı 2"
+          "title": "NFL Netflix Gameday: Christmas, Packers vs. Bears",
+          "reason": "ambiguous or unmatched title: NFL Netflix Gameday: Christmas, Packers vs. Bears"
         },
         {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
+          "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
+          "reason": "ambiguous or unmatched title: NFL Netflix Gameday: Christmas, Bills vs. Broncos"
         }
       ],
       "status": "updated"
