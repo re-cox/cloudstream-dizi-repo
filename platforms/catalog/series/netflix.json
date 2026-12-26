@@ -125,6 +125,21 @@
       "releaseInfo": "2022",
       "imdbRating": "7.3",
       "posterShape": "poster"
+    },
+    {
+      "name": "Ev Ajanı 2",
+      "type": "movie",
+      "description": "Hayat tam normale dönmüşken, ev erkeğine dönüşen eski bir ajan ile dedektif eşine gizli bir görev verilir: Joseon hanedanına ait kayıp kraliyet hazinesini bulmak.",
+      "imdbRating": "",
+      "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+      "id": "tt38958590",
+      "genres": [
+        "Aksiyon",
+        "Komedi"
+      ],
+      "releaseInfo": "2026",
+      "posterShape": "poster"
     }
   ]
 }

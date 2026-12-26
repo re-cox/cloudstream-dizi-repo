@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "imdb_id": "tt38958590",
+    "name": "Ev Ajanı 2",
+    "popularities": {
+      "trakt": 117,
+      "moviedb": 39.99,
+      "stremio": 1.333,
+      "stremio_lib": 0
+    },
+    "type": "movie",
+    "cast": [
+      "Hwang Jung-min",
+      "Yum Jung-ah",
+      "Jeong Man-sik"
+    ],
+    "country": "South Korea",
+    "description": "Hayat tam normale dönmüşken, ev erkeğine dönüşen eski bir ajan ile dedektif eşine gizli bir görev verilir: Joseon hanedanına ait kayıp kraliyet hazinesini bulmak.",
+    "director": [
+      "Lee Myung Hoon"
+    ],
+    "genre": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "imdbRating": "",
+    "released": null,
+    "slug": "movie/mission-cross-2-38958590",
+    "writer": [
+      "Lee Myung Hoon",
+      "Choi Young-rim"
+    ],
+    "year": "2026",
+    "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt38958590/img",
+    "moviedb_id": 1579433,
+    "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+    "runtime": "113 min",
+    "trailers": [
+      {
+        "source": "aDrr_NnPoAY",
+        "type": "Trailer"
+      }
+    ],
+    "popularity": 1.333,
+    "id": "tt38958590",
+    "genres": [
+      "Aksiyon",
+      "Komedi"
+    ],
+    "releaseInfo": "2026",
+    "trailerStreams": [
+      {
+        "title": "Mission Cross 2",
+        "ytId": "aDrr_NnPoAY"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38958590",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}
