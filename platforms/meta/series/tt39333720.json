@@ -231,9 +231,20 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt39333720/1/12/w780.jpg",
         "moviedb_id": 8228063
+      },
+      {
+        "id": "tt39333720:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2026-12-20T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt39333720/1/13/w780.jpg",
+        "moviedb_id": 8304668
       }
     ],
-    "imdbRating": "5.4",
+    "imdbRating": "5.5",
     "language": "Turkish",
     "country": "Turkey",
     "slug": "series/master-omur-39333720",
