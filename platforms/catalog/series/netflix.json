@@ -127,18 +127,19 @@
       "posterShape": "poster"
     },
     {
-      "name": "Ev Ajanı 2",
+      "name": "Başkaları Adına",
       "type": "movie",
-      "description": "Hayat tam normale dönmüşken, ev erkeğine dönüşen eski bir ajan ile dedektif eşine gizli bir görev verilir: Joseon hanedanına ait kayıp kraliyet hazinesini bulmak.",
       "imdbRating": "",
-      "background": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
-      "id": "tt38958590",
+      "poster": "https://image.tmdb.org/t/p/w500/4g77pG5VsQzcWW660Q9ayFwUNCf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "id": "tt38973703",
       "genres": [
-        "Aksiyon",
-        "Komedi"
+        "Gizem",
+        "Gerilim",
+        "Suç"
       ],
       "releaseInfo": "2026",
+      "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
       "posterShape": "poster"
     }
   ]

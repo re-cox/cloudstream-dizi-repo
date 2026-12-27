@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:00:19.450303+00:00",
+  "updatedAt": "2026-12-27T05:58:12.508730+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -8,8 +8,8 @@
       "excluded": [],
       "unresolved": [
         {
-          "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
-          "reason": "ambiguous or unmatched title: NFL Netflix Gameday: Christmas, Bills vs. Broncos"
+          "title": "Sex/Life",
+          "reason": "ambiguous or unmatched title: Sex/Life"
         }
       ],
       "status": "updated"

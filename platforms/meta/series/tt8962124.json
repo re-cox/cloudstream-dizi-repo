@@ -3,7 +3,7 @@
     "imdb_id": "tt8962124",
     "name": "Emily in Paris",
     "popularities": {
-      "trakt": 4402,
+      "trakt": 4903,
       "moviedb": 36.73,
       "stremio": 1.2243333333333333,
       "stremio_lib": 0
@@ -24,13 +24,13 @@
     "imdbRating": "6.8",
     "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
     "released": "2020-10-02T00:00:00.000Z",
-    "runtime": "32 min",
+    "runtime": "33 min",
     "slug": "series/emily-in-paris-8962124",
     "writer": [
       "Darren Star"
     ],
     "year": "2020–2026",
-    "status": "Continuing",
+    "status": "Ended",
     "tvdb_id": 364439,
     "director": [],
     "background": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
@@ -51,6 +51,20 @@
     ],
     "releaseInfo": "2020",
     "videos": [
+      {
+        "name": "Emily in Paris: A Series Retrospective",
+        "season": 0,
+        "number": 1,
+        "firstAired": "2026-12-24T11:00:00.000Z",
+        "tvdb_id": 12160556,
+        "rating": "0",
+        "overview": "Lily Collins, creator Darren Star and more look back at the bold fashion, dreamy locations and scene-stealing characters from Emily's Parisian journey.",
+        "thumbnail": "https://episodes.metahub.space/tt8962124/0/1/w780.jpg",
+        "id": "tt8962124:0:1",
+        "released": "2026-12-24T11:00:00.000Z",
+        "episode": 1,
+        "description": "Lily Collins, creator Darren Star and more look back at the bold fashion, dreamy locations and scene-stealing characters from Emily's Parisian journey."
+      },
       {
         "name": "Emily in Paris",
         "season": 1,
@@ -752,143 +766,144 @@
         "description": "In the sink-or-swim chaos of Venice Fashion Week, Emily scrambles to hit a high-water mark. Back in Paris, the agency faces a tidal wave of its own."
       },
       {
-        "name": "TBA",
+        "name": "From Greece with Love",
         "season": 6,
         "number": 1,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 11948546,
         "rating": "0",
-        "overview": "",
+        "overview": "While dealing with a royal pain at the office, Emily mixes business with pleasure to pull off a boozy bachelorette party in Greece.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/1/w780.jpg",
         "id": "tt8962124:6:1",
         "released": "2026-12-24T11:00:00.000Z",
-        "episode": 1
+        "episode": 1,
+        "description": "While dealing with a royal pain at the office, Emily mixes business with pleasure to pull off a boozy bachelorette party in Greece."
       },
       {
-        "name": "TBA",
+        "name": "Mamma Mia - Here We Go Again",
         "season": 6,
         "number": 2,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134731,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Old flames flicker back to life on Mykonos as Emily goes on a whirlwind tour of the island while Mindy tackles unresolved tensions with an ex.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/2/w780.jpg",
         "id": "tt8962124:6:2",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 2,
-        "description": "TBA"
+        "description": "Old flames flicker back to life on Mykonos as Emily goes on a whirlwind tour of the island while Mindy tackles unresolved tensions with an ex."
       },
       {
-        "name": "TBA",
+        "name": "Le Bal",
         "season": 6,
         "number": 3,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134732,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Emily's attempt to buy an accessory from a luxury fashion house leads to frustration — and an invitation. Julien's date shares a nasty piece of gossip.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/3/w780.jpg",
         "id": "tt8962124:6:3",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 3,
-        "description": "TBA"
+        "description": "Emily's attempt to buy an accessory from a luxury fashion house leads to frustration — and an invitation. Julien's date shares a nasty piece of gossip."
       },
       {
-        "name": "TBA",
+        "name": "Plus One",
         "season": 6,
         "number": 4,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134733,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Emily embraces a platonic relationship that comes with A-list benefits. Mindy feels hemmed in by pressure to choose an on-brand wedding dress.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/4/w780.jpg",
         "id": "tt8962124:6:4",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 4,
-        "description": "TBA"
+        "description": "Emily embraces a platonic relationship that comes with A-list benefits. Mindy feels hemmed in by pressure to choose an on-brand wedding dress."
       },
       {
-        "name": "TBA",
+        "name": "Two for the Road",
         "season": 6,
         "number": 5,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134734,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Princess Jane complicates Emily's efforts to butter up a reclusive jeweler. Emily and Remi enter new territory when a chateau getaway veers off course.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/5/w780.jpg",
         "id": "tt8962124:6:5",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 5,
-        "description": "TBA"
+        "description": "Princess Jane complicates Emily's efforts to butter up a reclusive jeweler. Emily and Remi enter new territory when a chateau getaway veers off course."
       },
       {
-        "name": "TBA",
+        "name": "The Final Runway",
         "season": 6,
         "number": 6,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134735,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Emily and Sylvie seek to satisfy a provocative avante-garde designer, Princess Jane promotes a fishy new product, and Mindy charms a bookish bohemian.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/6/w780.jpg",
         "id": "tt8962124:6:6",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 6,
-        "description": "TBA"
+        "description": "Emily and Sylvie seek to satisfy a provocative avante-garde designer, Princess Jane promotes a fishy new product, and Mindy charms a bookish bohemian."
       },
       {
-        "name": "TBA",
+        "name": "La Première",
         "season": 6,
         "number": 7,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134736,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Sylvie plays hardball when Emily makes a daring move. Remi's home life complicates a romantic night, and Mindy hopes to mark a career high with family.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/7/w780.jpg",
         "id": "tt8962124:6:7",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 7,
-        "description": "TBA"
+        "description": "Sylvie plays hardball when Emily makes a daring move. Remi's home life complicates a romantic night, and Mindy hopes to mark a career high with family."
       },
       {
-        "name": "TBA",
+        "name": "Enemy in Paris",
         "season": 6,
         "number": 8,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134737,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "Emily's personal and professional lives grow ever more entangled as she collaborates with Sylvie on a splashy Fouchet anniversary event.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/8/w780.jpg",
         "id": "tt8962124:6:8",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 8,
-        "description": "TBA"
+        "description": "Emily's personal and professional lives grow ever more entangled as she collaborates with Sylvie on a splashy Fouchet anniversary event."
       },
       {
-        "name": "TBA",
+        "name": "Grand Prix",
         "season": 6,
         "number": 9,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134738,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "At the Monaco Grand Prix, a group of influential VIPs drive Emily to distraction as Agence Grateau races to recruit an F1 driver for an exclusive fête.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/9/w780.jpg",
         "id": "tt8962124:6:9",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 9,
-        "description": "TBA"
+        "description": "At the Monaco Grand Prix, a group of influential VIPs drive Emily to distraction as Agence Grateau races to recruit an F1 driver for an exclusive fête."
       },
       {
-        "name": "TBA",
+        "name": "FIN",
         "season": 6,
         "number": 10,
         "firstAired": "2026-12-24T11:00:00.000Z",
         "tvdb_id": 12134739,
         "rating": "0",
-        "overview": "TBA",
+        "overview": "A fateful night threatens to unravel the life Emily's built in Paris, forcing her to confront where — and with whom — she truly belongs.",
         "thumbnail": "https://episodes.metahub.space/tt8962124/6/10/w780.jpg",
         "id": "tt8962124:6:10",
         "released": "2026-12-24T11:00:00.000Z",
         "episode": 10,
-        "description": "TBA"
+        "description": "A fateful night threatens to unravel the life Emily's built in Paris, forcing her to confront where — and with whom — she truly belongs."
       }
     ],
     "trailerStreams": [
