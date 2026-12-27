@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "id": "tt39089152",
+    "imdb_id": "tt39089152",
+    "type": "movie",
+    "poster": "https://image.tmdb.org/t/p/w500/fsMRUhjtzdpvCCEz4wXa2htBawV.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt39089152/img",
+    "background": "https://image.tmdb.org/t/p/w1280/euRoLf48wYgzR33GLKuZxfCnW4i.jpg",
+    "moviedb_id": 1601174,
+    "name": "Chelot",
+    "description": "A special operations police officer becomes an informant for a crime syndicate to overcome financial hardship and save his family, but his desperate decision puts their lives in danger.",
+    "genres": [
+      "Aksiyon",
+      "Suç",
+      "Gerilim"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "125 min",
+    "trailers": [
+      {
+        "source": "H--1axHgIvA",
+        "type": "Trailer"
+      }
+    ],
+    "cast": [
+      "Shukri Yahaya",
+      "Beto Kusyairy",
+      "Shaheizy Sam"
+    ],
+    "credits_cast": [
+      {
+        "character": "Inspector Haqqim",
+        "name": "Shukri Yahaya",
+        "profile_path": "/AgxRZeOWbD0F9MuGnH9sIzdslNh.jpg",
+        "id": 1279438
+      },
+      {
+        "character": "Azraf",
+        "name": "Beto Kusyairy",
+        "profile_path": "/4Pi8tzycj9JGmCpvqAlJlKDQE21.jpg",
+        "id": 1285331
+      },
+      {
+        "character": "Dato Bakri",
+        "name": "Shaheizy Sam",
+        "profile_path": "/9RIjl3jrBmyE2n1kwwlWq5eYNe2.jpg",
+        "id": 544531
+      },
+      {
+        "character": "Chacko",
+        "name": "Nadhir Nasar",
+        "profile_path": "/bfeI7jufYhJUCtmR4S2Vu86ECFj.jpg",
+        "id": 3950797
+      },
+      {
+        "character": "Zahra",
+        "name": "Alicia Amin",
+        "profile_path": "/2t1Q4S84i2k1AcCLfMPz7CoO4Vf.jpg",
+        "id": 2112172
+      },
+      {
+        "character": "ACP Zafran",
+        "name": "Azhan Rani",
+        "profile_path": "/rPjVRhZz2i6eN579OK9osvezO1z.jpg",
+        "id": 1276005
+      },
+      {
+        "character": "Desmond",
+        "name": "Theebaan Govindasamy",
+        "profile_path": "/3Io6DAwBR8JFRo6ahAszoUpOnkb.jpg",
+        "id": 2984543
+      },
+      {
+        "character": "Fazri",
+        "name": "Mustaqim Bahadon",
+        "profile_path": "/65T3Ws5Ik5NtM8EpXidRnddDsOo.jpg",
+        "id": 1742616
+      },
+      {
+        "character": "Kabir",
+        "name": "Amir Nafis",
+        "profile_path": "/n1ktt94fDYP6G5XitadFuprno94.jpg",
+        "id": 1977575
+      },
+      {
+        "character": "Suraya",
+        "name": "Hannah Delisha",
+        "profile_path": "/bdkaB1nJIeR8JPPURnas8JEhN00.jpg",
+        "id": 1842993
+      }
+    ],
+    "credits_crew": [
+      {
+        "department": "Directing",
+        "job": "Director",
+        "name": "Adrian Teh",
+        "profile_path": "/aKDSfexWXtqtctjsssqcp03HDZh.jpg",
+        "id": 1206402
+      },
+      {
+        "department": "Production",
+        "job": "Producer",
+        "name": "Adrian Teh",
+        "profile_path": "/aKDSfexWXtqtctjsssqcp03HDZh.jpg",
+        "id": 1206402
+      }
+    ],
+    "director": [
+      "Adrian Teh"
+    ],
+    "imdbRating": "7.7",
+    "language": "Malay",
+    "country": "Malaysia",
+    "slug": "movie/chelot-39089152",
+    "behaviorHints": {
+      "defaultVideoId": "tt39089152",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster",
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ]
+  }
+}
