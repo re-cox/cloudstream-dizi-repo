@@ -72,37 +72,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt38781098",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
-      "genres": [
-        "Komedi",
-        "Dram"
-      ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt14898744",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/4frB3BP0HKWa0F7a9eZcVXj0ysF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aUof1D1CJyMWCC5p6CQEcU4Sj3J.jpg",
-      "name": "Mahkum",
-      "description": "Fırat Bulut, İstanbul Adliyesi'nde görevli bir cumhuriyet savcısıdır. Başarılı bir savcı olan Fırat, eşi Zeynep ve beş yaşındaki kızı Nazlı'yla mutlu bir hayat yaşar. Ancak bir gün uyandığında son dört ayda olanları hiçbir şekilde hatırlamadan kendisini cezaevinde bulur. En son anısı, kızının doğum gününü kutladığı gecedir. Şok ve dehşet içinde, karısını ve kızını öldürmekle suçlandığını fark eder. İkinci duruşması yaklaşmaktadır ve müebbet cezasına çarptırılmıştır. Karısını ve kızını gerçekten öldürmüş müdür? Cumhuriyet savcısı Fırat Bulut’un hapsedilmesinden önce araştırdığı en son dava, ülkenin en önce gelen ailelerinden olan Yesarilerin halefleri olan ikiz kardeşlerden, Barış Yesari'nin davasıdır. Barış Yesari'nin evinde bir genç kız öldürülmüştür. Hafızası geçici olarak mı yoksa sonsuza dek mi kaybolmuştur teşhis konulamayan Fırat Bulut, masumiyetini kanıtlamak için hem hatırlamak, hem hayatta kalmak hem de cezaevinden kaçmak zorundadır.",
-      "genres": [
-        "Aile",
-        "Suç",
-        "Dram"
-      ],
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "posterShape": "poster"
-    },
-    {
       "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
       "imdbRating": "8.2",
       "name": "Loki",
@@ -115,6 +84,21 @@
         "Bilim Kurgu & Fantazi"
       ],
       "releaseInfo": "2021",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13322702",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
+      "name": "Son Yaz",
+      "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
       "posterShape": "poster"
     },
     {
@@ -133,19 +117,18 @@
       "posterShape": "poster"
     },
     {
-      "name": "Only Murders in the Building",
+      "id": "tt38781098",
       "type": "series",
-      "description": "Aynı apartmanda yaşayan üç yabancı, apartmanlarında korkunç bir ölüm meydana geldiğinde bunun bir cinayet olabileceğinden şüphelenir. Gerçeği ortaya çıkarmaya karar veren üçlü, araştırma yapmaya başlar ve bunu belgelemek için bir podcast kaydeder. Üç yabancı olayı araştırırken, binanın yıllar öncesine uzanan karmaşık sırlarını ortaya çıkarırlar.",
-      "imdbRating": "8.0",
-      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "id": "tt11691774",
+      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+      "name": "Sekizinci Aile",
+      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
       "genres": [
         "Komedi",
-        "Gizem",
-        "Suç"
+        "Dram"
       ],
-      "releaseInfo": "2021",
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
       "posterShape": "poster"
     }
   ]
