@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:54:38.358667+00:00",
+  "updatedAt": "2026-12-28T22:40:30.363383+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -12,8 +12,8 @@
           "reason": "ambiguous or unmatched title: CoComelon Sokağı: Şarkı Söyleyelim"
         },
         {
-          "title": "Sex/Life",
-          "reason": "ambiguous or unmatched title: Sex/Life"
+          "title": "Yargı",
+          "reason": "ambiguous or unmatched title: Yargı"
         }
       ],
       "status": "updated"
