@@ -23,13 +23,13 @@
     "moviedb_id": 320759,
     "popularities": {
       "moviedb": 21.9832,
-      "stremio": 1.0835866666666665,
+      "stremio": 0.7327733333333334,
       "stremio_lib": 0
     },
     "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
     "director": [],
     "writer": [],
-    "popularity": 1.0835866666666665,
+    "popularity": 0.7327733333333334,
     "logo": "https://images.metahub.space/logo/medium/tt39973316/img",
     "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
     "id": "tt39973316",
