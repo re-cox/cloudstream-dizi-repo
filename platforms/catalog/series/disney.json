@@ -1,18 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt39222526",
+      "id": "tt39333720",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
-      "name": "Yeraltı",
-      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
+      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
+      "name": "Ömür Usta",
+      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
       "genres": [
-        "Dram",
-        "Aksiyon & Macera"
+        "Dram"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "5.5",
       "posterShape": "poster"
     },
     {
@@ -29,6 +28,21 @@
       ]
     },
     {
+      "id": "tt39222526",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
+      "name": "Yeraltı",
+      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
+      "genres": [
+        "Dram",
+        "Aksiyon & Macera"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44632465",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/1SHWYNleOARQ6zidglUowfMPDu9.jpg",
@@ -41,20 +55,6 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "4.3",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39333720",
-      "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "name": "Ömür Usta",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
-      "genres": [
-        "Dram"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5",
       "posterShape": "poster"
     },
     {
@@ -87,18 +87,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt13322702",
+      "id": "tt19394340",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
-      "name": "Son Yaz",
-      "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
+      "poster": "https://image.tmdb.org/t/p/w500/iCFFcUSqI4VHMoa50K25X2UEXxV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2hvO88JYi28Jr0vL0ZlsCmZu4rk.jpg",
+      "name": "İyilik",
+      "description": "Neslihan’ın dışardan bakıldığında muhteşem, gıpta edilen bir hayatı vardır. Neslihan da bu ilüzyona inanmış, kusursuz bir yaşam sürdüğünü zannederken hayatta en güvendiği insanın, kocasının onu uzun zamandır aldattığını öğrenir. Üstelik de kardeşi yerine koyduğu Damla’yla. Üstüne bastığı bütün taşlar yerinden oynar ve Neslihan doğruyu yanlışı, iyiyi kötüyü yeniden sorgulamak, yeniden anlamlandırmak zorunda kalır ki yeniden ayağa kalkıp, kendi için, ailesi için, çocukları için mücadele edebilsin…",
       "genres": [
-        "Dram",
-        "Suç"
+        "Dram"
       ],
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
+      "releaseInfo": "2022",
+      "imdbRating": "5.4",
       "posterShape": "poster"
     },
     {
