@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-29T20:07:46.903582+00:00",
+  "updatedAt": "2026-12-30T06:47:19.411819+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
       "sourceCount": 10,
-      "published": 8,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "Yargı",
-          "reason": "ambiguous or unmatched title: Yargı"
-        },
-        {
-          "title": "CoComelon Sokağı: Şarkı Söyleyelim",
-          "reason": "ambiguous or unmatched title: CoComelon Sokağı: Şarkı Söyleyelim"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "disney": {

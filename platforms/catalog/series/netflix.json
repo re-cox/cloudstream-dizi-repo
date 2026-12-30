@@ -79,6 +79,39 @@
       "posterShape": "poster"
     },
     {
+      "description": "Blippi is an energetic character that jumps off the screen with his goofy mannerisms but friendly demeanor. Children from the ages of 2 to 7 years old have quickly taken a liking to Blippi's fun personality and innovative teaching...",
+      "imdbRating": "5.6",
+      "name": "Blippi",
+      "poster": "https://image.tmdb.org/t/p/w500/lBqTjYByc3qDiLjdD2RtIk6vVZq.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/2LHDsO6R64yy7CeC7LgKznyS0F6.jpg",
+      "id": "tt6594882",
+      "genres": [
+        "Çocuklar",
+        "Aile",
+        "Animasyon"
+      ],
+      "releaseInfo": "2017",
+      "posterShape": "poster"
+    },
+    {
+      "description": "Parlak zekalı fakat alkolik bilim adamı Rick, başka dünyalara ve alternatif boyutlara çılgın kaçamaklar yaparken huysuz torunu Morty'i de zorla yanında götürür.",
+      "imdbRating": "9.0",
+      "name": "Rick and Morty",
+      "poster": "https://image.tmdb.org/t/p/w500/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+      "type": "series",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "id": "tt2861424",
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Bilim Kurgu & Fantazi",
+        "Aksiyon & Macera"
+      ],
+      "releaseInfo": "2013",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt2531336",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
