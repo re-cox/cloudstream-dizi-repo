@@ -24,8 +24,8 @@
     "year": "2025",
     "moviedb_id": 574475,
     "popularities": {
-      "moviedb": 14.575,
-      "stremio": 0.4858333333333333,
+      "moviedb": 17.4637,
+      "stremio": 0.5275933333333334,
       "stremio_lib": 0,
       "trakt": 50
     },
@@ -53,7 +53,7 @@
       }
     ],
     "awards": "4 wins & 15 nominations total",
-    "popularity": 0.4858333333333333,
+    "popularity": 0.5275933333333334,
     "id": "tt9619824",
     "genres": [
       "Korku",
