@@ -3,9 +3,9 @@
     "imdb_id": "tt8962124",
     "name": "Emily in Paris",
     "popularities": {
-      "trakt": 2892,
-      "moviedb": 121.7449,
-      "stremio": 4.058163333333334,
+      "trakt": 2918,
+      "moviedb": 179.5053,
+      "stremio": 5.98351,
       "stremio_lib": 0
     },
     "type": "series",
@@ -43,7 +43,7 @@
         "type": "Trailer"
       }
     ],
-    "popularity": 4.058163333333334,
+    "popularity": 5.98351,
     "id": "tt8962124",
     "genres": [
       "Dram",

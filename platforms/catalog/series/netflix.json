@@ -127,6 +127,21 @@
       "posterShape": "poster"
     },
     {
+      "name": "The Twin",
+      "type": "series",
+      "description": "Trajik bir kazanın ardından çaresiz kalan bir adam, uzun zamandır görüşmediği ikiz kardeşiyle karısından yardım ister ancak bu, yıkıcı bir olaylar zincirini tetikler.",
+      "imdbRating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+      "id": "tt30495117",
+      "genres": [
+        "Suç",
+        "Dram"
+      ],
+      "releaseInfo": "2027",
+      "posterShape": "poster"
+    },
+    {
       "type": "movie",
       "name": "Aile Arasında",
       "imdbRating": "7.6",
@@ -138,21 +153,6 @@
         "Komedi"
       ],
       "releaseInfo": "2017",
-      "posterShape": "poster"
-    },
-    {
-      "description": "Eğer \"ölümün\" planlarını bozarsanız işler çok karmaşık bir hâl alabilir. Sürekli tekrar eden şiddetli bir kâbusla boğuşan üniversite öğrencisi Stefanie, bu döngüyü kırıp aile fertlerini, onları bekleyen korkunç ölümden kurtarabilecek tek kişinin izini sürmek için eve döner.",
-      "imdbRating": "6.7",
-      "name": "Son Durak: Kan Bağı",
-      "type": "movie",
-      "poster": "https://image.tmdb.org/t/p/w500/1ZLfwCHm3AefZmBmQsIm2ElU5LP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIpJPDNFoeX0TVml9smPrs9KUVx.jpg",
-      "id": "tt9619824",
-      "genres": [
-        "Korku",
-        "Gizem"
-      ],
-      "releaseInfo": "2025",
       "posterShape": "poster"
     }
   ]

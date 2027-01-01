@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "imdb_id": "tt30495117",
+    "name": "The Twin",
+    "popularities": {
+      "trakt": 338,
+      "moviedb": 10.7866
+    },
+    "type": "series",
+    "cast": [
+      "Jamie Dornan",
+      "Mackenzie Davis",
+      "Iain De Caestecker"
+    ],
+    "country": "United Kingdom, United States",
+    "description": "Trajik bir kazanın ardından çaresiz kalan bir adam, uzun zamandır görüşmediği ikiz kardeşiyle karısından yardım ister ancak bu, yıkıcı bir olaylar zincirini tetikler.",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "imdbRating": "",
+    "released": null,
+    "slug": "series/the-undertow-30495117",
+    "year": "2026–",
+    "moviedb_id": 249037,
+    "poster": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+    "trailers": [
+      {
+        "source": "OCdw-QVXUbU",
+        "type": "Trailer"
+      }
+    ],
+    "runtime": "42 min",
+    "status": "Ended",
+    "tvdb_id": 447578,
+    "logo": "https://images.metahub.space/logo/medium/tt30495117/img",
+    "background": "https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+    "id": "tt30495117",
+    "genres": [
+      "Suç",
+      "Dram"
+    ],
+    "releaseInfo": "2027",
+    "videos": [
+      {
+        "name": "Episode 1",
+        "season": 1,
+        "number": 1,
+        "firstAired": "2027-01-01T04:00:00.000Z",
+        "tvdb_id": 10379264,
+        "rating": "0",
+        "overview": "After losing his home and belongings in a near-fatal accident, Lee hitches a ride to the Isle of Skye to seek help from his estranged twin brother, Adam.",
+        "thumbnail": "https://episodes.metahub.space/tt30495117/1/1/w780.jpg",
+        "id": "tt30495117:1:1",
+        "released": "2027-01-01T04:00:00.000Z",
+        "episode": 1,
+        "description": "After losing his home and belongings in a near-fatal accident, Lee hitches a ride to the Isle of Skye to seek help from his estranged twin brother, Adam."
+      },
+      {
+        "name": "Episode 2",
+        "season": 1,
+        "number": 2,
+        "firstAired": "2027-01-01T04:00:00.000Z",
+        "tvdb_id": 12165396,
+        "rating": "0",
+        "overview": "A tragic incident forces Nicola and Lee to make an impossible decision. Sergeant Marty Munro faces obstacles while investigating a sudden death.",
+        "thumbnail": "https://episodes.metahub.space/tt30495117/1/2/w780.jpg",
+        "id": "tt30495117:1:2",
+        "released": "2027-01-01T04:00:00.000Z",
+        "episode": 2,
+        "description": "A tragic incident forces Nicola and Lee to make an impossible decision. Sergeant Marty Munro faces obstacles while investigating a sudden death."
+      },
+      {
+        "name": "Episode 3",
+        "season": 1,
+        "number": 3,
+        "firstAired": "2027-01-01T04:00:00.000Z",
+        "tvdb_id": 12165397,
+        "rating": "0",
+        "overview": "As irregularities in the case mount, so do Marty's suspicions. Nicola makes a shocking discovery about a secret her husband has kept.",
+        "thumbnail": "https://episodes.metahub.space/tt30495117/1/3/w780.jpg",
+        "id": "tt30495117:1:3",
+        "released": "2027-01-01T04:00:00.000Z",
+        "episode": 3,
+        "description": "As irregularities in the case mount, so do Marty's suspicions. Nicola makes a shocking discovery about a secret her husband has kept."
+      },
+      {
+        "name": "Episode 4",
+        "season": 1,
+        "number": 4,
+        "firstAired": "2027-01-01T04:00:00.000Z",
+        "tvdb_id": 12165398,
+        "rating": "0",
+        "overview": "While awaiting the results of a crucial post-mortem, Nicola and Lee further unravel as they struggle to keep up appearances for Noah's birthday.",
+        "thumbnail": "https://episodes.metahub.space/tt30495117/1/4/w780.jpg",
+        "id": "tt30495117:1:4",
+        "released": "2027-01-01T04:00:00.000Z",
+        "episode": 4,
+        "description": "While awaiting the results of a crucial post-mortem, Nicola and Lee further unravel as they struggle to keep up appearances for Noah's birthday."
+      },
+      {
+        "name": "Episode 5",
+        "season": 1,
+        "number": 5,
+        "firstAired": "2027-01-01T04:00:00.000Z",
+        "tvdb_id": 12165399,
+        "rating": "0",
+        "overview": "Alarming news about Caitlin's well-being overshadows Nicola's earth-shattering admission. A new revelation gives Marty a promising lead.",
+        "thumbnail": "https://episodes.metahub.space/tt30495117/1/5/w780.jpg",
+        "id": "tt30495117:1:5",
+        "released": "2027-01-01T04:00:00.000Z",
+        "episode": 5,
+        "description": "Alarming news about Caitlin's well-being overshadows Nicola's earth-shattering admission. A new revelation gives Marty a promising lead."
+      },
+      {
+        "name": "Episode 6",
+        "season": 1,
+        "number": 6,
+        "firstAired": "2027-01-01T04:00:00.000Z",
+        "tvdb_id": 12165400,
+        "rating": "0",
+        "overview": "The walls close in on Nicola and Lee after an impulsive decision threatens to expose their secret. Can they still protect the people they love?",
+        "thumbnail": "https://episodes.metahub.space/tt30495117/1/6/w780.jpg",
+        "id": "tt30495117:1:6",
+        "released": "2027-01-01T04:00:00.000Z",
+        "episode": 6,
+        "description": "The walls close in on Nicola and Lee after an impulsive decision threatens to expose their secret. Can they still protect the people they love?"
+      }
+    ],
+    "trailerStreams": [
+      {
+        "title": "The Undertow",
+        "ytId": "OCdw-QVXUbU"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    },
+    "posterShape": "poster"
+  }
+}
