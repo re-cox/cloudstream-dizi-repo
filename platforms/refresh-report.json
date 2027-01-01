@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:58:17.419688+00:00",
+  "updatedAt": "2027-01-01T07:12:02.866368+00:00",
   "shelves": {
     "netflix": {
       "source": "https://www.netflix.com/tr/",
@@ -12,14 +12,9 @@
     "disney": {
       "source": "https://www.disneyplus.com/tr-tr",
       "sourceCount": 10,
-      "published": 9,
+      "published": 10,
       "excluded": [],
-      "unresolved": [
-        {
-          "title": "The Remarried Empress",
-          "reason": "ambiguous or unmatched title: The Remarried Empress"
-        }
-      ],
+      "unresolved": [],
       "status": "updated"
     },
     "exxen": {

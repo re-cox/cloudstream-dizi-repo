@@ -240,9 +240,20 @@
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt44632465/1/14/w780.jpg",
         "moviedb_id": 8316527
+      },
+      {
+        "id": "tt44632465:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2027-01-05T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt44632465/1/15/w780.jpg",
+        "moviedb_id": 8357298
       }
     ],
-    "imdbRating": "4.3",
+    "imdbRating": "4.4",
     "language": "Turkish",
     "country": "Turkey",
     "slug": "series/like-a-second-mother-44632465",

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "imdb_id": "tt7642818",
+    "type": "movie",
+    "name": "Aile Arasında",
+    "year": "2017",
+    "runtime": "124 min",
+    "genre": [
+      "Comedy"
+    ],
+    "released": "2017-12-01T00:00:00.000Z",
+    "director": [
+      "Ozan Açiktan"
+    ],
+    "writer": [
+      "Gülse Birsel"
+    ],
+    "cast": [
+      "Engin Günaydin",
+      "Demet Evgar",
+      "Erdal Özyagcilar"
+    ],
+    "imdbRating": "7.6",
+    "poster": "https://image.tmdb.org/t/p/w500/lxA6UjZqRX1LFCQ6kgjpbCCP3JI.jpg",
+    "description": "21 yıllık ilişkileri aynı gün noktalanan takıntılı Fikret ile müzikhol şarkıcısı Solmaz, komik bir rastlantıyla dert ortağı olur. Solmaz'ın kızı geleneklerine bağlı zengin bir Adanalı ailenin oğluyla evlenmeye kalkınca, Fikret apar topar kızın \"saygın emniyet müdürü babası\" kılığına bürünür. Küçük bir aile meclisinde halledilmesi planlanan kız isteme merasimi, dünürlerin şaşaalı adetleri ve Fikret'in bitmek bilmeyen panikleri yüzünden içinden çıkılmaz bir kargaşaya sürüklenir.",
+    "country": "Turkey",
+    "trailers": [
+      {
+        "source": "SIR405O6tNE",
+        "type": "Trailer"
+      }
+    ],
+    "moviedb_id": 477313,
+    "popularities": {
+      "moviedb": 2.5554,
+      "stremio": 0.08518,
+      "stremio_lib": 0
+    },
+    "slug": "movie/between-family-7642818",
+    "awards": "8 wins & 12 nominations",
+    "background": "https://image.tmdb.org/t/p/w1280/xTAEtKYzlgTJJgCJ6XTjJWznTs0.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt7642818/img",
+    "popularity": 0.08518,
+    "id": "tt7642818",
+    "genres": [
+      "Komedi"
+    ],
+    "releaseInfo": "2017",
+    "trailerStreams": [
+      {
+        "title": "Between Family",
+        "ytId": "SIR405O6tNE"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt7642818",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}

@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt44632465",
+      "id": "tt39222526",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/1SHWYNleOARQ6zidglUowfMPDu9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
-      "name": "Anne Yarısı",
-      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
+      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
+      "name": "Yeraltı",
+      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
       "genres": [
         "Dram",
-        "Pembe Dizi"
+        "Aksiyon & Macera"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "4.3",
+      "imdbRating": "7.1",
       "posterShape": "poster"
     },
     {
@@ -29,18 +29,18 @@
       ]
     },
     {
-      "id": "tt39222526",
+      "id": "tt44632465",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
-      "name": "Yeraltı",
-      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
+      "poster": "https://image.tmdb.org/t/p/w500/1SHWYNleOARQ6zidglUowfMPDu9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/of64wZ6WYVdverh1YSeV0fXufdY.jpg",
+      "name": "Anne Yarısı",
+      "description": "8 yıl önce Almanya'da yaşanan büyük bir kaybın ardından yolları küçük bir çocuğun etrafında kesişen Ali ve Zeynep'in duygusal hikayesini anlatıyor",
       "genres": [
         "Dram",
-        "Aksiyon & Macera"
+        "Pembe Dizi"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "4.4",
       "posterShape": "poster"
     },
     {
@@ -58,18 +58,33 @@
       "posterShape": "poster"
     },
     {
-      "name": "Tracker",
+      "id": "tt13322702",
       "type": "series",
-      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
-      "imdbRating": "7.2",
-      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "id": "tt13875494",
+      "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
+      "name": "Son Yaz",
+      "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
       "genres": [
         "Dram",
         "Suç"
       ],
-      "releaseInfo": "2024",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38781098",
+      "type": "series",
+      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
+      "name": "Sekizinci Aile",
+      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
+      "genres": [
+        "Komedi",
+        "Dram"
+      ],
+      "releaseInfo": "2025",
+      "imdbRating": "5.4",
       "posterShape": "poster"
     },
     {
@@ -89,6 +104,21 @@
       "posterShape": "poster"
     },
     {
+      "name": "Tracker",
+      "type": "series",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2024",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38048350",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/58QebCJChV8FWXOEucf7PWsHyVz.jpg",
@@ -103,33 +133,18 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt38781098",
+      "name": "VisionQuest",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NmGRfD3GuhhR8bTj7rXWkOMqk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rMIcPgTdi3lB7J0iZEyHFDAZDCT.jpg",
-      "name": "Sekizinci Aile",
-      "description": "Mütevazı bir başlangıçtan dünyanın en güçlü ailesi olmaya uzanan Basmacıgiller, zirvedeki yerlerini korumak için mücadele ediyor.",
+      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
+      "imdbRating": "7.8",
+      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "id": "tt23112594",
       "genres": [
-        "Komedi",
+        "Bilim Kurgu & Fantazi",
         "Dram"
       ],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4",
-      "posterShape": "poster"
-    },
-    {
-      "description": "Marvel Studios'tan Loki'de, \"Avengers: Endgame\"de yaşananların sonrası ele alınmaktadır ve bu yeni dizide kurnaz süper kötü Loki (Tom Hiddleston) Fesatlık Tanrısı rolüne devam eder. Dizinin yönetmenliğini Kate Herron, baş yazarlığını ise Michael Waldron üstlenmiştir.",
-      "imdbRating": "8.2",
-      "name": "Loki",
-      "poster": "https://image.tmdb.org/t/p/w500/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
-      "type": "series",
-      "background": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
-      "id": "tt9140554",
-      "genres": [
-        "Dram",
-        "Bilim Kurgu & Fantazi"
-      ],
-      "releaseInfo": "2021",
+      "releaseInfo": "2026",
       "posterShape": "poster"
     }
   ]
