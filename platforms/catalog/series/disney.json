@@ -58,19 +58,18 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt13322702",
+      "id": "tt38411336",
       "type": "series",
-      "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
-      "name": "Son Yaz",
-      "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
+      "imdbRating": "4.6",
+      "name": "Halef: Köklerin Çağrısı",
+      "releaseInfo": "2025",
+      "description": "Doğduğu toprakların ona biçtiği kadere meydan okuyarak başarılı bir cerrah olan Serhat, sevdiği kadın Melek’le ailesinden gizlice evlenir. Ancak kısa süre sonra, Urfa’ya dönmek zorunda kalır ve yöredeki iki köklü aile arasındaki kan davası nedeniyle Yıldız’la da imam nikahı kıymaya zorlanır.\n\nBir cerrahken ağaya dönüşen Serhat’ın yalnızca gücü değil, aşkı da büyük bir sınavdan geçecektir. Melek’in konağa gelişiyle birlikte Serhat, iki kadının ailesi ve geçmişlerinden gelen sırlarla yüzleşmek zorunda kalır. Çünkü bu konakta hiç kimse masum değildir. Herkesin sakladığı bir geçmişi, gömdüğü bir sırrı vardır...",
+      "poster": "https://image.tmdb.org/t/p/w500/kpGNC7yOcHRUN7wQ40ePre9ZybH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z5CT05RSHbR1CTDfSFDOykGjsIC.jpg",
+      "posterShape": "poster",
       "genres": [
-        "Dram",
-        "Suç"
-      ],
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "posterShape": "poster"
+        "Dram"
+      ]
     },
     {
       "id": "tt38781098",
@@ -104,21 +103,6 @@
       "posterShape": "poster"
     },
     {
-      "name": "Tracker",
-      "type": "series",
-      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
-      "imdbRating": "7.2",
-      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "id": "tt13875494",
-      "genres": [
-        "Dram",
-        "Suç"
-      ],
-      "releaseInfo": "2024",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt38048350",
       "type": "series",
       "poster": "https://image.tmdb.org/t/p/w500/58QebCJChV8FWXOEucf7PWsHyVz.jpg",
@@ -133,18 +117,33 @@
       "posterShape": "poster"
     },
     {
-      "name": "VisionQuest",
+      "id": "tt13322702",
       "type": "series",
-      "description": "Başına konulan ödül yüzünden Vision, hayatta kalabilmek için kendi doğasıyla yüzleşmeli ve Ultron’un etkisine direnmelidir.",
-      "imdbRating": "7.8",
-      "poster": "https://image.tmdb.org/t/p/w500/vNAE76jPwWeIOl9UrbtuL3SssaW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "id": "tt23112594",
+      "poster": "https://image.tmdb.org/t/p/w500/vMvxMchMW3k6HlFhqn8q97PYpec.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Cz7CI71yz2WcMAcKoX3AlxnCHS.jpg",
+      "name": "Son Yaz",
+      "description": "İdealist Savcı Selim Kara (Ali Atay) ile suç dünyası içinde büyümüş havai bir genç olan Akgün'ün (Alperen Duymaz) yolları beklenmedik bir şekilde kesişir.",
       "genres": [
-        "Bilim Kurgu & Fantazi",
-        "Dram"
+        "Dram",
+        "Suç"
       ],
-      "releaseInfo": "2026",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "posterShape": "poster"
+    },
+    {
+      "name": "Tracker",
+      "type": "series",
+      "description": "Bir hayatta kalma uzmanı, ödül avcısı olarak ülkeyi dolaşırken bir yanda dağılmış ailesiyle uğraşır.",
+      "imdbRating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "id": "tt13875494",
+      "genres": [
+        "Dram",
+        "Suç"
+      ],
+      "releaseInfo": "2024",
       "posterShape": "poster"
     }
   ]

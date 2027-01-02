@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "imdb_id": "tt11057302",
+    "name": "Madame Web",
+    "type": "movie",
+    "cast": [
+      "Dakota Johnson",
+      "Sydney Sweeney",
+      "Isabela Merced"
+    ],
+    "country": "United States, Mexico, Canada",
+    "description": "Film, paramedik olarak çalışırken gelecekte olacakları görmeye başlayan Cassandra Webb'in, ilerleyen dönemde örümcek güçleriyle farklı süper kahramanlara evrilecek üç genç kadını, hayatlarını tehdit eden bir tehlikeden korumaya çalışmasını konu ediniyor.",
+    "director": [
+      "S.J. Clarkson"
+    ],
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "imdbRating": "4.1",
+    "released": "2024-02-14T00:00:00.000Z",
+    "slug": "movie/madame-web-11057302",
+    "writer": [
+      "Matt Sazama",
+      "Burk Sharpless",
+      "Claire Parker"
+    ],
+    "year": "2024",
+    "moviedb_id": 634492,
+    "popularities": {
+      "moviedb": 8.644,
+      "stremio": 0.28020666666666666,
+      "stremio_lib": 0,
+      "trakt": 80
+    },
+    "poster": "https://image.tmdb.org/t/p/w500/uEKKqwNpYK50reH83PBPKRmR7Qs.jpg",
+    "trailers": [
+      {
+        "source": "s_76M4c4LTo",
+        "type": "Trailer"
+      }
+    ],
+    "background": "https://image.tmdb.org/t/p/w1280/pwGmXVKUgKN13psUjlhC9zBcq1o.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt11057302/img",
+    "runtime": "117 min",
+    "awards": "6 wins & 7 nominations total",
+    "popularity": 0.28020666666666666,
+    "id": "tt11057302",
+    "genres": [
+      "Aksiyon",
+      "Fantastik"
+    ],
+    "releaseInfo": "2024",
+    "trailerStreams": [
+      {
+        "title": "Madame Web",
+        "ytId": "s_76M4c4LTo"
+      }
+    ],
+    "links": [
+      {
+        "name": "Resmî platform",
+        "category": "Platform",
+        "url": "https://www.netflix.com/tr/"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt11057302",
+      "hasScheduledVideos": false
+    },
+    "posterShape": "poster"
+  }
+}
